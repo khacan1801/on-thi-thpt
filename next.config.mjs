@@ -1,7 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  // Xuất toàn bộ site thành HTML tĩnh trong out/ để deploy lên Netlify (không cần server).
-  output: 'export',
+  // Xuất bản standalone để chạy trên Node.js runtime trong AI Studio.
+  output: 'standalone',
   reactStrictMode: true,
   // Không công khai "X-Powered-By: Next.js".
   poweredByHeader: false,
