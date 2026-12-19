@@ -73,6 +73,12 @@ const SUBJECT_THEMES: Record<string, SubjectTheme> = {
     hoverBorder: 'hover:border-cyan-300',
     glow: 'bg-cyan-500/10',
   },
+  'cong-nghe': {
+    chip: 'border-transparent bg-blue-100 text-blue-800',
+    bar: 'bg-gradient-to-r from-blue-400 to-blue-600',
+    hoverBorder: 'hover:border-blue-300',
+    glow: 'bg-blue-500/10',
+  },
 };
 
 const FALLBACK_THEME: SubjectTheme = {

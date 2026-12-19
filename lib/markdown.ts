@@ -216,6 +216,40 @@ function renderMarkdownBlocks(markdown: string): string {
         return `<h2>${renderInline(block.slice(2))}</h2>`;
       }
 
+      if (
+        lines.length >= 2 &&
+        lines[0].trim().startsWith('|') &&
+        lines[0].trim().endsWith('|') &&
+        /^\|[\s:|-]+\|$/.test(lines[1].trim()) &&
+        lines.slice(2).every((line) => line.trim().startsWith('|') && line.trim().endsWith('|'))
+      ) {
+        const splitRow = (row: string) =>
+          row
+            .trim()
+            .slice(1, -1)
+            .split('|')
+            .map((cell) => cell.trim());
+        const headers = splitRow(lines[0]);
+        const bodyRows = lines.slice(2).map(splitRow);
+        const thead = `<thead><tr>${headers.map((cell) => `<th>${renderInline(cell)}</th>`).join('')}</tr></thead>`;
+        const tbody =
+          bodyRows.length > 0
+            ? `<tbody>${bodyRows
+                .map(
+                  (row) =>
+                    `<tr>${row
+                      .map((cell, index) =>
+                        index === 0
+                          ? `<td class="cell-label">${renderInline(cell)}</td>`
+                          : `<td>${renderInline(cell)}</td>`,
+                      )
+                      .join('')}</tr>`,
+                )
+                .join('')}</tbody>`
+            : '';
+        return `<div class="table-wrap"><table class="data-table">${thead}${tbody}</table></div>`;
+      }
+
       if (lines.every((line) => line.startsWith('> '))) {
         return `<blockquote>${renderInline(
           lines.map((line) => line.slice(2)).join('\n'),

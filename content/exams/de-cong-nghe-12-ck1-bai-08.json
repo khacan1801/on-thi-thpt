@@ -1,0 +1,1371 @@
+{
+  "id": "de-cong-nghe-12-ck1-bai-08",
+  "title": "Ôn tập cuối kì 1 Công nghệ 12 – Bài 8: Hệ thống điện trong gia đình",
+  "slug": "de-cong-nghe-12-ck1-bai-08",
+  "description": "Bộ câu hỏi ôn tập cuối học kì 1 môn Công nghệ 12 – Điện – Điện tử (Bài 8: Hệ thống điện trong gia đình). Gồm 40 câu hỏi luyện tập (các nhận định đúng – sai đã tách thành từng câu hai lựa chọn) kèm đáp án và giải thích.",
+  "subject": "cong-nghe",
+  "grade": 12,
+  "type": "TOPIC_TEST",
+  "durationMinutes": 45,
+  "totalScore": 10,
+  "examYear": 2026,
+  "examCode": "CN12-CK1-B08",
+  "isFree": true,
+  "isFeatured": false,
+  "publishedAt": "2026-12-19T08:00:00+07:00",
+  "updatedAt": "2026-12-19T08:00:00+07:00",
+  "questions": [
+    {
+      "id": "ck1-cn_p1_49",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "Nhiệm vụ của hệ thống điện trong gia đình là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nâng điện áp sinh hoạt lên trung áp."
+        },
+        {
+          "key": "B",
+          "text": "Chỉ truyền dữ liệu giữa các đồ dùng."
+        },
+        {
+          "key": "C",
+          "text": "Phân phối điện từ mạng hạ áp đến các tải trong nhà."
+        },
+        {
+          "key": "D",
+          "text": "Sản xuất điện từ nhiên liệu cho cả nước."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng: C. Hệ thống trong nhà nhận và phân phối điện cho đồ dùng.",
+      "difficulty": "EASY",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_50",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "Thiết bị dùng để đo điện năng tiêu thụ của hộ gia đình là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ổ cắm."
+        },
+        {
+          "key": "B",
+          "text": "Công tơ điện."
+        },
+        {
+          "key": "C",
+          "text": "Aptomat."
+        },
+        {
+          "key": "D",
+          "text": "Công tắc."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng: B. Công tơ đo điện năng tiêu thụ (kWh).",
+      "difficulty": "EASY",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_51",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "Tủ điện tổng trong nhà thường nhận điện từ đâu?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đầu ra tủ nhánh xa nhất."
+        },
+        {
+          "key": "B",
+          "text": "Dây tiếp đất của tủ lạnh."
+        },
+        {
+          "key": "C",
+          "text": "Đầu ra một bóng đèn."
+        },
+        {
+          "key": "D",
+          "text": "Sau thiết bị đo lường điện của hộ."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng: D. Tủ tổng nhận điện sau công tơ.",
+      "difficulty": "EASY",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_52",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "Thiết bị lấy điện gồm cặp nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dây pha và dây trung tính."
+        },
+        {
+          "key": "B",
+          "text": "Cầu chì và aptomat."
+        },
+        {
+          "key": "C",
+          "text": "Ổ cắm và phích cắm."
+        },
+        {
+          "key": "D",
+          "text": "Công tơ và vôn kế."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng: C. Ổ cắm và phích cắm tạo kết nối lấy nguồn cho đồ dùng.",
+      "difficulty": "EASY",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_53",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "Sơ đồ nguyên lí chủ yếu thể hiện điều gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khoảng cách chính xác giữa thiết bị trên tường."
+        },
+        {
+          "key": "B",
+          "text": "Quan hệ điện và nguyên lí làm việc của mạch."
+        },
+        {
+          "key": "C",
+          "text": "Đơn giá vật tư tại cửa hàng."
+        },
+        {
+          "key": "D",
+          "text": "Chiều cao thực của mọi vị trí lắp."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng: B. Sơ đồ nguyên lí không biểu diễn đầy đủ bố trí thực tế.",
+      "difficulty": "EASY",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_54",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "Sơ đồ lắp đặt dùng trực tiếp cho công việc nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Định giá điện năng theo thời gian."
+        },
+        {
+          "key": "B",
+          "text": "Xác định nguồn nhiên liệu phát điện."
+        },
+        {
+          "key": "C",
+          "text": "Xác định công suất phát của nhà máy quốc gia."
+        },
+        {
+          "key": "D",
+          "text": "Thi công và dự trù vật tư."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng: D. Sơ đồ lắp đặt thể hiện bố trí và kết nối thực tế.",
+      "difficulty": "EASY",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_55",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "Trong sơ đồ theo Bảng 8.1, kí hiệu hình chữ nhật có chữ kWh chỉ thiết bị nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cầu dao."
+        },
+        {
+          "key": "B",
+          "text": "Công tơ điện."
+        },
+        {
+          "key": "C",
+          "text": "Máy biến áp."
+        },
+        {
+          "key": "D",
+          "text": "Ổ cắm."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng: B. kWh gắn với thiết bị đo điện năng.",
+      "difficulty": "EASY",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_56",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "Kí hiệu đèn sợi đốt thông dụng trong Bảng 8.1 có dạng nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đường tròn có dấu chéo bên trong."
+        },
+        {
+          "key": "B",
+          "text": "Một đoạn dây thẳng không có phần tử."
+        },
+        {
+          "key": "C",
+          "text": "Hai chấm tròn trong vòng tròn ổ cắm."
+        },
+        {
+          "key": "D",
+          "text": "Hình chữ nhật có chữ kWh."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng: A. Dấu chéo trong vòng tròn là kí hiệu bóng đèn.",
+      "difficulty": "EASY",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_57",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "Bước đầu khi lập sơ đồ nguyên lí là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cấp điện để chọn ngẫu nhiên đường nối."
+        },
+        {
+          "key": "B",
+          "text": "Đo chiều dài từng đoạn dây thực tế trước mọi việc."
+        },
+        {
+          "key": "C",
+          "text": "Lắp đặt thiết bị rồi mới xác định chức năng."
+        },
+        {
+          "key": "D",
+          "text": "Xác định mục đích, yêu cầu và các phần tử, kí hiệu."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng: D. Mục đích và yêu cầu quyết định phần tử mạch.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_58",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "Sau khi xác định phần tử, bước tiếp theo khi lập sơ đồ nguyên lí là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Viết hóa đơn mua điện."
+        },
+        {
+          "key": "B",
+          "text": "Phân tích mối liên hệ điện giữa các phần tử."
+        },
+        {
+          "key": "C",
+          "text": "Chọn màu sơn cho bảng điện."
+        },
+        {
+          "key": "D",
+          "text": "Đấu ngay mạch vào nguồn."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng: B. Cần biết quan hệ điện trước khi hoàn thiện bản vẽ.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_59",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "Trình tự lập sơ đồ nguyên lí đúng là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vẽ sơ đồ → cấp điện → xác định yêu cầu."
+        },
+        {
+          "key": "B",
+          "text": "Lắp đặt → mua vật tư → phân tích liên hệ."
+        },
+        {
+          "key": "C",
+          "text": "Xác định yêu cầu, phần tử → phân tích liên hệ điện → vẽ sơ đồ."
+        },
+        {
+          "key": "D",
+          "text": "Chọn vị trí tủ → xây tường → xác định tải."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng: C. Đây là ba bước trình bày trong Bài 8.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_60",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "Bước đầu khi lập sơ đồ lắp đặt dựa trên căn cứ nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chỉ màu sắc đồ dùng trong phòng."
+        },
+        {
+          "key": "B",
+          "text": "Sơ đồ nguyên lí và vị trí thiết bị để thống kê, kí hiệu phần tử."
+        },
+        {
+          "key": "C",
+          "text": "Chỉ công suất máy phát quốc gia."
+        },
+        {
+          "key": "D",
+          "text": "Chỉ điện năng tháng trước."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng: B. Cần kế thừa quan hệ điện và nhu cầu bố trí thiết bị.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_61",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "Xác định vị trí tải, tủ điện, bảng điện thuộc bước nào của lập sơ đồ lắp đặt?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bước 2."
+        },
+        {
+          "key": "B",
+          "text": "Bước đánh giá sản phẩm sau sử dụng."
+        },
+        {
+          "key": "C",
+          "text": "Bước cuối thử nghiệm có điện."
+        },
+        {
+          "key": "D",
+          "text": "Bước 1 của vẽ sơ đồ nguyên lí."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng: A. Bước 2 bố trí các vị trí lắp đặt.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_62",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "Trong bước 3 lập sơ đồ lắp đặt, công việc chính là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chỉ tính số người ở trong nhà."
+        },
+        {
+          "key": "B",
+          "text": "Vẽ dây nguồn và dây nối các thiết bị đúng, an toàn, dễ đọc."
+        },
+        {
+          "key": "C",
+          "text": "Xóa các phần tử bảo vệ khỏi sơ đồ."
+        },
+        {
+          "key": "D",
+          "text": "Chỉ liệt kê giá bán thiết bị."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng: B. Bước 3 thể hiện các đường dây kết nối.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_63",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "Hai đoạn dây giao nhau có chấm đậm tại giao điểm theo Bảng 8.1 được hiểu thế nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hai dây có nối điện tại giao điểm."
+        },
+        {
+          "key": "B",
+          "text": "Giao điểm là một tải tiêu thụ."
+        },
+        {
+          "key": "C",
+          "text": "Một dây đã bị đứt."
+        },
+        {
+          "key": "D",
+          "text": "Hai dây luôn cách điện với nhau."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng: A. Chấm đậm biểu thị nút nối điện.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_64",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "Cùng một sơ đồ nguyên lí có thể có nhiều sơ đồ lắp đặt phù hợp không?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không, mọi phòng có kích thước như nhau."
+        },
+        {
+          "key": "B",
+          "text": "Có, kể cả khi tùy ý thay đổi quan hệ điện."
+        },
+        {
+          "key": "C",
+          "text": "Không, mọi khoảng cách đều đã cố định trên sơ đồ nguyên lí."
+        },
+        {
+          "key": "D",
+          "text": "Có, do vị trí và tuyến dây thực tế có thể khác nhau."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng: D. Bố trí có thể đổi nhưng chức năng và kết nối phải đúng.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_65",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "Lắp công tắc điều khiển đèn trên dây pha có ý nghĩa gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khi mở công tắc, ngắt đường pha cấp đến đèn."
+        },
+        {
+          "key": "B",
+          "text": "Làm công tơ ngừng đo mọi tải."
+        },
+        {
+          "key": "C",
+          "text": "Khi mở công tắc, điện áp lưới luôn bằng không."
+        },
+        {
+          "key": "D",
+          "text": "Làm điện áp định mức của đèn tăng lên."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng: A. Ngắt dây pha hạn chế phần mang điện ở phía đèn; khi sửa chữa vẫn phải cô lập nguồn.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_66",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "Tủ điện nhánh ở tầng nhà có nhiệm vụ nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tạo điện năng khi mất nguồn."
+        },
+        {
+          "key": "B",
+          "text": "Thay mọi thiết bị lấy điện ở tầng."
+        },
+        {
+          "key": "C",
+          "text": "Biến điện 220 V thành 22 kV."
+        },
+        {
+          "key": "D",
+          "text": "Đóng cắt và bảo vệ các mạch điện của tầng."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng: D. Tủ nhánh phân phối và bảo vệ khu vực phụ trách.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_67",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "Cần tính chiều dài dây chạy từ bảng điện đến đèn theo tường. Bản vẽ nào cần ưu tiên?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chỉ sơ đồ nguyên lí không có kích thước."
+        },
+        {
+          "key": "B",
+          "text": "Chỉ chỉ số công tơ tháng trước."
+        },
+        {
+          "key": "C",
+          "text": "Chỉ nhân công suất bóng đèn."
+        },
+        {
+          "key": "D",
+          "text": "Sơ đồ lắp đặt có kích thước hoặc thông tin tuyến dây thực tế."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng: D. Chiều dài phụ thuộc tuyến và vị trí lắp thực tế.",
+      "difficulty": "HARD",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_68",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "Hình 8A có đèn Đ1 điều khiển bởi K1, đèn Đ2 bởi K2, ổ cắm OC độc lập. Khi chỉ mở K1, tải nào bị ngắt?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đ1."
+        },
+        {
+          "key": "B",
+          "text": "Cả Đ1, Đ2 và OC."
+        },
+        {
+          "key": "C",
+          "text": "OC."
+        },
+        {
+          "key": "D",
+          "text": "Đ2."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng: A. K1 chỉ nằm trên nhánh Đ1.",
+      "difficulty": "HARD",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_69",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "Muốn dời đèn sang tường đối diện mà giữ nguyên cách điều khiển, hồ sơ nào chắc chắn cần cập nhật?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nguyên lí hoạt động của máy phát điện."
+        },
+        {
+          "key": "B",
+          "text": "Điện áp danh định quốc gia."
+        },
+        {
+          "key": "C",
+          "text": "Vị trí đèn và tuyến dây trên sơ đồ lắp đặt."
+        },
+        {
+          "key": "D",
+          "text": "Chức năng đo điện năng của công tơ."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng: C. Vị trí thực tế thay đổi cần cập nhật sơ đồ lắp đặt.",
+      "difficulty": "HARD",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_70",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "Một bản vẽ vẽ dây chồng lên nhau, không rõ điểm nối và dây đi qua. Cách xử lí đúng là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Coi mọi giao điểm là nối điện."
+        },
+        {
+          "key": "B",
+          "text": "Bỏ hết các dây trung tính cho gọn."
+        },
+        {
+          "key": "C",
+          "text": "Dùng kí hiệu giao dây, nút nối rõ ràng rồi kiểm tra quan hệ điện."
+        },
+        {
+          "key": "D",
+          "text": "Coi mọi giao điểm là cách điện."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng: C. Phải biểu diễn đúng kết nối bằng kí hiệu quy ước.",
+      "difficulty": "HARD",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_71",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "Gia đình cần cắt riêng điện tầng 2 nhưng giữ tầng 1 hoạt động. Cấu trúc nào phù hợp?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Toàn bộ tải hai tầng nối tiếp nhau."
+        },
+        {
+          "key": "B",
+          "text": "Dùng một công tắc đèn để cắt cả nhà."
+        },
+        {
+          "key": "C",
+          "text": "Hai tầng được cấp qua hai nhánh có đóng cắt riêng sau tủ tổng."
+        },
+        {
+          "key": "D",
+          "text": "Đưa tầng 1 lấy nguồn qua công tắc tầng 2."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng: C. Nhánh độc lập cho phép cô lập từng khu vực.",
+      "difficulty": "HARD",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_72",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "Mạch đã vẽ đúng nguyên lí nhưng vị trí công tắc khó thao tác. Việc nào cần làm trước thi công?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Điều chỉnh bố trí trên sơ đồ lắp đặt và kiểm tra lại kết nối."
+        },
+        {
+          "key": "B",
+          "text": "Đổi mọi đèn sang công suất lớn hơn."
+        },
+        {
+          "key": "C",
+          "text": "Bỏ thiết bị bảo vệ để tiết kiệm chỗ."
+        },
+        {
+          "key": "D",
+          "text": "Giữ nguyên vì đúng nguyên lí đã đủ mọi yêu cầu."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng: A. Thi công cần đáp ứng cả công năng, an toàn và bố trí thực tế.",
+      "difficulty": "HARD",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_11-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nCB cấp điện chung; K1 điều khiển Đ1; K2 điều khiển Đ2; OC là ổ cắm độc lập.\n\n**Ý a) Đ1 và Đ2 được cấp trên hai nhánh song song.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Mỗi nhánh nối giữa L và N.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_11-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nCB cấp điện chung; K1 điều khiển Đ1; K2 điều khiển Đ2; OC là ổ cắm độc lập.\n\n**Ý b) Mở K1 thì ổ cắm OC cũng mất điện.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** OC có nhánh riêng sau CB.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_11-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nCB cấp điện chung; K1 điều khiển Đ1; K2 điều khiển Đ2; OC là ổ cắm độc lập.\n\n**Ý c) Mở CB làm toàn bộ các nhánh trong hình mất nguồn cấp từ lưới.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** CB nằm phía trước các nhánh.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_11-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nCB cấp điện chung; K1 điều khiển Đ1; K2 điều khiển Đ2; OC là ổ cắm độc lập.\n\n**Ý d) Chỉ từ hình này có thể xác định chính xác chiều dài dây thi công trong phòng.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Sơ đồ nguyên lí không cho kích thước bố trí thực tế.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_12-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNhóm A lập sơ đồ nguyên lí theo đủ các bước; Nhóm B đề nghị bỏ bước phân tích quan hệ điện vì đã biết kí hiệu.\n\n**Ý a) Xác định yêu cầu sử dụng là việc cần làm trước khi chọn phần tử.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Nhận định đúng theo lý thuyết/công thức SGK.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_12-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNhóm A lập sơ đồ nguyên lí theo đủ các bước; Nhóm B đề nghị bỏ bước phân tích quan hệ điện vì đã biết kí hiệu.\n\n**Ý b) Biết kí hiệu đồng nghĩa đã xác định đúng mọi quan hệ điện.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Nhận định sai theo lý thuyết/công thức SGK.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_12-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNhóm A lập sơ đồ nguyên lí theo đủ các bước; Nhóm B đề nghị bỏ bước phân tích quan hệ điện vì đã biết kí hiệu.\n\n**Ý c) Mỗi đèn điều khiển độc lập cần có đường điều khiển riêng trong phương án này.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Nhận định đúng theo lý thuyết/công thức SGK.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_12-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNhóm A lập sơ đồ nguyên lí theo đủ các bước; Nhóm B đề nghị bỏ bước phân tích quan hệ điện vì đã biết kí hiệu.\n\n**Ý d) Đề nghị của B có thể dẫn tới sơ đồ đúng kí hiệu nhưng sai chức năng.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Nhận định đúng theo lý thuyết/công thức SGK.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_13-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nSau khảo sát, bảng điện trên sơ đồ lắp đặt phòng khách cần chuyển gần cửa để thuận tiện thao tác.\n\n**Ý a) Sơ đồ lắp đặt chỉ cần thể hiện mối liên hệ điện, không cần vị trí thiết bị.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Vị trí là thông tin đặc trưng của sơ đồ lắp đặt.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_13-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nSau khảo sát, bảng điện trên sơ đồ lắp đặt phòng khách cần chuyển gần cửa để thuận tiện thao tác.\n\n**Ý b) Có thể đổi vị trí bảng điện mà vẫn giữ nguyên chức năng mạch.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Nhận định đúng theo lý thuyết/công thức SGK.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_13-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nSau khảo sát, bảng điện trên sơ đồ lắp đặt phòng khách cần chuyển gần cửa để thuận tiện thao tác.\n\n**Ý c) Chuyển bảng điện chắc chắn không làm thay đổi dự trù dây dẫn.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Tuyến dây và chiều dài có thể thay đổi.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_13-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nSau khảo sát, bảng điện trên sơ đồ lắp đặt phòng khách cần chuyển gần cửa để thuận tiện thao tác.\n\n**Ý d) Cần cập nhật tuyến dây và kiểm tra lại tính an toàn trước thi công.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Nhận định đúng theo lý thuyết/công thức SGK.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_14-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nP là hộp ghi kWh; Q là vòng tròn có dấu chéo; R là hai dây cắt nhau có chấm đậm.\n\n**Ý a) P biểu diễn aptomat tự động bảo vệ quá tải.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Hộp ghi kWh là công tơ điện.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_14-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nP là hộp ghi kWh; Q là vòng tròn có dấu chéo; R là hai dây cắt nhau có chấm đậm.\n\n**Ý b) Q biểu diễn đèn sợi đốt.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Nhận định đúng theo lý thuyết/công thức SGK.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_14-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nP là hộp ghi kWh; Q là vòng tròn có dấu chéo; R là hai dây cắt nhau có chấm đậm.\n\n**Ý c) Hai dây tại R không nối điện với nhau.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Chấm đậm biểu thị điểm nối điện.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_14-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-08",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nP là hộp ghi kWh; Q là vòng tròn có dấu chéo; R là hai dây cắt nhau có chấm đậm.\n\n**Ý d) Thay R bằng giao dây không chấm chắc chắn không làm thay đổi ý nghĩa mạch.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Nhận định sai theo lý thuyết/công thức SGK.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    }
+  ]
+}

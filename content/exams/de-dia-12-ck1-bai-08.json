@@ -1,0 +1,1150 @@
+{
+  "id": "de-dia-12-ck1-bai-08",
+  "title": "Ôn tập cuối kì 1 Địa lí 12 – Bài 8: Lao động và việc làm",
+  "slug": "de-dia-12-ck1-bai-08",
+  "description": "Bộ câu hỏi ôn tập cuối học kì 1 môn Địa lí 12 (Bài 8: Lao động và việc làm). Gồm câu hỏi trắc nghiệm bốn lựa chọn, các nhận định đúng – sai (đã tách thành câu hai lựa chọn) và bài tập trả lời ngắn kèm bảng số liệu và hướng dẫn tính chi tiết.",
+  "subject": "dia-li",
+  "grade": 12,
+  "type": "TOPIC_TEST",
+  "durationMinutes": 45,
+  "totalScore": 10,
+  "examYear": 2026,
+  "examCode": "DIA12-CK1-B08",
+  "isFree": true,
+  "isFeatured": false,
+  "publishedAt": "2026-12-19T08:00:00+07:00",
+  "updatedAt": "2026-12-19T08:00:00+07:00",
+  "questions": [
+    {
+      "id": "ck1-b8_p1_c1",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "SINGLE_CHOICE",
+      "content": "Để nâng cao chất lượng nguồn nhân lực, nước ta đang ưu tiên thực hiện hoạt động nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đẩy mạnh đào tạo nghề."
+        },
+        {
+          "key": "B",
+          "text": "Sử dụng lao động phổ thông."
+        },
+        {
+          "key": "C",
+          "text": "Đầu tư các ngành cần nhiều lao động."
+        },
+        {
+          "key": "D",
+          "text": "Đẩy mạnh chuyển dịch cơ cấu kinh tế."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Đào tạo nghề giúp nâng cao trình độ chuyên môn kĩ thuật và chất lượng nguồn nhân lực trực tiếp nhất.\n• Loại B, C: Sử dụng lao động phổ thông hoặc đầu tư ngành cần nhiều lao động chỉ tăng số lượng việc làm, không nâng cao chất lượng.\n• Loại D: Chuyển dịch cơ cấu kinh tế là định hướng chung, không trực tiếp nâng trình độ người lao động.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b8_p1_c2",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "SINGLE_CHOICE",
+      "content": "Khu vực nào sau đây ở nước ta có tỉ lệ lao động thất nghiệp cao nhất?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đồi trung du."
+        },
+        {
+          "key": "B",
+          "text": "Cao nguyên."
+        },
+        {
+          "key": "C",
+          "text": "Thành thị."
+        },
+        {
+          "key": "D",
+          "text": "Nông thôn."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Chọn C: Thành thị tập trung đông lao động nhập cư, cơ cấu việc làm chưa đáp ứng kịp nên tỉ lệ thất nghiệp cao nhất.\n• Loại D: Nông thôn có tỉ lệ thiếu việc làm cao (do mùa vụ) nhưng tỉ lệ thất nghiệp thấp hơn thành thị.\n• Loại A, B: Không phải cách phân loại khu vực hành chính - dân cư thường dùng để so sánh thất nghiệp.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b8_p1_c3",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "SINGLE_CHOICE",
+      "content": "Nguồn lao động nước ta hiện nay có đặc điểm nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Qui mô lớn và đang tăng."
+        },
+        {
+          "key": "B",
+          "text": "Qui mô lớn và đang giảm."
+        },
+        {
+          "key": "C",
+          "text": "Qui mô nhỏ và đang tăng."
+        },
+        {
+          "key": "D",
+          "text": "Qui mô nhỏ và đang giảm."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Nước ta có dân số đông, cơ cấu dân số vàng nên nguồn lao động có qui mô lớn và vẫn đang tăng.\n• Loại B, C, D: Sai vì nguồn lao động nước ta không nhỏ và hiện chưa giảm.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b8_p1_c4",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "SINGLE_CHOICE",
+      "content": "Để sử dụng có hiệu quả quỹ thời gian lao động dư thừa ở nông thôn, biện pháp tốt nhất là",
+      "options": [
+        {
+          "key": "A",
+          "text": "khôi phục nghề truyền thống."
+        },
+        {
+          "key": "B",
+          "text": "tiến hành thâm canh, tăng vụ."
+        },
+        {
+          "key": "C",
+          "text": "phát triển kinh tế hộ gia đình."
+        },
+        {
+          "key": "D",
+          "text": "khai hoang mở rộng diện tích."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Thâm canh, tăng vụ giúp tăng số vụ sản xuất trong năm, tận dụng tối đa thời gian nông nhàn ở nông thôn.\n• Loại A, C: Chỉ mang tính hỗ trợ cục bộ, quy mô nhỏ.\n• Loại D: Quỹ đất nông nghiệp ở đồng bằng hạn chế, khó khai hoang mở rộng diện tích.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b8_p1_c5",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "SINGLE_CHOICE",
+      "content": "Nguyên nhân nào sau đây là chủ yếu nhất làm giảm tỉ trọng lao động trong ngành nông nghiệp, lâm nghiệp và thủy sản nước ta hiện nay?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tác động của công nghiệp hóa, hiện đại hóa."
+        },
+        {
+          "key": "B",
+          "text": "Quá trình đô thị hóa diễn ra mạnh."
+        },
+        {
+          "key": "C",
+          "text": "Cơ sở hạ tầng ngày càng được hoàn thiện."
+        },
+        {
+          "key": "D",
+          "text": "Đẩy mạnh xây dựng nông thôn mới."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Công nghiệp hóa, hiện đại hóa là nguyên nhân chủ yếu nhất làm tăng việc làm phi nông nghiệp, kéo lao động rời nông nghiệp.\n• Loại B, C, D: Chỉ là các yếu tố tác động bổ sung hoặc hỗ trợ, không phải nguyên nhân gốc rễ quyết định nhất.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b8_p1_c6",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "SINGLE_CHOICE",
+      "content": "Tỉ lệ thất nghiệp ở thành thị nước ta cao hơn nông thôn chủ yếu do",
+      "options": [
+        {
+          "key": "A",
+          "text": "lao động tập trung đông, cơ cấu kinh tế chậm chuyển dịch."
+        },
+        {
+          "key": "B",
+          "text": "cơ cấu kinh tế chưa đa dạng, năng suất lao động còn thấp."
+        },
+        {
+          "key": "C",
+          "text": "trình độ lao động còn thấp, công nghiệp chưa phát triển."
+        },
+        {
+          "key": "D",
+          "text": "dân số tập trung đông, các ngành dịch vụ chưa phát triển."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Ở thành thị, lao động tập trung đông (cả di cư) trong khi cơ cấu kinh tế chuyển dịch chậm hơn tốc độ tăng lao động nên thiếu việc làm ổn định.\n• Loại B, C, D: Sai vì thành thị chính là nơi công nghiệp - dịch vụ phát triển hơn và trình độ lao động cao hơn nông thôn.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b8_p1_c7",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "SINGLE_CHOICE",
+      "content": "Tỉ lệ thiếu việc làm ở khu vực nông thôn nước ta cao hơn thành thị chủ yếu do tác động của",
+      "options": [
+        {
+          "key": "A",
+          "text": "tính chất mùa vụ của sản xuất nông nghiệp."
+        },
+        {
+          "key": "B",
+          "text": "trình độ dân trí và kĩ thuật còn nhiều hạn chế."
+        },
+        {
+          "key": "C",
+          "text": "mạng lưới giao thông vận tải chưa đồng bộ."
+        },
+        {
+          "key": "D",
+          "text": "mật độ dân số quá thấp ở các vùng sâu xa."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Sản xuất nông nghiệp phụ thuộc thời tiết và chu kì sinh trưởng (tính mùa vụ), tạo ra khoảng thời gian nông nhàn nên thiếu việc làm cao.\n• Loại B, C, D: Không phải nguyên nhân trực tiếp gây ra tình trạng thiếu việc làm theo thời điểm ở nông thôn.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b8_p1_c8",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "SINGLE_CHOICE",
+      "content": "Theo bảng số liệu, nhận xét nào sau đây đúng về sự thay đổi cơ cấu lao động từ 15 tuổi trở lên đang làm việc phân theo thành phần kinh tế ở nước ta, năm 2024 so với năm 2015?\n\n| Năm (nghìn người) | 2015 | 2017 | 2019 | 2020 | 2024 |\n| --- | --- | --- | --- | --- | --- |\n| Kinh tế Nhà nước | 4779,9 | 4595,4 | 4226,2 | 4098,4 | 4018,8 |\n| Kinh tế ngoài Nhà nước | 45132,8 | 44905,4 | 45664,6 | 44777,4 | 42463,4 |\n| Kinh tế có vốn đầu tư nước ngoài | 3197,8 | 4207,8 | 4768,4 | 4733,8 | 5378,2 |",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kinh tế Nhà nước tăng, kinh tế ngoài Nhà nước giảm."
+        },
+        {
+          "key": "B",
+          "text": "Kinh tế ngoài nhà nước giảm, kinh tế có vốn đầu tư nước ngoài giảm."
+        },
+        {
+          "key": "C",
+          "text": "Kinh tế có vốn đầu tư nước ngoài tăng, kinh tế Nhà nước giảm."
+        },
+        {
+          "key": "D",
+          "text": "Kinh tế Nhà nước tăng, kinh tế có vốn đầu tư nước ngoài giảm."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Chọn C: Khu vực có vốn đầu tư nước ngoài tăng (3197,8 → 5378,2 nghìn người); kinh tế Nhà nước giảm (4779,9 → 4018,8 nghìn người).\n• Loại A, D: Sai vì kinh tế Nhà nước giảm chứ không tăng.\n• Loại B: Sai vì khu vực có vốn đầu tư nước ngoài tăng chứ không giảm.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b8_p1_c9",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "SINGLE_CHOICE",
+      "content": "Theo bảng số liệu, nhận xét nào sau đây đúng về sự thay đổi tỉ trọng lao động phân theo khu vực kinh tế nước ta, năm 2024 so với năm 2020?\n\n| Năm (%) | 2020 | 2024 |\n| --- | --- | --- |\n| Nông - lâm - thủy sản | 33,06 | 26,4 |\n| Công nghiệp - xây dựng | 29,84 | 33,4 |\n| Dịch vụ | 37,1 | 40,2 |",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nông - lâm - thủy sản tăng, dịch vụ giảm."
+        },
+        {
+          "key": "B",
+          "text": "Dịch vụ tăng, nông - lâm - thủy sản tăng."
+        },
+        {
+          "key": "C",
+          "text": "Công nghiệp - xây dựng tăng, dịch vụ giảm."
+        },
+        {
+          "key": "D",
+          "text": "Dịch vụ tăng, công nghiệp - xây dựng tăng."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "**Đáp án: D.** • Chọn D: Dịch vụ tăng (37,1% → 40,2%) và công nghiệp - xây dựng tăng (29,84% → 33,4%).\n• Loại A, B: Sai vì nông - lâm - thủy sản giảm (33,06% → 26,4%).\n• Loại C: Sai vì dịch vụ tăng chứ không giảm.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b8_p1_c11a",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "SINGLE_CHOICE",
+      "content": "Theo bảng số liệu, để thể hiện sự thay đổi tỉ lệ thất nghiệp ở thành thị và tỉ lệ thiếu việc làm ở nông thôn của nước ta giai đoạn 2010 - 2024, biểu đồ nào sau đây là thích hợp nhất? (Tài liệu gốc nhảy từ Câu 9 sang Câu 11)\n\n| Năm (%) | 2010 | 2015 | 2024 |\n| --- | --- | --- | --- |\n| Tỉ lệ thất nghiệp ở thành thị | 4,29 | 3,37 | 2,53 |\n| Tỉ lệ thiếu việc làm ở nông thôn | 4,26 | 2,39 | 2,22 |",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tròn."
+        },
+        {
+          "key": "B",
+          "text": "Đường."
+        },
+        {
+          "key": "C",
+          "text": "Miền."
+        },
+        {
+          "key": "D",
+          "text": "Kết hợp."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Biểu đồ đường thích hợp nhất để thể hiện sự thay đổi (diễn biến) của tỉ lệ % qua các mốc thời gian.\n• Loại A, C: Tròn và miền dùng cho cơ cấu tổng thể (tổng = 100%). Hai chỉ tiêu thất nghiệp và thiếu việc làm không cộng thành 100%.\n• Loại D: Kết hợp dùng cho 2 đối tượng khác đơn vị tính.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b8_p1_c11b",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "SINGLE_CHOICE",
+      "content": "Cho biểu đồ cơ cấu lực lượng lao động từ 15 tuổi trở lên phân theo nhóm tuổi năm 2020 và 2024 (tài liệu gốc trùng số Câu 11). Nhận xét nào sau đây đúng?\n\n| Nhóm tuổi (%) | 2020 | 2024 |\n| --- | --- | --- |\n| Từ 15 - 24 tuổi | 11,1 | 9,6 |\n| Từ 25 - 49 tuổi | 63,1 | 61,1 |\n| Từ 50 tuổi trở lên | 25,8 | 29,3 |",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tỉ trọng nhóm tuổi từ 25 - 49 tuổi luôn cao hơn nhóm tuổi từ 15 - 24 tuổi."
+        },
+        {
+          "key": "B",
+          "text": "Năm 2024 so với năm 2020, tỉ trọng nhóm tuổi từ 50 tuổi trở lên giảm."
+        },
+        {
+          "key": "C",
+          "text": "Năm 2024 so với năm 2020, tỉ trọng nhóm tuổi từ 15 - 24 tuổi tăng."
+        },
+        {
+          "key": "D",
+          "text": "Năm 2024 so với năm 2020, tỉ trọng nhóm tuổi từ 25 - 49 tuổi tăng 2%."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Nhóm 25 - 49 tuổi (63,1% và 61,1%) luôn cao hơn hẳn nhóm 15 - 24 tuổi (11,1% và 9,6%).\n• Loại B: Sai vì nhóm từ 50 tuổi trở lên tăng (25,8% → 29,3%).\n• Loại C: Sai vì nhóm 15 - 24 tuổi giảm (11,1% → 9,6%).\n• Loại D: Sai vì nhóm 25 - 49 tuổi giảm 2% (63,1% → 61,1%).",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b8_p2_c1-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nChất lượng lao động ngày càng được nâng lên nhờ những thành tựu phát triển kinh tế, y tế, văn hóa, giáo dục - đào tạo. Tuy nhiên, lao động nước ta còn hạn chế về trình độ chuyên môn kĩ thuật cao. Năm 2024, tỉ lệ lao động được đào tạo đạt 28,4%. Lao động nước ta năng động, dễ dàng tiếp thu khoa học - công nghệ hiện đại.\n\n**Ý a) Tỉ lệ lao động đã qua đào tạo của nước ta vào năm 2024 đạt dưới 30%.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Năm 2024 đạt 28,4% < 30%.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b8_p2_c1-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nChất lượng lao động ngày càng được nâng lên nhờ những thành tựu phát triển kinh tế, y tế, văn hóa, giáo dục - đào tạo. Tuy nhiên, lao động nước ta còn hạn chế về trình độ chuyên môn kĩ thuật cao. Năm 2024, tỉ lệ lao động được đào tạo đạt 28,4%. Lao động nước ta năng động, dễ dàng tiếp thu khoa học - công nghệ hiện đại.\n\n**Ý b) Chất lượng lao động tăng lên là kết quả của việc đầu tư cho các lĩnh vực giáo dục và y tế.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Phù hợp trực tiếp với đoạn thông tin.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b8_p2_c1-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nChất lượng lao động ngày càng được nâng lên nhờ những thành tựu phát triển kinh tế, y tế, văn hóa, giáo dục - đào tạo. Tuy nhiên, lao động nước ta còn hạn chế về trình độ chuyên môn kĩ thuật cao. Năm 2024, tỉ lệ lao động được đào tạo đạt 28,4%. Lao động nước ta năng động, dễ dàng tiếp thu khoa học - công nghệ hiện đại.\n\n**Ý c) Sự thiếu hụt lao động có trình độ chuyên môn kĩ thuật cao ảnh hưởng nhiều nhất tới các ngành nông nghiệp, lâm nghiệp và thủy sản.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Ảnh hưởng nhiều nhất tới các ngành công nghiệp công nghệ cao và dịch vụ hiện đại.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b8_p2_c1-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nChất lượng lao động ngày càng được nâng lên nhờ những thành tựu phát triển kinh tế, y tế, văn hóa, giáo dục - đào tạo. Tuy nhiên, lao động nước ta còn hạn chế về trình độ chuyên môn kĩ thuật cao. Năm 2024, tỉ lệ lao động được đào tạo đạt 28,4%. Lao động nước ta năng động, dễ dàng tiếp thu khoa học - công nghệ hiện đại.\n\n**Ý d) Đẩy mạnh liên kết giữa các cơ sở đào tạo và doanh nghiệp là giải pháp đột phá để nâng cao chất lượng lao động.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Giúp đào tạo sát nhu cầu thị trường.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b8_p2_c2-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nViệc làm có vai trò đặc biệt quan trọng... Khu vực thành thị thường có tỉ lệ thất nghiệp cao hơn khu vực nông thôn. Năm 2024, thành thị có tỉ lệ thất nghiệp là 2,53%, tỉ lệ thiếu việc làm là 1,29%; nông thôn có tỉ lệ thất nghiệp là 2,04% và tỉ lệ thiếu việc làm là 2,22%.\n\n**Ý a) Tỉ lệ thất nghiệp và thiếu việc làm giữa thành thị và nông thôn có sự khác nhau.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Số liệu hai khu vực đều khác nhau.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b8_p2_c2-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nViệc làm có vai trò đặc biệt quan trọng... Khu vực thành thị thường có tỉ lệ thất nghiệp cao hơn khu vực nông thôn. Năm 2024, thành thị có tỉ lệ thất nghiệp là 2,53%, tỉ lệ thiếu việc làm là 1,29%; nông thôn có tỉ lệ thất nghiệp là 2,04% và tỉ lệ thiếu việc làm là 2,22%.\n\n**Ý b) Ở thành thị tỉ lệ thiếu việc làm cao hơn tỉ lệ thất nghiệp.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Ở thành thị thiếu việc làm (1,29%) thấp hơn thất nghiệp (2,53%).",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b8_p2_c2-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nViệc làm có vai trò đặc biệt quan trọng... Khu vực thành thị thường có tỉ lệ thất nghiệp cao hơn khu vực nông thôn. Năm 2024, thành thị có tỉ lệ thất nghiệp là 2,53%, tỉ lệ thiếu việc làm là 1,29%; nông thôn có tỉ lệ thất nghiệp là 2,04% và tỉ lệ thiếu việc làm là 2,22%.\n\n**Ý c) Tỉ lệ thiếu việc làm ở nông thôn cao do sản xuất nông nghiệp có tính mùa vụ.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Tính mùa vụ tạo ra thời gian nông nhàn.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b8_p2_c2-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nViệc làm có vai trò đặc biệt quan trọng... Khu vực thành thị thường có tỉ lệ thất nghiệp cao hơn khu vực nông thôn. Năm 2024, thành thị có tỉ lệ thất nghiệp là 2,53%, tỉ lệ thiếu việc làm là 1,29%; nông thôn có tỉ lệ thất nghiệp là 2,04% và tỉ lệ thiếu việc làm là 2,22%.\n\n**Ý d) Biện pháp chủ yếu để giải quyết tình trạng thất nghiệp ở thành thị là đẩy mạnh phát triển công nghiệp và dịch vụ.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Tạo nhiều việc làm mới ở khu vực thành thị.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b8_p2_c3-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nCơ cấu lao động có việc làm phân theo trình độ chuyên môn kĩ thuật của nước ta năm 2010 và năm 2024 (%):\n\n| Trình độ (%) | 2010 | 2024 |\n| --- | --- | --- |\n| Đã qua đào tạo | 14,6 | 28,4 |\n| Chưa qua đào tạo | 85,4 | 71,6 |\n\n**Ý a) Tỉ lệ lao động có việc làm đã qua đào tạo có xu hướng giảm.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Tăng từ 14,6% lên 28,4%.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b8_p2_c3-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nCơ cấu lao động có việc làm phân theo trình độ chuyên môn kĩ thuật của nước ta năm 2010 và năm 2024 (%):\n\n| Trình độ (%) | 2010 | 2024 |\n| --- | --- | --- |\n| Đã qua đào tạo | 14,6 | 28,4 |\n| Chưa qua đào tạo | 85,4 | 71,6 |\n\n**Ý b) Tỉ lệ lao động có việc làm chưa qua đào tạo có xu hướng tăng.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Giảm từ 85,4% xuống 71,6%.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b8_p2_c3-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nCơ cấu lao động có việc làm phân theo trình độ chuyên môn kĩ thuật của nước ta năm 2010 và năm 2024 (%):\n\n| Trình độ (%) | 2010 | 2024 |\n| --- | --- | --- |\n| Đã qua đào tạo | 14,6 | 28,4 |\n| Chưa qua đào tạo | 85,4 | 71,6 |\n\n**Ý c) Chất lượng lao động ngày càng tăng phù hợp với yêu cầu hiện đại hóa đất nước.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Tỉ lệ đã qua đào tạo tăng gần gấp đôi.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b8_p2_c3-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nCơ cấu lao động có việc làm phân theo trình độ chuyên môn kĩ thuật của nước ta năm 2010 và năm 2024 (%):\n\n| Trình độ (%) | 2010 | 2024 |\n| --- | --- | --- |\n| Đã qua đào tạo | 14,6 | 28,4 |\n| Chưa qua đào tạo | 85,4 | 71,6 |\n\n**Ý d) Lao động chưa qua đào tạo chiếm tỉ lệ lớn do nước ta có xuất phát điểm nền kinh tế thấp.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng với thực tế lịch sử - kinh tế.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b8_p2_c4-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nLao động từ 15 tuổi trở lên đang làm việc phân theo thành phần kinh tế ở nước ta giai đoạn 2010 - 2024 (nghìn người):\n\n| Năm | 2010 | 2016 | 2018 | 2024 |\n| --- | --- | --- | --- | --- |\n| Tổng số | 49124 | 53345 | 54282,5 | 51860,3 |\n| Kinh tế Nhà nước | 5025 | 4702 | 4525,9 | 4018,8 |\n| Kinh tế ngoài Nhà nước | 42370 | 45025 | 45215,4 | 42463,4 |\n| Kinh tế có vốn đầu tư nước ngoài | 1729 | 3591 | 4541,2 | 5378,1 |\n\n**Ý a) Tổng số lao động từ 15 tuổi trở lên đang làm việc của nước ta tăng liên tục qua các năm.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Giảm từ 54282,5 (2018) xuống 51860,3 (2024).",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b8_p2_c4-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nLao động từ 15 tuổi trở lên đang làm việc phân theo thành phần kinh tế ở nước ta giai đoạn 2010 - 2024 (nghìn người):\n\n| Năm | 2010 | 2016 | 2018 | 2024 |\n| --- | --- | --- | --- | --- |\n| Tổng số | 49124 | 53345 | 54282,5 | 51860,3 |\n| Kinh tế Nhà nước | 5025 | 4702 | 4525,9 | 4018,8 |\n| Kinh tế ngoài Nhà nước | 42370 | 45025 | 45215,4 | 42463,4 |\n| Kinh tế có vốn đầu tư nước ngoài | 1729 | 3591 | 4541,2 | 5378,1 |\n\n**Ý b) Lao động làm việc trong khu vực kinh tế ngoài Nhà nước nhiều nhất, tăng nhanh nhất.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Nhiều nhất đúng, nhưng tăng nhanh nhất là khu vực FDI (hơn 3,1 lần).",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b8_p2_c4-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nLao động từ 15 tuổi trở lên đang làm việc phân theo thành phần kinh tế ở nước ta giai đoạn 2010 - 2024 (nghìn người):\n\n| Năm | 2010 | 2016 | 2018 | 2024 |\n| --- | --- | --- | --- | --- |\n| Tổng số | 49124 | 53345 | 54282,5 | 51860,3 |\n| Kinh tế Nhà nước | 5025 | 4702 | 4525,9 | 4018,8 |\n| Kinh tế ngoài Nhà nước | 42370 | 45025 | 45215,4 | 42463,4 |\n| Kinh tế có vốn đầu tư nước ngoài | 1729 | 3591 | 4541,2 | 5378,1 |\n\n**Ý c) Tỉ lệ khu vực kinh tế Nhà nước tăng, khu vực ngoài Nhà nước và có vốn đầu tư nước ngoài giảm.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Khu vực Nhà nước giảm (~10,2% → ~7,7%), khu vực FDI tăng (~3,5% → ~10,4%).",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b8_p2_c4-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nLao động từ 15 tuổi trở lên đang làm việc phân theo thành phần kinh tế ở nước ta giai đoạn 2010 - 2024 (nghìn người):\n\n| Năm | 2010 | 2016 | 2018 | 2024 |\n| --- | --- | --- | --- | --- |\n| Tổng số | 49124 | 53345 | 54282,5 | 51860,3 |\n| Kinh tế Nhà nước | 5025 | 4702 | 4525,9 | 4018,8 |\n| Kinh tế ngoài Nhà nước | 42370 | 45025 | 45215,4 | 42463,4 |\n| Kinh tế có vốn đầu tư nước ngoài | 1729 | 3591 | 4541,2 | 5378,1 |\n\n**Ý d) Biểu đồ miền là dạng biểu đồ thích hợp nhất để thể hiện cơ cấu lao động từ 15 tuổi trở lên đang làm việc phân theo thành phần kinh tế, giai đoạn 2010 - 2024.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Thể hiện cơ cấu qua 4 mốc năm dùng biểu đồ miền.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b8_p2_c5-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nCơ cấu sử dụng lao động phân theo khu vực kinh tế nước ta năm 2020 và 2024 (%):\n\n| Năm (%) | 2020 | 2024 |\n| --- | --- | --- |\n| Nông nghiệp, lâm nghiệp và thủy sản | 33,06 | 26,4 |\n| Công nghiệp và xây dựng | 29,84 | 33,4 |\n| Dịch vụ | 37,1 | 40,2 |\n\n**Ý a) Tỉ trọng lao động làm việc trong khu vực nông nghiệp, lâm nghiệp và thủy sản luôn cao nhất.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Khu vực dịch vụ luôn cao nhất (37,1% và 40,2%).",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b8_p2_c5-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nCơ cấu sử dụng lao động phân theo khu vực kinh tế nước ta năm 2020 và 2024 (%):\n\n| Năm (%) | 2020 | 2024 |\n| --- | --- | --- |\n| Nông nghiệp, lâm nghiệp và thủy sản | 33,06 | 26,4 |\n| Công nghiệp và xây dựng | 29,84 | 33,4 |\n| Dịch vụ | 37,1 | 40,2 |\n\n**Ý b) Tỉ trọng lao động công nghiệp và xây dựng tăng nhanh hơn tỉ lệ lao động dịch vụ.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** CN-XD tăng ~11,9% (+3,56 điểm %), nhanh hơn dịch vụ tăng ~8,4% (+3,1 điểm %).",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b8_p2_c5-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nCơ cấu sử dụng lao động phân theo khu vực kinh tế nước ta năm 2020 và 2024 (%):\n\n| Năm (%) | 2020 | 2024 |\n| --- | --- | --- |\n| Nông nghiệp, lâm nghiệp và thủy sản | 33,06 | 26,4 |\n| Công nghiệp và xây dựng | 29,84 | 33,4 |\n| Dịch vụ | 37,1 | 40,2 |\n\n**Ý c) Cơ cấu sử dụng lao động của nước ta đang có sự thay đổi theo hướng tích cực.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Giảm tỉ trọng nông - lâm - thủy sản, tăng tỉ trọng CN-XD và dịch vụ.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b8_p2_c5-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nCơ cấu sử dụng lao động phân theo khu vực kinh tế nước ta năm 2020 và 2024 (%):\n\n| Năm (%) | 2020 | 2024 |\n| --- | --- | --- |\n| Nông nghiệp, lâm nghiệp và thủy sản | 33,06 | 26,4 |\n| Công nghiệp và xây dựng | 29,84 | 33,4 |\n| Dịch vụ | 37,1 | 40,2 |\n\n**Ý d) Biểu đồ tròn là dạng biểu đồ thích hợp nhất để thể hiện cơ cấu sử dụng lao động phân theo khu vực kinh tế nước ta năm 2020 và 2024.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Thể hiện cơ cấu 2 năm dùng biểu đồ tròn.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b8_p3_c1",
+      "partName": "Phần III. Trả lời ngắn",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "FILL_IN",
+      "content": "Năm 2024, số dân nước ta là 101,3 triệu người, số lao động là 52,9 triệu người. Hãy cho biết năm 2024, số lao động chiếm bao nhiêu phần trăm trong tổng số dân nước ta (làm tròn đến một chữ số thập phân).",
+      "options": [],
+      "correctAnswer": [
+        "52,2",
+        "52.2",
+        "52,2%",
+        "52,2 %",
+        "52.2%",
+        "52.2 %"
+      ],
+      "explanation": "**Đáp án: 52,2 %.**\n\nCông thức: Tỉ lệ lao động (%) = (Số lao động / Tổng số dân) × 100%\nThay số: (52,9 / 101,3) × 100% ≈ 52,22%\nLàm tròn 1 chữ số thập phân: 52,2%.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "trả lời ngắn"
+      ]
+    },
+    {
+      "id": "ck1-b8_p3_c2",
+      "partName": "Phần III. Trả lời ngắn",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "FILL_IN",
+      "content": "Căn cứ vào bảng số liệu, hãy cho biết tỉ lệ lao động của nước ta so với tổng dân số năm 2024 giảm bao nhiêu phần trăm so với năm 2010 (làm tròn đến một chữ số thập phân).\n\n| Năm (triệu người) | 2010 | 2015 | 2024 |\n| --- | --- | --- | --- |\n| Lực lượng lao động | 50,4 | 54,3 | 52,9 |\n| Tổng số dân | 87,1 | 92,2 | 101,3 |",
+      "options": [],
+      "correctAnswer": [
+        "5,6",
+        "5.6",
+        "5,6%",
+        "5,6 %",
+        "5.6%",
+        "5.6 %"
+      ],
+      "explanation": "**Đáp án: 5,6 %.**\n\nCông thức:\n• Tỉ lệ lao động (%) = (Lực lượng lao động / Tổng số dân) × 100%\n• Mức giảm (%) = Tỉ lệ năm 2010 − Tỉ lệ năm 2024\nThay số:\n• Năm 2010: (50,4 / 87,1) × 100% ≈ 57,86%\n• Năm 2024: (52,9 / 101,3) × 100% ≈ 52,22%\n• Hiệu: 57,86% − 52,22% = 5,64% ≈ 5,6%.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "trả lời ngắn"
+      ]
+    },
+    {
+      "id": "ck1-b8_p3_c3",
+      "partName": "Phần III. Trả lời ngắn",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "FILL_IN",
+      "content": "Năm 2024, số lao động Nam và Nữ có việc làm của nước ta lần lượt là 27,7 triệu người và 24,2 triệu người. Số lao động Nam có việc làm gấp bao nhiêu lần số lao động Nữ (làm tròn đến hai chữ số thập phân)?",
+      "options": [],
+      "correctAnswer": [
+        "1,14",
+        "1.14",
+        "1,14lần",
+        "1,14 lần",
+        "1.14lần",
+        "1.14 lần"
+      ],
+      "explanation": "**Đáp án: 1,14 lần.**\n\nCông thức: Số lần gấp = Giá trị lớn / Giá trị nhỏ\nThay số: 27,7 / 24,2 ≈ 1,1446\nLàm tròn 2 chữ số thập phân: 1,14 lần.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "trả lời ngắn"
+      ]
+    },
+    {
+      "id": "ck1-b8_p3_c4",
+      "partName": "Phần III. Trả lời ngắn",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "FILL_IN",
+      "content": "Số lao động từ 15 tuổi trở lên đang làm việc trong khu vực kinh tế có vốn đầu tư nước ngoài năm 2010 và năm 2024 lần lượt là 1729 nghìn người và 5378,1 nghìn người. Tốc độ tăng trưởng năm 2024 so với năm 2010 (coi 2010 = 100%) là bao nhiêu % (làm tròn đến hàng đơn vị)?",
+      "options": [],
+      "correctAnswer": [
+        "311",
+        "311%",
+        "311 %"
+      ],
+      "explanation": "**Đáp án: 311 %.**\n\nCông thức: Tốc độ tăng trưởng (%) = (Giá trị năm sau / Giá trị năm gốc) × 100%\nThay số: (5378,1 / 1729) × 100% ≈ 311,05%\nLàm tròn hàng đơn vị: 311%.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "trả lời ngắn"
+      ]
+    },
+    {
+      "id": "ck1-b8_p3_c5",
+      "partName": "Phần III. Trả lời ngắn",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "FILL_IN",
+      "content": "Năm 2024, tổng số lao động 15+ đang làm việc là 51860,3 nghìn người (Nhà nước: 4018,8; ngoài Nhà nước: 42463,4; FDI: 5378,1). Tỉ trọng khu vực ngoài Nhà nước cao hơn khu vực Nhà nước bao nhiêu phần trăm (làm tròn đến một chữ số thập phân)?",
+      "options": [],
+      "correctAnswer": [
+        "74,1",
+        "74.1",
+        "74,1%",
+        "74,1 %",
+        "74.1%",
+        "74.1 %"
+      ],
+      "explanation": "**Đáp án: 74,1 %.**\n\nCông thức:\n• Tỉ trọng (%) = (Giá trị thành phần / Tổng) × 100%\n• Chênh lệch (%) = Tỉ trọng ngoài Nhà nước − Tỉ trọng Nhà nước\nThay số:\n• Ngoài Nhà nước: (42463,4 / 51860,3) × 100% ≈ 81,88%\n• Nhà nước: (4018,8 / 51860,3) × 100% ≈ 7,75%\n• Chênh lệch: 81,88% − 7,75% = 74,13% ≈ 74,1%.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "trả lời ngắn"
+      ]
+    },
+    {
+      "id": "ck1-b8_p3_c6",
+      "partName": "Phần III. Trả lời ngắn",
+      "topic": "topic-dia-b08-lao-dong-viec-lam",
+      "type": "FILL_IN",
+      "content": "Căn cứ bảng lực lượng lao động từ 15 tuổi trở lên (2010: 50,4; 2015: 54,3; 2020: 54,8; 2021: 50,6; 2024: 52,9 triệu người), năm 2024 tăng thêm bao nhiêu triệu người so với năm 2010 (làm tròn đến hàng đơn vị)?",
+      "options": [],
+      "correctAnswer": [
+        "3",
+        "3triệu người",
+        "3 triệu người"
+      ],
+      "explanation": "**Đáp án: 3 triệu người.**\n\nCông thức: Mức tăng thêm = Giá trị năm 2024 − Giá trị năm 2010\nThay số: 52,9 − 50,4 = 2,5 (triệu người)\nLàm tròn hàng đơn vị: 3 triệu người.",
+      "difficulty": "HARD",
+      "score": 0.28,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 8",
+        "trả lời ngắn"
+      ]
+    }
+  ]
+}

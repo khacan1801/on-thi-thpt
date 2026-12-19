@@ -1,0 +1,1260 @@
+{
+  "id": "de-ktpl-12-ck1-bai-05",
+  "title": "Ôn tập cuối kì 1 GDKT&PL 12 – Bài 5: Lập kế hoạch kinh doanh",
+  "slug": "de-ktpl-12-ck1-bai-05",
+  "description": "Bộ câu hỏi ôn tập cuối học kì 1 môn Giáo dục Kinh tế và Pháp luật 12 (Bài 5: Lập kế hoạch kinh doanh), phân mức Nhận biết – Thông hiểu – Vận dụng – Vận dụng cao. Gồm 21 câu trắc nghiệm bốn lựa chọn và 16 nhận định đúng – sai (tách thành câu hai lựa chọn).",
+  "subject": "kinh-te-va-phap-luat",
+  "grade": 12,
+  "type": "TOPIC_TEST",
+  "durationMinutes": 45,
+  "totalScore": 10,
+  "examYear": 2026,
+  "examCode": "KTPL12-CK1-B05",
+  "isFree": true,
+  "isFeatured": false,
+  "publishedAt": "2026-12-19T08:00:00+07:00",
+  "updatedAt": "2026-12-19T08:00:00+07:00",
+  "questions": [
+    {
+      "id": "ck1-ktpl_b5_1",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "Bản phác thảo quá trình kinh doanh trong một khoảng thời gian nhất định, giúp chủ thể nắm bắt thực tế, chủ động thực hiện và phòng ngừa rủi ro được gọi là",
+      "options": [
+        {
+          "key": "A",
+          "text": "biên bản họp."
+        },
+        {
+          "key": "B",
+          "text": "kế hoạch kinh doanh."
+        },
+        {
+          "key": "C",
+          "text": "hóa đơn bán hàng."
+        },
+        {
+          "key": "D",
+          "text": "báo cáo thuế."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Đúng khái niệm kế hoạch kinh doanh.",
+      "difficulty": "EASY",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_2",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "Bước đầu tiên trong quy trình lập kế hoạch kinh doanh là",
+      "options": [
+        {
+          "key": "A",
+          "text": "đánh giá rủi ro tiềm ẩn."
+        },
+        {
+          "key": "B",
+          "text": "xác định định hướng, ý tưởng kinh doanh."
+        },
+        {
+          "key": "C",
+          "text": "xác định chiến lược nhân sự."
+        },
+        {
+          "key": "D",
+          "text": "xác định doanh thu năm thứ 5."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Bước 1 luôn là xác định định hướng, ý tưởng kinh doanh (bán gì, cho ai, bằng cách nào).",
+      "difficulty": "EASY",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_3",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "Mục tiêu kinh doanh ngắn hạn thường có khoảng thời gian thực hiện là",
+      "options": [
+        {
+          "key": "A",
+          "text": "từ 1 tháng đến 1 năm."
+        },
+        {
+          "key": "B",
+          "text": "từ 2 năm đến 5 năm."
+        },
+        {
+          "key": "C",
+          "text": "từ 5 năm đến 10 năm."
+        },
+        {
+          "key": "D",
+          "text": "trên 10 năm."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Ngắn hạn (1 tháng – 1 năm), trung hạn (2 – 5 năm), dài hạn (trên 5 năm).",
+      "difficulty": "EASY",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_4",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "Bước cuối cùng (bước 5) trong quy trình lập kế hoạch kinh doanh là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xác định định hướng, ý tưởng kinh doanh."
+        },
+        {
+          "key": "B",
+          "text": "Xác định mục tiêu kinh doanh."
+        },
+        {
+          "key": "C",
+          "text": "Xác định chiến lược và kế hoạch hoạt động."
+        },
+        {
+          "key": "D",
+          "text": "Đánh giá cơ hội, rủi ro tiềm ẩn và biện pháp xử lí."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "**Đáp án: D.** • Chọn D: Bước 5 là đánh giá cơ hội, rủi ro tiềm ẩn và đề ra biện pháp phòng ngừa, xử lí.",
+      "difficulty": "EASY",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_5",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "Một ý tưởng kinh doanh tốt cần đáp ứng các tiêu chí cơ bản nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có tính mới mẻ, sáng tạo, khả thi và có khả năng sinh lời."
+        },
+        {
+          "key": "B",
+          "text": "Càng đắt đỏ và phức tạp càng tốt."
+        },
+        {
+          "key": "C",
+          "text": "Sao chép hoàn toàn đối thủ không cần khác biệt."
+        },
+        {
+          "key": "D",
+          "text": "Chỉ cần người bán thích mà không cần khách hàng mua."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Ý tưởng phải sáng tạo/phù hợp nhu cầu thị trường, khả thi về nguồn lực và sinh lời.",
+      "difficulty": "EASY",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_6",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "Trong quy trình lập kế hoạch kinh doanh, việc phân tích điểm mạnh, điểm yếu của bản thân, đặc điểm khách hàng và đối thủ cạnh tranh thuộc bước nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bước 1: Xác định định hướng, ý tưởng kinh doanh."
+        },
+        {
+          "key": "B",
+          "text": "Bước 2: Xác định mục tiêu kinh doanh."
+        },
+        {
+          "key": "C",
+          "text": "Bước 3: Phân tích các điều kiện thực hiện ý tưởng kinh doanh."
+        },
+        {
+          "key": "D",
+          "text": "Bước 4: Xác định chiến lược kinh doanh."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Chọn C: Bước 3 đánh giá toàn diện các điều kiện bên trong và bên ngoài.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_7",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "Khi xây dựng mục tiêu kinh doanh, mục tiêu 'phát triển thêm 2 dòng sản phẩm mới và xây dựng thương hiệu trong vòng 3 năm tới' thuộc loại mục tiêu nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ngắn hạn."
+        },
+        {
+          "key": "B",
+          "text": "Trung hạn."
+        },
+        {
+          "key": "C",
+          "text": "Dài hạn."
+        },
+        {
+          "key": "D",
+          "text": "Đột xuất."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Thời hạn 3 năm nằm trong khoảng trung hạn (2 – 5 năm).",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_8",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "Chị A dự định mở quán trà sữa gần trường học và đang liệt kê các phương án xử lí nếu trời mưa kéo dài làm giảm lượng khách hoặc giá nguyên liệu tăng đột biến. Chị A đang thực hiện bước nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bước 1: Xác định ý tưởng kinh doanh."
+        },
+        {
+          "key": "B",
+          "text": "Bước 2: Xác định mục tiêu kinh doanh."
+        },
+        {
+          "key": "C",
+          "text": "Bước 4: Xác định chiến lược nhân sự."
+        },
+        {
+          "key": "D",
+          "text": "Bước 5: Đánh giá rủi ro tiềm ẩn và biện pháp xử lí."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "**Đáp án: D.** • Chọn D: Lường trước bất lợi và xây dựng phương án ứng phó thuộc Bước 5.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_9",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "Một kế hoạch kinh doanh được xem là có vai trò quan trọng đối với chủ thể sản xuất kinh doanh vì giúp họ",
+      "options": [
+        {
+          "key": "A",
+          "text": "đảm bảo chắc chắn 100% không bao giờ thua lỗ."
+        },
+        {
+          "key": "B",
+          "text": "nắm bắt tình hình thực tế, chủ động thực hiện và phòng ngừa rủi ro."
+        },
+        {
+          "key": "C",
+          "text": "không cần quan tâm đến đối thủ cạnh tranh."
+        },
+        {
+          "key": "D",
+          "text": "thay thế toàn bộ nghĩa vụ đóng thuế cho Nhà nước."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Kế hoạch kinh doanh tạo lộ trình rõ ràng, chủ động và hạn chế rủi ro.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_10",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "Việc chi tiết hóa kế hoạch sản xuất, kế hoạch marketing, kế hoạch nhân sự và kế hoạch tài chính thuộc bước nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bước 1."
+        },
+        {
+          "key": "B",
+          "text": "Bước 2."
+        },
+        {
+          "key": "C",
+          "text": "Bước 3."
+        },
+        {
+          "key": "D",
+          "text": "Bước 4: Xác định chiến lược và kế hoạch hoạt động."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "**Đáp án: D.** • Chọn D: Bước 4 cụ thể hóa các mảng hoạt động để triển khai thực tế.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_11",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "Trong phân tích các điều kiện thực hiện ý tưởng kinh doanh, yếu tố nào sau đây thuộc về môi trường BÊN TRONG (nội lực)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Điểm mạnh về tay nghề và nguồn vốn hiện có của chủ hộ."
+        },
+        {
+          "key": "B",
+          "text": "Chính sách thuế mới của Nhà nước."
+        },
+        {
+          "key": "C",
+          "text": "Chiến lược giảm giá của đối thủ cạnh tranh."
+        },
+        {
+          "key": "D",
+          "text": "Thời tiết bất thường gây mất mùa nguyên liệu."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Tay nghề và vốn hiện có là năng lực bên trong; B, C, D là yếu tố môi trường bên ngoài.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_12",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "Điểm khác biệt chính giữa 'nội dung' và 'các bước' lập kế hoạch kinh doanh là",
+      "options": [
+        {
+          "key": "A",
+          "text": "nội dung trả lời câu hỏi 'có những gì?', các bước trả lời trình tự 'làm gì trước – làm gì sau?'."
+        },
+        {
+          "key": "B",
+          "text": "hai khái niệm này không có bất kì liên hệ nào."
+        },
+        {
+          "key": "C",
+          "text": "nội dung không cần mục tiêu kinh doanh."
+        },
+        {
+          "key": "D",
+          "text": "các bước không cần phân tích rủi ro."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Mẹo phân biệt rất hay ra trong đề kiểm tra trắc nghiệm KTPL 12.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_13",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "Nhận định nào sau đây là một mục tiêu kinh doanh TỐT (cụ thể, đo lường được, khả thi)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cửa hàng sẽ bán thật nhiều hàng trong tương lai."
+        },
+        {
+          "key": "B",
+          "text": "Cửa hàng đạt doanh thu 30 triệu đồng/tháng và thu hút 200 khách hàng quen trong 6 tháng đầu."
+        },
+        {
+          "key": "C",
+          "text": "Mở tiệm bánh 5 triệu đồng nhưng sau 1 tháng có doanh thu 5 tỉ đồng."
+        },
+        {
+          "key": "D",
+          "text": "Không cần đặt mục tiêu vì cứ làm rồi tính."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Có con số đo lường, thời hạn rõ ràng và tính khả thi.\n• Loại A: Mơ hồ.\n• Loại C: Phi thực tế.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_14",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "Bạn M muốn mở shop bán đồ handmade online. Sau khi lên ý tưởng (Bước 1) và đặt mục tiêu (Bước 2), M nên làm việc gì tiếp theo đúng quy trình?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vay ngay số tiền lớn mua nguyên liệu hàng loạt."
+        },
+        {
+          "key": "B",
+          "text": "Phân tích điều kiện thực hiện: vốn, khách hàng mục tiêu, đối thủ và quy định pháp lí."
+        },
+        {
+          "key": "C",
+          "text": "Đóng cửa shop vì sợ rủi ro."
+        },
+        {
+          "key": "D",
+          "text": "Bỏ qua khảo sát khách hàng để tiết kiệm thời gian."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Đúng trình tự Bước 3 sau Bước 1 và Bước 2.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_15",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "Một tiệm sách nhỏ gần khu dân cư nhận thấy doanh thu giảm do khách quen chuyển sang mua sách online. Theo tư duy lập kế hoạch kinh doanh, biện pháp thích ứng hiệu quả nhất là",
+      "options": [
+        {
+          "key": "A",
+          "text": "giữ nguyên mọi cách làm cũ và chờ khách tự quay lại."
+        },
+        {
+          "key": "B",
+          "text": "kết hợp bán hàng online, giao hàng nhanh tận nơi và tổ chức góc đọc sách trải nghiệm."
+        },
+        {
+          "key": "C",
+          "text": "tăng giá sách gấp đôi để bù doanh thu."
+        },
+        {
+          "key": "D",
+          "text": "không theo dõi thị hiếu khách hàng nữa."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Điều chỉnh chiến lược kinh doanh linh hoạt theo thay đổi của khách hàng và thị trường.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_16",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "Vì sao khi phân tích điều kiện thực hiện kinh doanh cần xem xét cả 'yếu tố pháp lí'?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Để đảm bảo ngành nghề được phép kinh doanh, đăng kí hợp pháp và tránh bị xử phạt."
+        },
+        {
+          "key": "B",
+          "text": "Vì pháp luật cấm mọi hình thức kinh doanh cá thể."
+        },
+        {
+          "key": "C",
+          "text": "Chỉ để làm đẹp hồ sơ vay vốn."
+        },
+        {
+          "key": "D",
+          "text": "Yếu tố pháp lí không liên quan đến hộ kinh doanh nhỏ."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Tuân thủ điều kiện pháp lí giúp hoạt động hợp pháp, bền vững.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_17",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "Khi lập kế hoạch tài chính cho một quán ăn sáng quy mô nhỏ, khoản mục nào KHÔNG nên bị bỏ sót?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chi phí mặt bằng, nguyên liệu, điện nước, nhân công và quỹ dự phòng rủi ro."
+        },
+        {
+          "key": "B",
+          "text": "Chỉ tính tiền bán được mà không trừ chi phí nguyên liệu."
+        },
+        {
+          "key": "C",
+          "text": "Chỉ tính lợi nhuận dự kiến lạc quan nhất."
+        },
+        {
+          "key": "D",
+          "text": "Không cần tính vốn lưu động."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Dự trù đủ chi phí cố định, biến đổi và quỹ dự phòng giúp tránh đứt gãy dòng tiền.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_18",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "Anh T lập kế hoạch kinh doanh quán cà phê rất chi tiết nhưng sau 4 tháng phải đóng cửa vì mở đối diện hai chuỗi cà phê lớn có giá rẻ hơn mà không có điểm khác biệt nào. Sai sót cốt lõi của anh T nằm ở bước nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không biết cách pha cà phê."
+        },
+        {
+          "key": "B",
+          "text": "Phân tích sơ sài đối thủ cạnh tranh và lợi thế khác biệt (Bước 3 & định hướng ý tưởng)."
+        },
+        {
+          "key": "C",
+          "text": "Đặt mục tiêu doanh thu có con số rõ ràng."
+        },
+        {
+          "key": "D",
+          "text": "Đã lập quỹ dự phòng rủi ro."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Thiếu đánh giá đối thủ trực tiếp và định vị khác biệt khiến mô hình mất sức cạnh tranh.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_19",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "Một kế hoạch kinh doanh được lập hoàn chỉnh nhưng thị trường đột ngột biến động (giá vận chuyển tăng 40%). Nguyên tắc sử dụng kế hoạch kinh doanh đúng đắn là",
+      "options": [
+        {
+          "key": "A",
+          "text": "bám cứng 100% kế hoạch ban đầu, tuyệt đối không chỉnh sửa."
+        },
+        {
+          "key": "B",
+          "text": "xem kế hoạch là công cụ linh hoạt, rà soát lại giả định chi phí/giá bán và cập nhật phương án ứng phó."
+        },
+        {
+          "key": "C",
+          "text": "hủy bỏ ngay toàn bộ dự án mà không phân tích dữ liệu."
+        },
+        {
+          "key": "D",
+          "text": "giấu thông tin chi phí tăng với bộ phận tài chính."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Kế hoạch kinh doanh cần được theo dõi và cập nhật linh hoạt theo biến động thực tế.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_20",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "So sánh hai chiến lược marketing cho tiệm bánh thủ công hướng tới học sinh – sinh viên với ngân sách thấp: Chiến lược X (thuê biển quảng cáo ngoài trời đắt tiền) và Chiến lược Y (làm video ngắn trên mạng xã hội, ưu đãi nhóm bạn). Nhận định nào đúng nhất?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chiến lược X phù hợp hơn vì chi phí càng cao càng chắc chắn hiệu quả."
+        },
+        {
+          "key": "B",
+          "text": "Chiến lược Y phù hợp hơn vì bám sát thói quen khách hàng mục tiêu và cân đối với ngân sách hạn chế."
+        },
+        {
+          "key": "C",
+          "text": "Cả hai chiến lược đều không cần quan tâm đến khách hàng mục tiêu."
+        },
+        {
+          "key": "D",
+          "text": "Không cần lập kế hoạch marketing khi bán đồ ăn."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Tính khả thi và phù hợp đối tượng mục tiêu là nguyên tắc then chốt trong Bước 4.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_21",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "Một nhóm học sinh làm dự án kinh doanh cây cảnh mini trong trường có doanh thu cao nhưng cuối kỳ lại lỗ vì tính nhầm chi phí hư hao cây héo và phí ship. Điều này nhấn mạnh tầm quan trọng của yếu tố nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Doanh thu cao luôn đồng nghĩa với lợi nhuận cao."
+        },
+        {
+          "key": "B",
+          "text": "Quản trị chi phí biến đổi và dự phòng rủi ro hao hụt trong kế hoạch tài chính."
+        },
+        {
+          "key": "C",
+          "text": "Nên bán dưới giá vốn để tăng số lượng đơn."
+        },
+        {
+          "key": "D",
+          "text": "Không cần ghi chép sổ sách thu chi."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Lợi nhuận = Doanh thu − Tổng chi phí; bỏ sót hao hụt và phí vận chuyển dễ khiến 'lãi giả, lỗ thật'.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_tf1-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nBạn Q (học sinh lớp 12) muốn mở cửa hàng bán đồ ăn vặt và nước uống online. Q đặt mục tiêu 6 tháng đầu đạt doanh thu 15 triệu đồng/tháng và mở rộng thêm cơ sở mới sau 3 năm. Q khảo sát đối thủ quanh trường và dự trù giảm giá đẩy hàng tồn nếu nguyên liệu sắp hết hạn.\n\n**Ý a) Mục tiêu doanh thu 15 triệu đồng/tháng trong 6 tháng đầu của Q là mục tiêu trung hạn.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** 6 tháng là mục tiêu ngắn hạn (1 tháng – 1 năm).",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_tf1-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nBạn Q (học sinh lớp 12) muốn mở cửa hàng bán đồ ăn vặt và nước uống online. Q đặt mục tiêu 6 tháng đầu đạt doanh thu 15 triệu đồng/tháng và mở rộng thêm cơ sở mới sau 3 năm. Q khảo sát đối thủ quanh trường và dự trù giảm giá đẩy hàng tồn nếu nguyên liệu sắp hết hạn.\n\n**Ý b) Mục tiêu mở rộng thêm cơ sở mới sau 3 năm là mục tiêu trung hạn.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** 2 – 5 năm là mục tiêu trung hạn.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_tf1-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nBạn Q (học sinh lớp 12) muốn mở cửa hàng bán đồ ăn vặt và nước uống online. Q đặt mục tiêu 6 tháng đầu đạt doanh thu 15 triệu đồng/tháng và mở rộng thêm cơ sở mới sau 3 năm. Q khảo sát đối thủ quanh trường và dự trù giảm giá đẩy hàng tồn nếu nguyên liệu sắp hết hạn.\n\n**Ý c) Việc khảo sát đối thủ quanh trường thuộc bước phân tích các điều kiện thực hiện ý tưởng kinh doanh.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Thuộc Bước 3.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_tf1-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nBạn Q (học sinh lớp 12) muốn mở cửa hàng bán đồ ăn vặt và nước uống online. Q đặt mục tiêu 6 tháng đầu đạt doanh thu 15 triệu đồng/tháng và mở rộng thêm cơ sở mới sau 3 năm. Q khảo sát đối thủ quanh trường và dự trù giảm giá đẩy hàng tồn nếu nguyên liệu sắp hết hạn.\n\n**Ý d) Việc dự trù phương án giảm giá đẩy hàng tồn thể hiện sự chủ động xử lí rủi ro trong kế hoạch kinh doanh.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Thuộc Bước 5.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_tf2-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNhóm của Lan lập kế hoạch bán hoa sáp thủ công dịp 8/3 và 20/10. Nhóm chọn khách hàng mục tiêu là học sinh – sinh viên, định giá 45.000đ/bó nhỏ gọn, quay video giới thiệu trên TikTok và giữ lại 10% vốn dự phòng cho trường hợp hoa hư hỏng khi vận chuyển.\n\n**Ý a) Việc chọn khách hàng mục tiêu là học sinh – sinh viên gắn với khâu xác định thị trường trong kế hoạch kinh doanh.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng định hướng khách hàng.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_tf2-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNhóm của Lan lập kế hoạch bán hoa sáp thủ công dịp 8/3 và 20/10. Nhóm chọn khách hàng mục tiêu là học sinh – sinh viên, định giá 45.000đ/bó nhỏ gọn, quay video giới thiệu trên TikTok và giữ lại 10% vốn dự phòng cho trường hợp hoa hư hỏng khi vận chuyển.\n\n**Ý b) Quay video giới thiệu sản phẩm trên TikTok là một hoạt động thuộc kế hoạch marketing.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Thuộc Bước 4 (kế hoạch hoạt động).",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_tf2-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNhóm của Lan lập kế hoạch bán hoa sáp thủ công dịp 8/3 và 20/10. Nhóm chọn khách hàng mục tiêu là học sinh – sinh viên, định giá 45.000đ/bó nhỏ gọn, quay video giới thiệu trên TikTok và giữ lại 10% vốn dự phòng cho trường hợp hoa hư hỏng khi vận chuyển.\n\n**Ý c) Giữ lại 10% vốn dự phòng là việc làm lãng phí vì kế hoạch đã chi tiết thì không thể phát sinh rủi ro.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Kinh doanh luôn có rủi ro hư hỏng, vận chuyển; dự phòng giúp xử lí Bước 5.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_tf2-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNhóm của Lan lập kế hoạch bán hoa sáp thủ công dịp 8/3 và 20/10. Nhóm chọn khách hàng mục tiêu là học sinh – sinh viên, định giá 45.000đ/bó nhỏ gọn, quay video giới thiệu trên TikTok và giữ lại 10% vốn dự phòng cho trường hợp hoa hư hỏng khi vận chuyển.\n\n**Ý d) Giá bán 45.000đ/bó phù hợp khả năng chi trả của đối tượng mục tiêu giúp tăng tính khả thi của kế hoạch.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Phù hợp phân khúc khách hàng.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_tf3-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nAnh Dũng mở tiệm rửa xe máy nhưng không khảo sát lưu lượng xe và giá rửa xe quanh khu vực. Sau 2 tháng, tiệm vắng khách vì giá cao hơn đối thủ bên cạnh 10.000đ/xe và nằm sâu trong hẻm nhỏ khó nhìn thấy.\n\n**Ý a) Thiếu phân tích đối thủ cạnh tranh và vị trí mặt bằng là nguyên nhân trực tiếp khiến kế hoạch của anh Dũng kém hiệu quả.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Bỏ sót Bước 3.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_tf3-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nAnh Dũng mở tiệm rửa xe máy nhưng không khảo sát lưu lượng xe và giá rửa xe quanh khu vực. Sau 2 tháng, tiệm vắng khách vì giá cao hơn đối thủ bên cạnh 10.000đ/xe và nằm sâu trong hẻm nhỏ khó nhìn thấy.\n\n**Ý b) Trong kế hoạch kinh doanh, việc xác định chiến lược giá bán cần căn cứ vào cả chi phí và mặt bằng giá đối thủ.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng nguyên tắc định giá.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_tf3-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nAnh Dũng mở tiệm rửa xe máy nhưng không khảo sát lưu lượng xe và giá rửa xe quanh khu vực. Sau 2 tháng, tiệm vắng khách vì giá cao hơn đối thủ bên cạnh 10.000đ/xe và nằm sâu trong hẻm nhỏ khó nhìn thấy.\n\n**Ý c) Anh Dũng nên giữ nguyên giá cao hơn đối thủ và đóng cửa tiệm để đỡ phải điều chỉnh kế hoạch.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Cần rà soát lại vị trí, biển chỉ dẫn, dịch vụ đi kèm hoặc mức giá cạnh tranh.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_tf3-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nAnh Dũng mở tiệm rửa xe máy nhưng không khảo sát lưu lượng xe và giá rửa xe quanh khu vực. Sau 2 tháng, tiệm vắng khách vì giá cao hơn đối thủ bên cạnh 10.000đ/xe và nằm sâu trong hẻm nhỏ khó nhìn thấy.\n\n**Ý d) Có thể thu hút khách bằng combo rửa xe + thay nhớt giá hợp lí và đặt bảng chỉ dẫn rõ ràng ngoài đầu hẻm.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Giải pháp điều chỉnh chiến lược hợp lí.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_tf4-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nMột hợp tác xã nông sản lập kế hoạch kinh doanh dài hạn 7 năm để xuất khẩu thanh long sấy dẻo sang thị trường Nhật Bản. Hợp tác xã đầu tư dây chuyền sấy đạt chuẩn an toàn thực phẩm, đăng kí mã số vùng trồng và ký hợp đồng bao tiêu nguyên liệu.\n\n**Ý a) Kế hoạch 7 năm của hợp tác xã là mục tiêu dài hạn.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Thời hạn trên 5 năm là mục tiêu dài hạn.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_tf4-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nMột hợp tác xã nông sản lập kế hoạch kinh doanh dài hạn 7 năm để xuất khẩu thanh long sấy dẻo sang thị trường Nhật Bản. Hợp tác xã đầu tư dây chuyền sấy đạt chuẩn an toàn thực phẩm, đăng kí mã số vùng trồng và ký hợp đồng bao tiêu nguyên liệu.\n\n**Ý b) Đăng kí mã số vùng trồng và chuẩn an toàn thực phẩm cho thấy hợp tác xã chú trọng yếu tố pháp lí và tiêu chuẩn thị trường.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng yêu cầu Bước 3 & Bước 4.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_tf4-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nMột hợp tác xã nông sản lập kế hoạch kinh doanh dài hạn 7 năm để xuất khẩu thanh long sấy dẻo sang thị trường Nhật Bản. Hợp tác xã đầu tư dây chuyền sấy đạt chuẩn an toàn thực phẩm, đăng kí mã số vùng trồng và ký hợp đồng bao tiêu nguyên liệu.\n\n**Ý c) Ký hợp đồng bao tiêu nguyên liệu giúp giảm rủi ro thiếu hụt đầu vào hoặc biến động giá thu mua.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Chủ động kiểm soát rủi ro chuỗi cung ứng.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b5_tf4-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nMột hợp tác xã nông sản lập kế hoạch kinh doanh dài hạn 7 năm để xuất khẩu thanh long sấy dẻo sang thị trường Nhật Bản. Hợp tác xã đầu tư dây chuyền sấy đạt chuẩn an toàn thực phẩm, đăng kí mã số vùng trồng và ký hợp đồng bao tiêu nguyên liệu.\n\n**Ý d) Vì đã có kế hoạch dài hạn 7 năm nên hợp tác xã không cần theo dõi hay cập nhật kế hoạch hằng năm.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Kế hoạch dài hạn phải được chia nhỏ và điều chỉnh định kì theo thực tế thị trường.",
+      "difficulty": "VERY_HARD",
+      "score": 0.28,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 5",
+        "đúng – sai"
+      ]
+    }
+  ]
+}

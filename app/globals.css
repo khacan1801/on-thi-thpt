@@ -105,6 +105,31 @@
     @apply text-center;
   }
 
+  .article-content .table-wrap {
+    @apply overflow-x-auto rounded-lg border border-border;
+  }
+
+  .article-content .data-table {
+    @apply w-full border-collapse text-sm;
+  }
+
+  .article-content .data-table th,
+  .article-content .data-table td {
+    @apply border-b border-r border-border px-3 py-2 text-right last:border-r-0;
+  }
+
+  .article-content .data-table th {
+    @apply bg-secondary font-semibold text-foreground first:text-left;
+  }
+
+  .article-content .data-table tbody tr:last-child td {
+    @apply border-b-0;
+  }
+
+  .article-content .data-table td.cell-label {
+    @apply text-left font-medium text-foreground;
+  }
+
   .map-scroll {
     scrollbar-width: thin;
     scrollbar-color: hsl(var(--border)) transparent;

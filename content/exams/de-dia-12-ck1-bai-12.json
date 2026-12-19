@@ -1,0 +1,1153 @@
+{
+  "id": "de-dia-12-ck1-bai-12",
+  "title": "Ôn tập cuối kì 1 Địa lí 12 – Bài 12: Vấn đề phát triển ngành nông nghiệp",
+  "slug": "de-dia-12-ck1-bai-12",
+  "description": "Bộ câu hỏi ôn tập cuối học kì 1 môn Địa lí 12 (Bài 12: Vấn đề phát triển ngành nông nghiệp). Gồm câu hỏi trắc nghiệm bốn lựa chọn, các nhận định đúng – sai (đã tách thành câu hai lựa chọn) và bài tập trả lời ngắn kèm bảng số liệu và hướng dẫn tính chi tiết.",
+  "subject": "dia-li",
+  "grade": 12,
+  "type": "TOPIC_TEST",
+  "durationMinutes": 45,
+  "totalScore": 10,
+  "examYear": 2026,
+  "examCode": "DIA12-CK1-B12",
+  "isFree": true,
+  "isFeatured": false,
+  "publishedAt": "2026-12-19T08:00:00+07:00",
+  "updatedAt": "2026-12-19T08:00:00+07:00",
+  "questions": [
+    {
+      "id": "ck1-b12_p1_c1",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "Xu hướng mới của phát triển nông nghiệp Việt Nam hiện nay là hướng tới",
+      "options": [
+        {
+          "key": "A",
+          "text": "nông nghiệp thông minh."
+        },
+        {
+          "key": "B",
+          "text": "tập trung sản lượng lớn."
+        },
+        {
+          "key": "C",
+          "text": "khai thác tài nguyên sẵn có."
+        },
+        {
+          "key": "D",
+          "text": "chuyển đổi mục đích rừng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Nông nghiệp Việt Nam hiện nay hướng tới nông nghiệp thông minh, công nghệ cao, xanh và bền vững.\n• Loại B, C: Chỉ tập trung sản lượng hoặc khai thác tài nguyên thô là hướng cũ, kém bền vững.\n• Loại D: Phải bảo vệ rừng chứ không chuyển đổi mục đích rừng.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b12_p1_c2",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "Nhân tố có tính chất quyết định đến sự phát triển nền nông nghiệp nhiệt đới của nước ta là",
+      "options": [
+        {
+          "key": "A",
+          "text": "địa hình đa dạng."
+        },
+        {
+          "key": "B",
+          "text": "đất feralit."
+        },
+        {
+          "key": "C",
+          "text": "khí hậu nhiệt đới."
+        },
+        {
+          "key": "D",
+          "text": "nguồn nước."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Chọn C: Khí hậu nhiệt đới (ẩm gió mùa) là nhân tố quyết định nền nông nghiệp nhiệt đới nước ta.\n• Loại A, B, D: Địa hình, đất, nước là các nhân tố góp phần tạo sự đa dạng sản phẩm, không quyết định tính chất nhiệt đới.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b12_p1_c3",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "Vùng có sản lượng lúa lớn nhất nước ta là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đồng bằng sông Cửu Long."
+        },
+        {
+          "key": "B",
+          "text": "Đông Nam Bộ."
+        },
+        {
+          "key": "C",
+          "text": "Bắc Trung Bộ."
+        },
+        {
+          "key": "D",
+          "text": "Đồng bằng sông Hồng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Đồng bằng sông Cửu Long là vùng có diện tích và sản lượng lúa lớn nhất cả nước.\n• Loại B, C, D: Sản lượng lúa thấp hơn nhiều so với ĐBSCL.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b12_p1_c4",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "Trong cơ cấu giá trị sản xuất ngành trồng trọt ở nước ta, loại cây trồng chiếm tỉ trọng cao nhất là",
+      "options": [
+        {
+          "key": "A",
+          "text": "cây lương thực."
+        },
+        {
+          "key": "B",
+          "text": "cây rau đậu."
+        },
+        {
+          "key": "C",
+          "text": "cây công nghiệp."
+        },
+        {
+          "key": "D",
+          "text": "cây ăn quả."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Cây lương thực (chủ yếu là lúa) vẫn chiếm tỉ trọng cao nhất trong cơ cấu giá trị sản xuất ngành trồng trọt.\n• Loại B, C, D: Tỉ trọng nhỏ hơn cây lương thực.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b12_p1_c5",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "Trong điều kiện thiên nhiên nhiệt đới ẩm gió mùa, để sản xuất nông nghiệp ổn định thì nhiệm vụ quan trọng luôn phải là",
+      "options": [
+        {
+          "key": "A",
+          "text": "phòng chống thiên tai, sâu bệnh, dịch bệnh."
+        },
+        {
+          "key": "B",
+          "text": "sử dụng nhiều loại phân bón và thuốc trừ sâu."
+        },
+        {
+          "key": "C",
+          "text": "có chính sách phát triển nông nghiệp đúng đắn."
+        },
+        {
+          "key": "D",
+          "text": "phát triển công nghiệp chế biến gắn thị trường."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Khí hậu nhiệt đới ẩm gió mùa thường xuyên có thiên tai, sâu bệnh, dịch bệnh nên phòng chống là nhiệm vụ thường trực để sản xuất ổn định.\n• Loại B: Lạm dụng phân bón, thuốc trừ sâu gây ô nhiễm.\n• Loại C, D: Là giải pháp phát triển kinh tế - thị trường, không trực tiếp xử lí rủi ro tự nhiên.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b12_p1_c6",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "Chăn nuôi lợn phát triển mạnh ở Đồng bằng sông Hồng do nguyên nhân chủ yếu nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cơ sở thức ăn đảm bảo và thị trường lớn."
+        },
+        {
+          "key": "B",
+          "text": "Lao động dồi dào và giàu kinh nghiệm."
+        },
+        {
+          "key": "C",
+          "text": "Vị trí địa lí, điều kiện tự nhiên thuận lợi."
+        },
+        {
+          "key": "D",
+          "text": "Cơ sở hạ tầng, vật chất kĩ thuật hiện đại."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: ĐB sông Hồng giàu phụ phẩm lương thực (cơ sở thức ăn đảm bảo) và đông dân (thị trường tiêu thụ lớn).\n• Loại B, C, D: Là điều kiện hỗ trợ, không phải hai nhân tố kinh tế quyết định trực tiếp quy mô đàn lợn.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b12_p1_c7",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "Giải pháp trọng tâm để nông nghiệp nước ta vừa thích ứng với biến đổi khí hậu, vừa tham gia hiệu quả vào chuỗi giá trị toàn cầu là",
+      "options": [
+        {
+          "key": "A",
+          "text": "đẩy mạnh ứng dụng công nghệ, sản xuất theo chuỗi giá trị."
+        },
+        {
+          "key": "B",
+          "text": "tập trung khai thác tối đa mọi nguồn tài nguyên thô sẵn có."
+        },
+        {
+          "key": "C",
+          "text": "hạn chế việc thu hút vốn đầu tư vào ngành nông nghiệp."
+        },
+        {
+          "key": "D",
+          "text": "chỉ phát triển các loại nông sản tiêu dùng tại địa phương."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Ứng dụng công nghệ giúp thích ứng biến đổi khí hậu; sản xuất theo chuỗi giá trị giúp tham gia sâu vào chuỗi giá trị toàn cầu.\n• Loại B, C, D: Đều hạn chế năng suất, vốn đầu tư và đầu ra xuất khẩu.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b12_p1_c8",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "Theo bảng số liệu, nhận xét nào đúng về sự thay đổi số lượng bò và sản lượng thịt bò của nước ta, giai đoạn 2015 - 2024?\n\n| Năm | 2015 | 2017 | 2019 | 2020 | 2024 |\n| --- | --- | --- | --- | --- | --- |\n| Số lượng bò (nghìn con) | 5749,9 | 6285,3 | 6278 | 6325,5 | 6212,2 |\n| Sản lượng thịt bò (nghìn tấn) | 346,2 | 394,1 | 430,7 | 441,5 | 490,9 |",
+      "options": [
+        {
+          "key": "A",
+          "text": "Số lượng bò tăng nhanh hơn sản lượng thịt bò."
+        },
+        {
+          "key": "B",
+          "text": "Sản lượng thịt bò giảm liên tục."
+        },
+        {
+          "key": "C",
+          "text": "Số lượng bò tăng liên tục."
+        },
+        {
+          "key": "D",
+          "text": "Sản lượng thịt bò tăng nhanh hơn số lượng bò."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "**Đáp án: D.** • Chọn D: Sản lượng thịt bò tăng ~41,8% (346,2 → 490,9), nhanh hơn số lượng bò tăng ~8,0% (5749,9 → 6212,2).\n• Loại A: Ngược với kết quả tính.\n• Loại B: Sai vì thịt bò tăng liên tục.\n• Loại C: Sai vì số lượng bò giảm năm 2019 và 2024.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b12_p1_c9",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "Theo bảng số liệu, nhận xét nào đúng về sự thay đổi sản lượng một số cây ăn quả của nước ta giai đoạn 2015 - 2024?\n\n| Năm (nghìn tấn) | 2015 | 2017 | 2020 | 2024 |\n| --- | --- | --- | --- | --- |\n| Xoài | 709,7 | 739,5 | 894,8 | 1051,6 |\n| Nhãn | 507 | 495,4 | 568,2 | 591,5 |\n| Bưởi | 471,9 | 562 | 932 | 1224,4 |",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xoài tăng nhanh hơn bưởi."
+        },
+        {
+          "key": "B",
+          "text": "Xoài tăng nhiều hơn bưởi."
+        },
+        {
+          "key": "C",
+          "text": "Bưởi tăng nhanh hơn nhãn."
+        },
+        {
+          "key": "D",
+          "text": "Nhãn tăng nhiều hơn xoài."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Chọn C: Bưởi tăng ~159,5% (471,9 → 1224,4), nhanh hơn nhãn tăng ~16,7% (507 → 591,5).\n• Loại A, B: Sai vì xoài tăng 341,9 nghìn tấn (~48,2%), ít và chậm hơn bưởi (tăng 752,5 nghìn tấn, ~159,5%).\n• Loại D: Sai vì nhãn tăng 84,5 nghìn tấn < xoài tăng 341,9 nghìn tấn.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b12_p1_c10",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "Theo biểu đồ số lượng bò và sản lượng thịt bò giai đoạn 2017 - 2024, nhận xét nào đúng?\n\n| Năm | 2017 | 2021 | 2023 | 2024 |\n| --- | --- | --- | --- | --- |\n| Số lượng bò (nghìn con) | 6285,3 | 6365,3 | 6331,9 | 6212,2 |\n| Sản lượng thịt bò (nghìn tấn) | 394,1 | 466,4 | 489,6 | 490,9 |",
+      "options": [
+        {
+          "key": "A",
+          "text": "Số lượng bò và sản lượng thịt bò tăng liên tục."
+        },
+        {
+          "key": "B",
+          "text": "Số lượng bò và sản lượng thịt bò giảm liên tục."
+        },
+        {
+          "key": "C",
+          "text": "Năm 2024 so với năm 2017, sản lượng thịt bò tăng hơn 1,2 lần."
+        },
+        {
+          "key": "D",
+          "text": "Năm 2024 so với năm 2017, số lượng bò tăng 73,1 nghìn con."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Chọn C: Năm 2024 so với 2017, sản lượng thịt bò tăng 490,9 / 394,1 ≈ 1,25 > 1,2 lần.\n• Loại A, B: Sai vì số lượng bò tăng rồi giảm (6285,3 → 6365,3 → 6331,9 → 6212,2), không tăng/giảm liên tục.\n• Loại D: Sai vì năm 2024 so với 2017, số lượng bò GIẢM 73,1 nghìn con.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b12_p1_c11",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "Để thể hiện đồng thời quy mô số lượng bò (nghìn con) và sản lượng thịt bò (nghìn tấn) của nước ta giai đoạn 2015 - 2024, biểu đồ nào thích hợp nhất?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Miền."
+        },
+        {
+          "key": "B",
+          "text": "Tròn."
+        },
+        {
+          "key": "C",
+          "text": "Kết hợp."
+        },
+        {
+          "key": "D",
+          "text": "Cột chồng."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Chọn C: Hai đối tượng khác đơn vị tính (nghìn con và nghìn tấn) thể hiện đồng thời quy mô qua nhiều năm dùng biểu đồ kết hợp (cột + đường).\n• Loại A, B, D: Miền, tròn, cột chồng dùng cho cơ cấu hoặc các đối tượng cùng đơn vị.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b12_p2_c1-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNgành trồng cây công nghiệp ở nước ta đang được phát triển theo chiều sâu, gắn với công nghiệp chế biến và tiêu thụ sản phẩm... Năm 2024, diện tích chiếm 17,9%. Việt Nam xuất khẩu cà phê, hồ tiêu, điều hàng đầu thế giới.\n\n**Ý a) Cây công nghiệp là nhóm cây trồng có đóng góp quan trọng vào giá trị xuất khẩu của ngành nông nghiệp.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng vai trò xuất khẩu hàng đầu.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b12_p2_c1-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNgành trồng cây công nghiệp ở nước ta đang được phát triển theo chiều sâu, gắn với công nghiệp chế biến và tiêu thụ sản phẩm... Năm 2024, diện tích chiếm 17,9%. Việt Nam xuất khẩu cà phê, hồ tiêu, điều hàng đầu thế giới.\n\n**Ý b) Sự phát triển bền vững của cây công nghiệp lâu năm đòi hỏi sự liên kết chặt chẽ giữa vùng nguyên liệu và nhà máy chế biến.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Giúp nâng cao giá trị và ổn định đầu ra.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b12_p2_c1-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNgành trồng cây công nghiệp ở nước ta đang được phát triển theo chiều sâu, gắn với công nghiệp chế biến và tiêu thụ sản phẩm... Năm 2024, diện tích chiếm 17,9%. Việt Nam xuất khẩu cà phê, hồ tiêu, điều hàng đầu thế giới.\n\n**Ý c) Nước ta phát triển cây công nghiệp chủ yếu dựa vào việc mở rộng tối đa diện tích canh tác sang các vùng đất mới.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Phát triển theo chiều sâu, gắn chế biến và tiêu thụ.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b12_p2_c1-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNgành trồng cây công nghiệp ở nước ta đang được phát triển theo chiều sâu, gắn với công nghiệp chế biến và tiêu thụ sản phẩm... Năm 2024, diện tích chiếm 17,9%. Việt Nam xuất khẩu cà phê, hồ tiêu, điều hàng đầu thế giới.\n\n**Ý d) Việc tham gia vào các chuỗi giá trị toàn cầu giúp nâng cao vị thế và giá trị của nông sản xuất khẩu Việt Nam.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng xu hướng.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b12_p2_c2-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nDiện tích một số cây công nghiệp lâu năm ở nước ta (nghìn ha):\n\n| Năm | Tổng | Chè | Cà phê | Cao su | Hồ tiêu |\n| --- | --- | --- | --- | --- | --- |\n| 2010 | 2010,5 | 129,9 | 554,8 | 748,7 | 51,3 |\n| 2024 | 2168,8 | 121,9 | 731,9 | 909,3 | 109,8 |\n\n**Ý a) Năm 2024 diện tích cây cao su lớn nhất.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** 909,3 nghìn ha là lớn nhất trong bảng.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b12_p2_c2-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nDiện tích một số cây công nghiệp lâu năm ở nước ta (nghìn ha):\n\n| Năm | Tổng | Chè | Cà phê | Cao su | Hồ tiêu |\n| --- | --- | --- | --- | --- | --- |\n| 2010 | 2010,5 | 129,9 | 554,8 | 748,7 | 51,3 |\n| 2024 | 2168,8 | 121,9 | 731,9 | 909,3 | 109,8 |\n\n**Ý b) Diện tích cây cà phê có tốc độ tăng nhanh hơn hồ tiêu.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Cà phê tăng ~1,32 lần; hồ tiêu tăng ~2,14 lần.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b12_p2_c2-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nDiện tích một số cây công nghiệp lâu năm ở nước ta (nghìn ha):\n\n| Năm | Tổng | Chè | Cà phê | Cao su | Hồ tiêu |\n| --- | --- | --- | --- | --- | --- |\n| 2010 | 2010,5 | 129,9 | 554,8 | 748,7 | 51,3 |\n| 2024 | 2168,8 | 121,9 | 731,9 | 909,3 | 109,8 |\n\n**Ý c) Tỉ lệ diện tích các cây công nghiệp đều tăng.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Chè giảm từ 129,9 xuống 121,9 nghìn ha.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b12_p2_c2-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nDiện tích một số cây công nghiệp lâu năm ở nước ta (nghìn ha):\n\n| Năm | Tổng | Chè | Cà phê | Cao su | Hồ tiêu |\n| --- | --- | --- | --- | --- | --- |\n| 2010 | 2010,5 | 129,9 | 554,8 | 748,7 | 51,3 |\n| 2024 | 2168,8 | 121,9 | 731,9 | 909,3 | 109,8 |\n\n**Ý d) Diện tích cây công nghiệp lâu năm tăng là do mang lại giá trị kinh tế cao.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Phù hợp thực tế.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b12_p2_c3-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNgành chăn nuôi ngày càng có vai trò quan trọng. Năm 2024, giá trị sản xuất chiếm 30,6% tổng giá trị sản xuất nông nghiệp. Chăn nuôi lợn và gia cầm không chỉ gắn với vùng lương thực mà còn dựa vào thức ăn công nghiệp và trang trại tập trung.\n\n**Ý a) Ngành chăn nuôi đang có sự chuyển dịch tăng dần về tỉ trọng trong cơ cấu giá trị sản xuất nông nghiệp.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Chiếm 30,6% năm 2024.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b12_p2_c3-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNgành chăn nuôi ngày càng có vai trò quan trọng. Năm 2024, giá trị sản xuất chiếm 30,6% tổng giá trị sản xuất nông nghiệp. Chăn nuôi lợn và gia cầm không chỉ gắn với vùng lương thực mà còn dựa vào thức ăn công nghiệp và trang trại tập trung.\n\n**Ý b) Chăn nuôi lợn và gia cầm tập trung nhiều ở các đồng bằng do gần nguồn thức ăn và thị trường tiêu thụ lớn.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng đặc điểm phân bố.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b12_p2_c3-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNgành chăn nuôi ngày càng có vai trò quan trọng. Năm 2024, giá trị sản xuất chiếm 30,6% tổng giá trị sản xuất nông nghiệp. Chăn nuôi lợn và gia cầm không chỉ gắn với vùng lương thực mà còn dựa vào thức ăn công nghiệp và trang trại tập trung.\n\n**Ý c) Hiện nay, chăn nuôi gia súc lớn ở nước ta chỉ phát triển dựa vào các đồng cỏ tự nhiên ở vùng đồi núi.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Còn gắn với mô hình trang trại, thức ăn công nghiệp và phụ phẩm.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b12_p2_c3-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNgành chăn nuôi ngày càng có vai trò quan trọng. Năm 2024, giá trị sản xuất chiếm 30,6% tổng giá trị sản xuất nông nghiệp. Chăn nuôi lợn và gia cầm không chỉ gắn với vùng lương thực mà còn dựa vào thức ăn công nghiệp và trang trại tập trung.\n\n**Ý d) Phát triển chăn nuôi theo hướng công nghiệp, an toàn sinh học là giải pháp tất yếu để hạn chế rủi ro từ dịch bệnh.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng định hướng hiện đại hóa.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b12_p2_c4-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nSố lượng trâu, bò và gia cầm ở nước ta giai đoạn 2010 - 2024 (triệu con):\n\n| Năm | 2010 | 2015 | 2024 |\n| --- | --- | --- | --- |\n| Trâu | 2,9 | 2,6 | 2,0 |\n| Bò | 5,9 | 5,7 | 6,2 |\n| Gia cầm | 301,9 | 369,5 | 584,1 |\n\n**Ý a) Số lượng trâu tăng, bò tăng còn gia cầm giảm.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Trâu giảm (2,9 → 2,0), gia cầm tăng (301,9 → 584,1).",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b12_p2_c4-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nSố lượng trâu, bò và gia cầm ở nước ta giai đoạn 2010 - 2024 (triệu con):\n\n| Năm | 2010 | 2015 | 2024 |\n| --- | --- | --- | --- |\n| Trâu | 2,9 | 2,6 | 2,0 |\n| Bò | 5,9 | 5,7 | 6,2 |\n| Gia cầm | 301,9 | 369,5 | 584,1 |\n\n**Ý b) Tốc độ tăng trưởng của đàn gia cầm nhanh nhất.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Tăng gần 1,94 lần (nhanh nhất).",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b12_p2_c4-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nSố lượng trâu, bò và gia cầm ở nước ta giai đoạn 2010 - 2024 (triệu con):\n\n| Năm | 2010 | 2015 | 2024 |\n| --- | --- | --- | --- |\n| Trâu | 2,9 | 2,6 | 2,0 |\n| Bò | 5,9 | 5,7 | 6,2 |\n| Gia cầm | 301,9 | 369,5 | 584,1 |\n\n**Ý c) Số lượng bò giảm nhanh do sự thay đổi mục đích nuôi.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Bò tăng từ 5,9 lên 6,2 triệu con.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b12_p2_c4-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nSố lượng trâu, bò và gia cầm ở nước ta giai đoạn 2010 - 2024 (triệu con):\n\n| Năm | 2010 | 2015 | 2024 |\n| --- | --- | --- | --- |\n| Trâu | 2,9 | 2,6 | 2,0 |\n| Bò | 5,9 | 5,7 | 6,2 |\n| Gia cầm | 301,9 | 369,5 | 584,1 |\n\n**Ý d) Số lượng trâu giảm do sự thay đổi mục đích nuôi và hiệu quả kinh tế chưa thật cao.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Sức kéo cơ giới thay thế dần trâu.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b12_p2_c5-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nDiện tích và sản lượng cà phê của nước ta, giai đoạn 2015 - 2024:\n\n| Năm | 2015 | 2017 | 2019 | 2024 |\n| --- | --- | --- | --- | --- |\n| Diện tích (nghìn ha) | 643,3 | 664,6 | 688,7 | 731,9 |\n| Sản lượng (nghìn tấn) | 1473,4 | 1575,3 | 1684 | 2015,2 |\n\n**Ý a) Diện tích và sản lượng cà phê của nước ta tăng liên tục từ năm 2015 đến 2024.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Cả hai dãy số đều tăng liên tục.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b12_p2_c5-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nDiện tích và sản lượng cà phê của nước ta, giai đoạn 2015 - 2024:\n\n| Năm | 2015 | 2017 | 2019 | 2024 |\n| --- | --- | --- | --- | --- |\n| Diện tích (nghìn ha) | 643,3 | 664,6 | 688,7 | 731,9 |\n| Sản lượng (nghìn tấn) | 1473,4 | 1575,3 | 1684 | 2015,2 |\n\n**Ý b) Diện tích cà phê có tốc độ tăng trưởng nhanh hơn so với sản lượng trong giai đoạn trên.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Diện tích tăng ~13,8% < sản lượng tăng ~36,8%.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b12_p2_c5-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nDiện tích và sản lượng cà phê của nước ta, giai đoạn 2015 - 2024:\n\n| Năm | 2015 | 2017 | 2019 | 2024 |\n| --- | --- | --- | --- | --- |\n| Diện tích (nghìn ha) | 643,3 | 664,6 | 688,7 | 731,9 |\n| Sản lượng (nghìn tấn) | 1473,4 | 1575,3 | 1684 | 2015,2 |\n\n**Ý c) Diện tích cà phê tăng do việc phát triển các vùng chuyên canh, đáp ứng nhu cầu thị trường.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng thực tiễn.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b12_p2_c5-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nDiện tích và sản lượng cà phê của nước ta, giai đoạn 2015 - 2024:\n\n| Năm | 2015 | 2017 | 2019 | 2024 |\n| --- | --- | --- | --- | --- |\n| Diện tích (nghìn ha) | 643,3 | 664,6 | 688,7 | 731,9 |\n| Sản lượng (nghìn tấn) | 1473,4 | 1575,3 | 1684 | 2015,2 |\n\n**Ý d) Biểu đồ kết hợp là dạng biểu đồ thích hợp nhất để thể hiện quy mô diện tích và sản lượng cà phê của nước ta, giai đoạn 2015 - 2024.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Hai đơn vị tính khác nhau dùng biểu đồ kết hợp.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b12_p3_c1",
+      "partName": "Phần III. Trả lời ngắn",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "FILL_IN",
+      "content": "Năm 2024, số dân nước ta là 101,3 triệu người, sản lượng lúa là 43,46 triệu tấn. Sản lượng lúa bình quân theo đầu người năm 2024 là bao nhiêu kg/người (làm tròn đến hàng đơn vị)?",
+      "options": [],
+      "correctAnswer": [
+        "429",
+        "429kg/người",
+        "429 kg/người"
+      ],
+      "explanation": "**Đáp án: 429 kg/người.**\n\nCông thức: Bình quân lúa đầu người (kg/người) = Sản lượng (kg) / Dân số (người)\nLưu ý đổi đơn vị: 1 triệu tấn = 1.000 triệu kg (nên nhân tử số thêm 1000 khi cùng tính theo triệu).\nThay số: (43,46 × 1000) / 101,3 = 43460 / 101,3 ≈ 429,02\nLàm tròn hàng đơn vị: 429 kg/người.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "trả lời ngắn"
+      ]
+    },
+    {
+      "id": "ck1-b12_p3_c2",
+      "partName": "Phần III. Trả lời ngắn",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "FILL_IN",
+      "content": "Số lượng lợn 2020: 23202,8 và 2024: 26519,4 (nghìn con); gia cầm 2020: 524,2 và 2024: 584,1 (triệu con). Chênh lệch tốc độ tăng trưởng năm 2024 so với 2020 giữa số lượng lợn và gia cầm là bao nhiêu % (làm tròn đến một chữ số thập phân)?",
+      "options": [],
+      "correctAnswer": [
+        "2,9",
+        "2.9",
+        "2,9%",
+        "2,9 %",
+        "2.9%",
+        "2.9 %"
+      ],
+      "explanation": "**Đáp án: 2,9 %.**\n\nCông thức:\n• Tốc độ tăng trưởng (%) = (Năm 2024 / Năm 2020) × 100%\n• Chênh lệch = Tốc độ tăng trưởng lợn − Tốc độ tăng trưởng gia cầm\nThay số:\n• Lợn: (26519,4 / 23202,8) × 100% ≈ 114,29%\n• Gia cầm: (584,1 / 524,2) × 100% ≈ 111,43%\n• Chênh lệch: 114,29% − 111,43% = 2,86% ≈ 2,9%.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "trả lời ngắn"
+      ]
+    },
+    {
+      "id": "ck1-b12_p3_c3",
+      "partName": "Phần III. Trả lời ngắn",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "FILL_IN",
+      "content": "Theo bảng số dân và sản lượng lương thực có hạt (2015: dân 91713,3 nghìn, SL 50379,5 nghìn tấn; 2024: dân 101343,8 nghìn, SL 47854,6 nghìn tấn), bình quân lương thực đầu người giảm đi bao nhiêu kg/người (làm tròn đến một chữ số thập phân)?",
+      "options": [],
+      "correctAnswer": [
+        "77,1",
+        "77.1",
+        "77,1kg/người",
+        "77,1 kg/người",
+        "77.1kg/người",
+        "77.1 kg/người"
+      ],
+      "explanation": "**Đáp án: 77,1 kg/người.**\n\nCông thức: Bình quân LT (kg/người) = [Sản lượng (nghìn tấn) × 1000] / Dân số (nghìn người)\nLưu ý đổi đơn vị: 1 nghìn tấn = 1000 nghìn kg.\nThay số:\n• Năm 2015: (50379,5 × 1000) / 91713,3 ≈ 549,32 kg/người\n• Năm 2024: (47854,6 × 1000) / 101343,8 ≈ 472,20 kg/người\n• Mức giảm: 549,32 − 472,20 = 77,12 ≈ 77,1 kg/người.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "trả lời ngắn"
+      ]
+    },
+    {
+      "id": "ck1-b12_p3_c4",
+      "partName": "Phần III. Trả lời ngắn",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "FILL_IN",
+      "content": "Diện tích và sản lượng lúa cả năm: 2020 (7278,9 nghìn ha; 42764,8 nghìn tấn); 2024 (7130,0 nghìn ha; 43462,6 nghìn tấn). Năng suất lúa năm 2024 tăng thêm bao nhiêu tạ/ha so với năm 2020 (làm tròn đến hai chữ số thập phân)?",
+      "options": [],
+      "correctAnswer": [
+        "2,21",
+        "2.21",
+        "2,21tạ/ha",
+        "2,21 tạ/ha",
+        "2.21tạ/ha",
+        "2.21 tạ/ha"
+      ],
+      "explanation": "**Đáp án: 2,21 tạ/ha.**\n\nCông thức: Năng suất (tạ/ha) = [Sản lượng (tấn) × 10] / Diện tích (ha)\nLưu ý đổi đơn vị: 1 tấn = 10 tạ (nghìn tấn và nghìn ha triệt tiêu \"nghìn\").\nThay số:\n• Năm 2020: (42764,8 × 10) / 7278,9 ≈ 58,75 tạ/ha\n• Năm 2024: (43462,6 × 10) / 7130,0 ≈ 60,96 tạ/ha\n• Mức tăng: 60,96 − 58,75 = 2,21 tạ/ha.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "trả lời ngắn"
+      ]
+    },
+    {
+      "id": "ck1-b12_p3_c5",
+      "partName": "Phần III. Trả lời ngắn",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "FILL_IN",
+      "content": "Năm 2024, tổng sản lượng lương thực có hạt là 47854,6 nghìn tấn (Lúa: 43451,6; Ngô: 4402,2). Tỉ trọng sản lượng lúa cao hơn tỉ trọng sản lượng ngô bao nhiêu % (làm tròn đến một chữ số thập phân)?",
+      "options": [],
+      "correctAnswer": [
+        "81,6",
+        "81.6",
+        "81,6%",
+        "81,6 %",
+        "81.6%",
+        "81.6 %"
+      ],
+      "explanation": "**Đáp án: 81,6 %.**\n\nCông thức:\n• Tỉ trọng (%) = (Sản lượng thành phần / Tổng sản lượng) × 100%\n• Chênh lệch = Tỉ trọng lúa − Tỉ trọng ngô\nThay số:\n• Lúa: (43451,6 / 47854,6) × 100% ≈ 90,80%\n• Ngô: (4402,2 / 47854,6) × 100% ≈ 9,20%\n• Chênh lệch: 90,80% − 9,20% = 81,6%.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "trả lời ngắn"
+      ]
+    },
+    {
+      "id": "ck1-b12_p3_c6",
+      "partName": "Phần III. Trả lời ngắn",
+      "topic": "topic-dia-b12-nganh-nong-nghiep",
+      "type": "FILL_IN",
+      "content": "Năm 2024, diện tích cây hàng năm gồm: cây lương thực có hạt 7998,8; cây công nghiệp 420,1; cây hàng năm khác 2239,8 (nghìn ha). Tỉ trọng diện tích cây lương thực có hạt cao hơn cây công nghiệp bao nhiêu % (làm tròn đến một chữ số thập phân)?",
+      "options": [],
+      "correctAnswer": [
+        "71,1",
+        "71.1",
+        "71,1%",
+        "71,1 %",
+        "71.1%",
+        "71.1 %"
+      ],
+      "explanation": "**Đáp án: 71,1 %.**\n\nCông thức:\n• Tổng = Cộng tất cả các loại cây hàng năm\n• Tỉ trọng (%) = (Diện tích từng loại / Tổng) × 100%\nThay số:\n• Tổng: 7998,8 + 420,1 + 2239,8 = 10658,7 (nghìn ha)\n• LT có hạt: (7998,8 / 10658,7) × 100% ≈ 75,04%\n• Cây công nghiệp: (420,1 / 10658,7) × 100% ≈ 3,94%\n• Chênh lệch: 75,04% − 3,94% = 71,1%.",
+      "difficulty": "HARD",
+      "score": 0.28,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 12",
+        "trả lời ngắn"
+      ]
+    }
+  ]
+}

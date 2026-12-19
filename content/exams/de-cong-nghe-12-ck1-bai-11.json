@@ -1,0 +1,1371 @@
+{
+  "id": "de-cong-nghe-12-ck1-bai-11",
+  "title": "Ôn tập cuối kì 1 Công nghệ 12 – Bài 11: An toàn điện",
+  "slug": "de-cong-nghe-12-ck1-bai-11",
+  "description": "Bộ câu hỏi ôn tập cuối học kì 1 môn Công nghệ 12 – Điện – Điện tử (Bài 11: An toàn điện). Gồm 40 câu hỏi luyện tập (các nhận định đúng – sai đã tách thành từng câu hai lựa chọn) kèm đáp án và giải thích.",
+  "subject": "cong-nghe",
+  "grade": 12,
+  "type": "TOPIC_TEST",
+  "durationMinutes": 45,
+  "totalScore": 10,
+  "examYear": 2026,
+  "examCode": "CN12-CK1-B11",
+  "isFree": true,
+  "isFeatured": false,
+  "publishedAt": "2026-12-19T08:00:00+07:00",
+  "updatedAt": "2026-12-19T08:00:00+07:00",
+  "questions": [
+    {
+      "id": "ck1-cn_p1_97",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "Mục tiêu của an toàn điện là bảo đảm an toàn cho những đối tượng nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chỉ người vận hành nhà máy."
+        },
+        {
+          "key": "B",
+          "text": "Chỉ đồ dùng điện đắt tiền."
+        },
+        {
+          "key": "C",
+          "text": "Chỉ dây dẫn ngoài trời."
+        },
+        {
+          "key": "D",
+          "text": "Con người, thiết bị và hệ thống điện."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng: D. An toàn điện bao gồm con người và toàn hệ thống.",
+      "difficulty": "EASY",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_98",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "Hành vi nào tạo nguy cơ tiếp xúc trực tiếp với phần mang điện?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quan sát sơ đồ trên giấy."
+        },
+        {
+          "key": "B",
+          "text": "Đứng ngoài khu vực cảnh báo."
+        },
+        {
+          "key": "C",
+          "text": "Đọc nhãn công suất khi thiết bị đã cách li."
+        },
+        {
+          "key": "D",
+          "text": "Chạm vào lõi dây pha bị hở."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng: D. Lõi dây pha đang có điện là phần mang điện trực tiếp.",
+      "difficulty": "EASY",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_99",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "Thiết bị có vỏ kim loại cần biện pháp nào để giảm nguy cơ khi rò điện ra vỏ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nối đất bảo vệ đúng yêu cầu."
+        },
+        {
+          "key": "B",
+          "text": "Sơn lại nhãn công suất."
+        },
+        {
+          "key": "C",
+          "text": "Bỏ dây bảo vệ để giảm dòng rò."
+        },
+        {
+          "key": "D",
+          "text": "Chỉ tăng chiều dài dây pha."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng: A. Nối đất bảo vệ là biện pháp an toàn cho vỏ kim loại.",
+      "difficulty": "EASY",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_100",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "Trong ổ cắm ba chấu có hệ thống nối đất đúng, chấu bảo vệ nối với đâu?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dây bảo vệ nối đất PE."
+        },
+        {
+          "key": "B",
+          "text": "Dây pha thứ hai tùy ý."
+        },
+        {
+          "key": "C",
+          "text": "Dây tín hiệu internet."
+        },
+        {
+          "key": "D",
+          "text": "Đầu ra công tắc đèn."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng: A. Chấu bảo vệ có chức năng riêng, không phải dây cấp pha.",
+      "difficulty": "EASY",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_101",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "Thiết bị nào có chức năng bảo vệ dòng rò được nêu rõ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cầu dao bằng tay không kèm bảo vệ."
+        },
+        {
+          "key": "B",
+          "text": "Công tơ một pha thông thường."
+        },
+        {
+          "key": "C",
+          "text": "MCB chỉ bảo vệ quá dòng."
+        },
+        {
+          "key": "D",
+          "text": "RCBO có bảo vệ dòng rò và quá dòng."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng: D. Phải chọn thiết bị có chức năng dòng rò, không suy từ mọi aptomat.",
+      "difficulty": "EASY",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_102",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "Trong bảo dưỡng, sửa chữa điện, cần thực hiện việc nào trước thao tác đấu nối?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cắt, cách li nguồn và kiểm tra hết điện."
+        },
+        {
+          "key": "B",
+          "text": "Chỉ tắt đèn trong phòng."
+        },
+        {
+          "key": "C",
+          "text": "Chỉ giảm độ sáng màn hình."
+        },
+        {
+          "key": "D",
+          "text": "Chỉ đi giày thông thường."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng: A. Phải bảo đảm mạch không còn mang điện trước khi làm việc.",
+      "difficulty": "EASY",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_103",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "Tủ điện cần có nắp che phần mang điện nhằm mục đích nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hạn chế tiếp xúc ngoài ý muốn."
+        },
+        {
+          "key": "B",
+          "text": "Tăng điện áp danh định."
+        },
+        {
+          "key": "C",
+          "text": "Thay thế mọi dây nối đất."
+        },
+        {
+          "key": "D",
+          "text": "Làm công tơ đo ít điện hơn."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng: A. Nắp che ngăn tiếp cận phần mang điện.",
+      "difficulty": "EASY",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_104",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "Khi thấy dây điện đứt rơi xuống đất, hành động phù hợp là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dùng vật kim loại kéo dây sang bên."
+        },
+        {
+          "key": "B",
+          "text": "Tự nhặt dây bằng tay khô."
+        },
+        {
+          "key": "C",
+          "text": "Tránh xa, cảnh báo người khác và báo đơn vị xử lí."
+        },
+        {
+          "key": "D",
+          "text": "Đến sát để xác định bằng chạm tay."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng: C. Cần tránh vùng nguy hiểm, không tự tiếp cận dây có thể mang điện.",
+      "difficulty": "EASY",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_105",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "Vì sao không nên dùng tay ướt chạm thiết bị điện?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thiết bị chắc chắn không còn nối đất."
+        },
+        {
+          "key": "B",
+          "text": "Điều kiện ẩm ướt làm tăng nguy cơ dòng điện qua người."
+        },
+        {
+          "key": "C",
+          "text": "Tay ướt làm điện áp nguồn luôn tăng gấp đôi."
+        },
+        {
+          "key": "D",
+          "text": "Công tơ sẽ ngừng hoạt động."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng: B. Ẩm ướt làm giảm khả năng cách điện của tiếp xúc.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_106",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "Vì sao không cắm nhiều đồ dùng công suất lớn vào cùng ổ kéo dài?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Điện áp định mức của ổ tự giảm về không."
+        },
+        {
+          "key": "B",
+          "text": "Tổng dòng có thể vượt khả năng chịu tải của ổ và dây."
+        },
+        {
+          "key": "C",
+          "text": "Mỗi đồ dùng sẽ tự chuyển thành máy phát."
+        },
+        {
+          "key": "D",
+          "text": "Tần số lưới sẽ tăng theo số phích cắm."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng: B. Quá tải gây nóng, hỏng cách điện và cháy.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_107",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "Đèn đã tắt khi mở công tắc. Có thể kết luận toàn bộ mạch hết điện không?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có, vì không còn ánh sáng nghĩa là không còn điện áp."
+        },
+        {
+          "key": "B",
+          "text": "Có, nếu dây điện có vỏ mới."
+        },
+        {
+          "key": "C",
+          "text": "Có, nếu bóng đèn công suất nhỏ."
+        },
+        {
+          "key": "D",
+          "text": "Không, phía trước công tắc hoặc các nhánh khác vẫn có thể mang điện."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng: D. Trạng thái tải không thay thế việc cách li và kiểm tra nguồn.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_108",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "Vì sao dây nối vào thiết bị phải chắc và đúng kĩ thuật?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Để tăng tần số dòng điện."
+        },
+        {
+          "key": "B",
+          "text": "Để dây nhỏ chịu được mọi công suất."
+        },
+        {
+          "key": "C",
+          "text": "Để tránh tiếp xúc kém, phát nóng và nguy cơ mất an toàn."
+        },
+        {
+          "key": "D",
+          "text": "Để không cần lớp cách điện."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng: C. Mối nối kém có thể có điện trở tiếp xúc lớn và phát nóng.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_109",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "Cắt nguồn rồi treo biển thông báo khi sửa chữa nhằm mục đích gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thay thế hoàn toàn phép kiểm tra hết điện."
+        },
+        {
+          "key": "B",
+          "text": "Ngăn người khác đóng điện ngoài ý muốn."
+        },
+        {
+          "key": "C",
+          "text": "Chỉ để xác định giá thiết bị."
+        },
+        {
+          "key": "D",
+          "text": "Làm nguồn mất điện vĩnh viễn."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng: B. Thông báo hỗ trợ ngăn tái cấp điện, vẫn phải kiểm tra hết điện.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_110",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "Vì sao cần giữ khoảng cách an toàn với đường dây cao áp dù chưa chạm dây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vì dây cao áp luôn không có cách điện."
+        },
+        {
+          "key": "B",
+          "text": "Vì tần số tăng theo khoảng cách."
+        },
+        {
+          "key": "C",
+          "text": "Có nguy cơ phóng điện qua không khí."
+        },
+        {
+          "key": "D",
+          "text": "Vì mọi vật ở xa đều có dòng như dây pha."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng: C. Điện áp cao có thể gây phóng điện khi đến quá gần.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_111",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "Nối đất vỏ kim loại có thay thế hoàn toàn lớp cách điện không?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có, có thể tháo nắp tủ khi đang vận hành."
+        },
+        {
+          "key": "B",
+          "text": "Không, cần phối hợp các biện pháp bảo vệ."
+        },
+        {
+          "key": "C",
+          "text": "Có, không còn cần bảo vệ điện."
+        },
+        {
+          "key": "D",
+          "text": "Có, có thể để hở mọi lõi dây."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng: B. Nối đất không loại bỏ mọi dạng nguy cơ điện.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_112",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "Thiết bị chống sét và nối đất vỏ máy có điểm nào đúng?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có thể thay công tơ bằng kim thu sét."
+        },
+        {
+          "key": "B",
+          "text": "Chỉ có tác dụng khi tăng công suất tải."
+        },
+        {
+          "key": "C",
+          "text": "Phục vụ những nguy cơ khác nhau trong hệ thống bảo vệ."
+        },
+        {
+          "key": "D",
+          "text": "Đều chỉ dùng để đo điện năng."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng: C. Chống sét xử lí nguy cơ sét; nối đất vỏ hỗ trợ bảo vệ khi rò điện.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_113",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "Một aptomat quá dòng không cắt khi xuất hiện dòng qua người nhỏ hơn ngưỡng tác động. Kết luận nào đúng?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dây tiếp đất luôn bị đứt trong mọi trường hợp."
+        },
+        {
+          "key": "B",
+          "text": "Chắc chắn người không bị nguy hiểm."
+        },
+        {
+          "key": "C",
+          "text": "Không thể coi aptomat quá dòng là bảo vệ chống giật cho mọi trường hợp."
+        },
+        {
+          "key": "D",
+          "text": "Thiết bị đã trở thành công tơ."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng: C. Dòng nguy hiểm cho người có thể thấp hơn ngưỡng bảo vệ quá dòng.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_114",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "Chọn tiết diện dây trong thiết kế phải căn cứ chủ yếu vào yếu tố nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chỉ tên phòng sử dụng."
+        },
+        {
+          "key": "B",
+          "text": "Chỉ màu vỏ dây."
+        },
+        {
+          "key": "C",
+          "text": "Chỉ số lượng công tắc."
+        },
+        {
+          "key": "D",
+          "text": "Phụ tải và điều kiện làm việc của đường dây."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng: D. Dây cần chịu dòng và làm việc an toàn trong điều kiện lắp đặt.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_115",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "Ổ cắm 10 A cấp hai tải thuần trở tổng 3 300 W ở 220 V. Đánh giá nào đúng?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dòng 1,5 A thấp hơn định mức ổ."
+        },
+        {
+          "key": "B",
+          "text": "Điện áp 220 V tự làm ổ chịu được mọi dòng."
+        },
+        {
+          "key": "C",
+          "text": "Dòng 15 A vượt định mức ổ."
+        },
+        {
+          "key": "D",
+          "text": "Dòng 10 A đúng bằng định mức ổ."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng: C. I = 3 300 / 220 = 15 A > 10 A.",
+      "difficulty": "HARD",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_116",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "Một máy vỏ kim loại có phích ba chấu nhưng ổ tường chưa nối dây PE. Kết luận nào đúng?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chấu thứ ba tự tạo điện cực đất trong ổ."
+        },
+        {
+          "key": "B",
+          "text": "Có thể nối chấu thứ ba với dây pha để hoàn thiện."
+        },
+        {
+          "key": "C",
+          "text": "Đã nối đất đầy đủ vì có ba lỗ cắm."
+        },
+        {
+          "key": "D",
+          "text": "Chưa có đường nối đất bảo vệ chỉ nhờ hình dạng ba chấu."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng: D. Cần đường PE thực sự liên tục tới hệ thống bảo vệ.",
+      "difficulty": "HARD",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_117",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "Aptomat nhánh thường ngắt sau khi thêm bếp điện. Hành động phù hợp nhất là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Kiểm tra phụ tải, dây và nguyên nhân trước khi thay đổi thiết bị bảo vệ."
+        },
+        {
+          "key": "B",
+          "text": "Lập tức thay aptomat lớn nhất có thể mua."
+        },
+        {
+          "key": "C",
+          "text": "Đấu tắt aptomat bằng dây đồng."
+        },
+        {
+          "key": "D",
+          "text": "Tăng số thiết bị dùng cùng lúc để thử."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng: A. Cần xác định quá tải hay lỗi và kiểm tra phối hợp bảo vệ.",
+      "difficulty": "HARD",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_118",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "Người sửa đã mở công tắc đèn nhưng công tắc lắp trên trung tính. Nguy cơ nào còn tồn tại?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dây bảo vệ tự thay trung tính."
+        },
+        {
+          "key": "B",
+          "text": "Một phần mạch đèn vẫn nối với dây pha."
+        },
+        {
+          "key": "C",
+          "text": "Toàn bộ mạch chắc chắn không có điện áp."
+        },
+        {
+          "key": "D",
+          "text": "Nguồn tự giảm còn điện áp an toàn."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng: B. Mở trung tính không tách phía đèn khỏi dây pha.",
+      "difficulty": "HARD",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_119",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "Phòng thiết bị bị ngập nước, tủ cắt điện nằm trong vùng ngập. Cách xử lí phù hợp là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tránh vào vùng ngập và liên hệ cắt điện từ điểm an toàn."
+        },
+        {
+          "key": "B",
+          "text": "Chạm thử vỏ tủ trước khi cắt."
+        },
+        {
+          "key": "C",
+          "text": "Kéo dài ổ cắm trên mặt nước để chiếu sáng."
+        },
+        {
+          "key": "D",
+          "text": "Lội vào để thao tác ngay bằng tay."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng: A. Không tiếp cận vùng có thể mang điện để thao tác.",
+      "difficulty": "HARD",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_120",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "Một ổ cắm bị nứt, lộ phần dẫn điện nhưng vẫn cấp điện bình thường. Đề xuất nào đúng?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng aptomat để ổ ít bị ngắt."
+        },
+        {
+          "key": "B",
+          "text": "Ngừng sử dụng và xử lí, thay thế sau khi cách li nguồn."
+        },
+        {
+          "key": "C",
+          "text": "Sơn phủ ngoài khi ổ vẫn có điện."
+        },
+        {
+          "key": "D",
+          "text": "Tiếp tục dùng vì chức năng cấp điện chưa mất."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng: B. Khả năng cấp điện không đồng nghĩa còn an toàn.",
+      "difficulty": "HARD",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_21-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nMáy giặt vỏ kim loại, phích ba chấu; ổ cắm chưa đấu PE; nhánh chỉ có MCB quá dòng; người dùng thấy tê khi chạm vỏ.\n\n**Ý a) Lớp vỏ kim loại tự bảo đảm an toàn nên không thể xuất hiện điện áp nguy hiểm.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Khi cách điện hỏng, điện áp có thể xuất hiện trên vỏ kim loại.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_21-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nMáy giặt vỏ kim loại, phích ba chấu; ổ cắm chưa đấu PE; nhánh chỉ có MCB quá dòng; người dùng thấy tê khi chạm vỏ.\n\n**Ý b) Ba chấu của phích tự bảo đảm nối đất dù ổ không có PE.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Đường nối đất chưa hoàn chỉnh.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_21-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nMáy giặt vỏ kim loại, phích ba chấu; ổ cắm chưa đấu PE; nhánh chỉ có MCB quá dòng; người dùng thấy tê khi chạm vỏ.\n\n**Ý c) MCB không ngắt chứng minh vỏ máy an toàn để chạm.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Dòng rò có thể thấp hơn ngưỡng quá dòng.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_21-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nMáy giặt vỏ kim loại, phích ba chấu; ổ cắm chưa đấu PE; nhánh chỉ có MCB quá dòng; người dùng thấy tê khi chạm vỏ.\n\n**Ý d) Cần cách li nguồn và để người có chuyên môn kiểm tra lỗi cách điện, nối đất và bảo vệ.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Nhận định đúng theo lý thuyết/công thức SGK.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_22-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNhóm sửa chữa tủ điện có thể nhận điện từ hai nguồn khác nhau.\n\n**Ý a) Cần nhận diện đầy đủ các nguồn có thể cấp vào tủ.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Nhận định đúng theo lý thuyết/công thức SGK.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_22-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNhóm sửa chữa tủ điện có thể nhận điện từ hai nguồn khác nhau.\n\n**Ý b) Chỉ mở một nguồn bất kì là đủ chắc chắn hết điện.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Còn nguồn thứ hai thì tủ vẫn có thể có điện.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_22-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNhóm sửa chữa tủ điện có thể nhận điện từ hai nguồn khác nhau.\n\n**Ý c) Treo thông báo giúp hạn chế người khác đóng điện lại ngoài ý muốn.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Nhận định đúng theo lý thuyết/công thức SGK.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_22-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNhóm sửa chữa tủ điện có thể nhận điện từ hai nguồn khác nhau.\n\n**Ý d) Có dụng cụ cách điện thì được bỏ phép kiểm tra hết điện.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Bảo hộ không thay thế việc cách li và kiểm tra.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_23-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nỔ kéo dài định mức 10 A ở 220 V cấp ba tải thuần trở: ấm 1 500 W, bếp 1 000 W và đèn 100 W.\n\n**Ý a) Ổ kéo dài là thiết bị lấy điện, có giới hạn chịu dòng.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Nhận định đúng theo lý thuyết/công thức SGK.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_23-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nỔ kéo dài định mức 10 A ở 220 V cấp ba tải thuần trở: ấm 1 500 W, bếp 1 000 W và đèn 100 W.\n\n**Ý b) Khi ba tải cùng chạy, tổng công suất bằng 2 600 W.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** 1 500 + 1 000 + 100 = 2 600 W.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_23-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nỔ kéo dài định mức 10 A ở 220 V cấp ba tải thuần trở: ấm 1 500 W, bếp 1 000 W và đèn 100 W.\n\n**Ý c) Dòng điện tổng khoảng 8,5 A nên chưa quá tải ổ.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** I = 2 600 / 220 ≈ 11,82 A > 10 A.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_23-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nỔ kéo dài định mức 10 A ở 220 V cấp ba tải thuần trở: ấm 1 500 W, bếp 1 000 W và đèn 100 W.\n\n**Ý d) Chỉ dùng ấm và đèn sẽ cho dòng khoảng 7,27 A, thấp hơn giới hạn dòng đã nêu.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** I = 1 600 / 220 ≈ 7,27 A.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_24-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nSau dông, dây điện rơi gần lối đi có biển cảnh báo điện cao áp; một học sinh đề nghị dùng cành cây kéo dây ra khỏi đường.\n\n**Ý a) Không chạm trực tiếp dây đồng nghĩa không có nguy cơ điện.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Còn nguy cơ phóng điện và điện áp trên mặt đất.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_24-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nSau dông, dây điện rơi gần lối đi có biển cảnh báo điện cao áp; một học sinh đề nghị dùng cành cây kéo dây ra khỏi đường.\n\n**Ý b) Biển cảnh báo là căn cứ để tránh tiếp cận và báo người phụ trách.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Nhận định đúng theo lý thuyết/công thức SGK.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_24-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nSau dông, dây điện rơi gần lối đi có biển cảnh báo điện cao áp; một học sinh đề nghị dùng cành cây kéo dây ra khỏi đường.\n\n**Ý c) Mọi cành cây đều bảo đảm cách điện nên cách làm trên an toàn.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Vật liệu, độ ẩm và điện áp chưa biết, không thể bảo đảm.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_24-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-11",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nSau dông, dây điện rơi gần lối đi có biển cảnh báo điện cao áp; một học sinh đề nghị dùng cành cây kéo dây ra khỏi đường.\n\n**Ý d) Cảnh báo người khác giữ khoảng cách và báo đơn vị điện lực là phương án phù hợp.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Nhận định đúng theo lý thuyết/công thức SGK.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 11",
+        "đúng – sai"
+      ]
+    }
+  ]
+}

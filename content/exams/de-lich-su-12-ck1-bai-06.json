@@ -1,0 +1,1065 @@
+{
+  "id": "de-lich-su-12-ck1-bai-06",
+  "title": "Ôn tập cuối kì 1 Lịch sử 12 – Bài 6: Cách mạng tháng Tám năm 1945",
+  "slug": "de-lich-su-12-ck1-bai-06",
+  "description": "Ngân hàng ôn tập cuối học kì 1 môn Lịch sử 12 (Bài 6) năm học 2026 – 2027. Gồm 30 câu hỏi luyện tập kèm giải thích (các đoạn tư liệu đúng – sai đã được tách thành từng câu hai lựa chọn).",
+  "subject": "lich-su",
+  "grade": 12,
+  "type": "TOPIC_TEST",
+  "durationMinutes": 35,
+  "totalScore": 10,
+  "examYear": 2026,
+  "examCode": "SU12-CK1-B06",
+  "isFree": true,
+  "isFeatured": false,
+  "publishedAt": "2026-12-19T08:00:00+07:00",
+  "updatedAt": "2026-12-19T08:00:00+07:00",
+  "questions": [
+    {
+      "id": "ck1-su_p1_17",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-6",
+      "type": "SINGLE_CHOICE",
+      "content": "Tổng khởi nghĩa tháng Tám năm 1945 ở Việt Nam nổ ra trong bối cảnh quốc tế nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phe Đồng minh vừa được thành lập và tuyên chiến với phát xít."
+        },
+        {
+          "key": "B",
+          "text": "Quân phiệt Nhật Bản đầu hàng quân Đồng minh không điều kiện."
+        },
+        {
+          "key": "C",
+          "text": "Chiến tranh lạnh bùng nổ và lôi kéo nhiều quốc gia tham chiến."
+        },
+        {
+          "key": "D",
+          "text": "Đức mở cuộc tấn công Liên Xô, bị Hồng quân Liên Xô đánh bại."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: B. Quân phiệt Nhật Bản đầu hàng quân Đồng minh không điều kiện.",
+      "difficulty": "MEDIUM",
+      "score": 0.33,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 6",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_18",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-6",
+      "type": "SINGLE_CHOICE",
+      "content": "Lệnh Tổng khởi nghĩa giành chính quyền trên toàn quốc được Đảng Cộng sản Đông Dương ban bố trong hoàn cảnh lịch sử nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhật Bản chuyển giao chính quyền cho nội các Trần Trọng Kim."
+        },
+        {
+          "key": "B",
+          "text": "Tổng bộ Việt Minh được thành lập và ra lệnh sẵn sàng khởi nghĩa."
+        },
+        {
+          "key": "C",
+          "text": "Nhiều tỉnh thành trên cả nước đã tuyên bố giành được chính quyền."
+        },
+        {
+          "key": "D",
+          "text": "Quân Nhật hoang mang, quân Đồng minh chưa vào Đông Dương."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: D. Quân Nhật hoang mang, quân Đồng minh chưa vào Đông Dương.",
+      "difficulty": "MEDIUM",
+      "score": 0.33,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 6",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_19",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-6",
+      "type": "SINGLE_CHOICE",
+      "content": "Nội dung nào sau đây là một trong những nguyên nhân đưa tới thắng lợi của cách mạng Việt Nam trong năm 1945?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Truyền thống dân tộc được Đảng phát huy trong mọi hoàn cảnh."
+        },
+        {
+          "key": "B",
+          "text": "Sự viện trợ của Liên Xô và lực lượng dân chủ tiến bộ trên thế giới."
+        },
+        {
+          "key": "C",
+          "text": "Tinh thần đoàn kết của nhân dân Đông Dương trong mặt trận chung."
+        },
+        {
+          "key": "D",
+          "text": "Cuộc Chiến tranh lạnh kết thúc, đem lại thời cơ cho cách mạng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: A. Truyền thống dân tộc được Đảng phát huy trong mọi hoàn cảnh.",
+      "difficulty": "MEDIUM",
+      "score": 0.33,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 6",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_20",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-6",
+      "type": "SINGLE_CHOICE",
+      "content": "Trong cách mạng tháng Tám năm 1945 ở Việt Nam, Hồ Chí Minh và Đảng Cộng sản Đông Dương đã kết hợp sức mạnh dân tộc với sức mạnh thời đại. Sức mạnh thời đại được hiểu là sức mạnh của",
+      "options": [
+        {
+          "key": "A",
+          "text": "sự viện trợ từ Liên Xô và Trúng Quốc."
+        },
+        {
+          "key": "B",
+          "text": "quân Đồng minh chiến thắng phát xít."
+        },
+        {
+          "key": "C",
+          "text": "các mặt trận đoàn kết của dân tộc."
+        },
+        {
+          "key": "D",
+          "text": "Liên minh nhân dân Việt - Miên - Lào."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: B. quân Đồng minh chiến thắng phát xít.",
+      "difficulty": "MEDIUM",
+      "score": 0.33,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 6",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_21",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-6",
+      "type": "SINGLE_CHOICE",
+      "content": "Từ ngày 19 đến ngày 25/8/1945, khởi nghĩa lần lượt thắng lợi ở những địa phương nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hà Nội, Huế, Sài Gòn."
+        },
+        {
+          "key": "B",
+          "text": "Huế, Sài Gòn, Hà Nội."
+        },
+        {
+          "key": "C",
+          "text": "Huế, Hà Nội, Sài Gòn."
+        },
+        {
+          "key": "D",
+          "text": "Sài Gòn, Huế, Hà Nội."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: A. Hà Nội, Huế, Sài Gòn.",
+      "difficulty": "MEDIUM",
+      "score": 0.33,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 6",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_22",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-6",
+      "type": "SINGLE_CHOICE",
+      "content": "Điều kiện khách quan nào tạo thời cơ cho nhân dân ta đứng lên giành lại độc lập trong tháng 8 năm 1945?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thắng lợi của phe Đồng minh trước phe Phát xít."
+        },
+        {
+          "key": "B",
+          "text": "Sự đầu hàng vô điều kiện của phát xít Nhật."
+        },
+        {
+          "key": "C",
+          "text": "Sự đầu hàng của phát xít I-ta-li-a và phát xít Đức."
+        },
+        {
+          "key": "D",
+          "text": "Sự thất bại của phe phát xít ở chiến trường châu Âu."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: B. Sự đầu hàng vô điều kiện của phát xít Nhật.",
+      "difficulty": "MEDIUM",
+      "score": 0.33,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 6",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_23",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-6",
+      "type": "SINGLE_CHOICE",
+      "content": "Đại hội Quốc dân Tân Trào (8 -1945) ở Việt Nam có ý nghĩa nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thúc đẩy tiến trình đấu tranh giải phóng dân tộc."
+        },
+        {
+          "key": "B",
+          "text": "Tập dượt Đảng viên trong quá trình đấu tranh."
+        },
+        {
+          "key": "C",
+          "text": "Thúc đẩy quá trình thống nhất hai miền đất nước."
+        },
+        {
+          "key": "D",
+          "text": "Chấm dứt tình trạng tranh chấp giữa các đảng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: A. Thúc đẩy tiến trình đấu tranh giải phóng dân tộc.",
+      "difficulty": "MEDIUM",
+      "score": 0.33,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 6",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_24",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-6",
+      "type": "SINGLE_CHOICE",
+      "content": "Năm 1945, quốc gia nào sau đây tuyên bố độc lập?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nam Phi."
+        },
+        {
+          "key": "B",
+          "text": "Việt Nam."
+        },
+        {
+          "key": "C",
+          "text": "Thái Lan."
+        },
+        {
+          "key": "D",
+          "text": "Ai Cập."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: B. Việt Nam.",
+      "difficulty": "MEDIUM",
+      "score": 0.33,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 6",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_25",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-6",
+      "type": "SINGLE_CHOICE",
+      "content": "Cách mạng tháng Tám năm 1945 ở Việt Nam diễn ra thắng lợi nhanh chóng trên cơ sở kết hợp điều kiện khách quan và chủ quan, trong đó điều kiện chủ quan giữ vai trò",
+      "options": [
+        {
+          "key": "A",
+          "text": "đặc biệt."
+        },
+        {
+          "key": "B",
+          "text": "cần thiết."
+        },
+        {
+          "key": "C",
+          "text": "quyết định."
+        },
+        {
+          "key": "D",
+          "text": "quan trọng."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: C. quyết định.",
+      "difficulty": "MEDIUM",
+      "score": 0.33,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 6",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_26",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-6",
+      "type": "SINGLE_CHOICE",
+      "content": "Cách mạng tháng Tám năm 1945 ở Việt Nam diễn ra theo hình thái nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tổng công kích giành chính quyền."
+        },
+        {
+          "key": "B",
+          "text": "Bãi công giành chính quyền."
+        },
+        {
+          "key": "C",
+          "text": "Tổng khởi nghĩa giành chính quyền."
+        },
+        {
+          "key": "D",
+          "text": "Chiến tranh cách mạng."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: C. Tổng khởi nghĩa giành chính quyền.",
+      "difficulty": "MEDIUM",
+      "score": 0.33,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 6",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_27",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-6",
+      "type": "SINGLE_CHOICE",
+      "content": "Tiến trình khởi nghĩa giành chính quyền ở Việt Nam trong Cách mạng tháng Tám năm 1945 là",
+      "options": [
+        {
+          "key": "A",
+          "text": "giành chính quyền bộ phận tiến lên giành chính quyền trên toàn quốc."
+        },
+        {
+          "key": "B",
+          "text": "giành chính quyền đồng thời ở cả hai địa bàn - nông thôn và thành thị."
+        },
+        {
+          "key": "C",
+          "text": "giành chính quyền ở nông thôn thắng lợi, sau đó tiến về bao vây đô thị."
+        },
+        {
+          "key": "D",
+          "text": "giành chính quyền ở các đô thị rồi tỏa về bao vây nông thôn và miên núi."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: A. giành chính quyền bộ phận tiến lên giành chính quyền trên toàn quốc.",
+      "difficulty": "MEDIUM",
+      "score": 0.33,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 6",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_28",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-6",
+      "type": "SINGLE_CHOICE",
+      "content": "Nội dung nào sau đây phản ánh đúng một trong những nguyên nhân khách quan dẫn đến thắng lợi của Cách mạng tháng Tám năm 1945 ở Việt Nam?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sự ủng hộ, giúp đỡ vật chất và tinh thần của phe xã hội chủ nghĩa."
+        },
+        {
+          "key": "B",
+          "text": "Thắng lợi của phe Đồng minh trong cuộc chiến chống chủ nghĩa phát xít."
+        },
+        {
+          "key": "C",
+          "text": "Vai trò lãnh đạo sáng suốt, sáng tạo của Đảng Cộng sản Đông Dương."
+        },
+        {
+          "key": "D",
+          "text": "Tinh thần yêu nước, đoàn kết trong đấu tranh của nhân dân Việt Nam."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: B. Thắng lợi của phe Đồng minh trong cuộc chiến chống chủ nghĩa phát xít.",
+      "difficulty": "MEDIUM",
+      "score": 0.33,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 6",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_29",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-6",
+      "type": "SINGLE_CHOICE",
+      "content": "Nội dung nào sau đây phản ánh đúng một trong những nguyên nhân thắng lợi của Cách mạng tháng Tám năm 1945 ở Việt Nam?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sự giúp đỡ, ủng hộ về vật chất và tinh thần của Liên Xô và Đông Âu."
+        },
+        {
+          "key": "B",
+          "text": "Sự trưởng thành trong chiến đấu của lực lượng vũ trang ba thứ quân."
+        },
+        {
+          "key": "C",
+          "text": "Quá trình chuẩn bị chu đáo, đầy đủ của Đảng Cộng sản Đông Dương."
+        },
+        {
+          "key": "D",
+          "text": "Có sự kết hợp sáng tạo giữa cuộc tổng khởi nghĩa và tổng công kích."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: C. Quá trình chuẩn bị chu đáo, đầy đủ của Đảng Cộng sản Đông Dương.",
+      "difficulty": "MEDIUM",
+      "score": 0.33,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 6",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_30",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-6",
+      "type": "SINGLE_CHOICE",
+      "content": "Thời cơ “ngàn năm có một” trong Cách mạng tháng Tám năm 1945 ở Việt Nam tồn tại trong khoảng thời gian nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tính từ khi Mỹ ném bom nguyên tử xuống Nhật Bản đến khi Nhật Bản đầu hàng."
+        },
+        {
+          "key": "B",
+          "text": "Tính từ khi phát xít Đức đầu hàng đến khi Chiến tranh thế giới kết thúc ở châu Á."
+        },
+        {
+          "key": "C",
+          "text": "Tính từ khi Nhật Bản đầu hàng đến khi quân Đồng minh tiến vào Đông Dương."
+        },
+        {
+          "key": "D",
+          "text": "Tính từ khi phát xít Đức đầu hàng đến khi Hồng quân Liên xô tấn công quân Nhật."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: C. Tính từ khi Nhật Bản đầu hàng đến khi quân Đồng minh tiến vào Đông Dương.",
+      "difficulty": "MEDIUM",
+      "score": 0.33,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 6",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_31",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-6",
+      "type": "SINGLE_CHOICE",
+      "content": "Cách mạng tháng Tám năm 1945 ở Việt Nam thắng lợi từ nguyên nhân khách quan nào dưới đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hồng quân Liên Xô tiêu diệt đội quân Quan Đông của Nhật."
+        },
+        {
+          "key": "B",
+          "text": "Nhật bị Mĩ ném hai quả bom nguyên tử xuống hai thành phố."
+        },
+        {
+          "key": "C",
+          "text": "Quân Nhật và tay sai ở Đông Dương hoang mang, suy sụp."
+        },
+        {
+          "key": "D",
+          "text": "Hồng quân Liên Xô và Đồng minh đánh thắng phát xít Đức, Nhật."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: C. Quân Nhật và tay sai ở Đông Dương hoang mang, suy sụp.",
+      "difficulty": "MEDIUM",
+      "score": 0.33,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 6",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_32",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-6",
+      "type": "SINGLE_CHOICE",
+      "content": "Nguyên nhân cơ bản quyết định thắng lợi của Cách mạng tháng Tám năm1945 là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có một khối Liên minh công-nông vững chắc dưới sự lãnh đạo của Mặt trận Việt Minh."
+        },
+        {
+          "key": "B",
+          "text": "Phát xít Nhật đã đầu hàng vô điều kiện, kẻ thù chính của Đông Dương đã gục ngã."
+        },
+        {
+          "key": "C",
+          "text": "Sự lãnh đạo tài tình của Đảng Cộng sản Đông Dương, đứng đầu là Chủ tịch Hồ Chí Minh."
+        },
+        {
+          "key": "D",
+          "text": "Truyền thống yêu nước nồng nàn, tinh thần đấu tranh kiên cường bất khuất của nhân dân."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: C. Sự lãnh đạo tài tình của Đảng Cộng sản Đông Dương, đứng đầu là Chủ tịch Hồ Chí Minh.",
+      "difficulty": "MEDIUM",
+      "score": 0.33,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 6",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_33",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-6",
+      "type": "SINGLE_CHOICE",
+      "content": "Với thắng lợi của Cách mạng tháng Tám năm 1945 ở Việt Nam, khẩu hiệu nào sau đây đã trở thành hiện thực?",
+      "options": [
+        {
+          "key": "A",
+          "text": "“Độc lập dân tộc”."
+        },
+        {
+          "key": "B",
+          "text": "“Chủ nghĩa xã hội”."
+        },
+        {
+          "key": "C",
+          "text": "“Người cày có ruộng”."
+        },
+        {
+          "key": "D",
+          "text": "“Ruộng đất về tay dân cày”."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: A. “Độc lập dân tộc”.",
+      "difficulty": "MEDIUM",
+      "score": 0.33,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 6",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_34",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-6",
+      "type": "SINGLE_CHOICE",
+      "content": "So với Cách mạng tháng Mười Nga (1917), Cách mạng tháng Tám năm 1945 ở Việt Nam có đặc điểm cơ bản nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhân dân được tập hợp trong một chính Đảng do giai cấp vô sản lãnh đạo."
+        },
+        {
+          "key": "B",
+          "text": "Không có sự can thiệp của các thế lực bên ngoài trong quá trình khởi nghĩa."
+        },
+        {
+          "key": "C",
+          "text": "Giành chính quyền sớm ở Huế, Hà Nội, Sài Gòn tạo tiền đề cho các tỉnh khác."
+        },
+        {
+          "key": "D",
+          "text": "Có sự chuẩn bị chu đáo của Đảng, quần chúng cách mạng và lực lượng trung gian."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: B. Không có sự can thiệp của các thế lực bên ngoài trong quá trình khởi nghĩa.",
+      "difficulty": "MEDIUM",
+      "score": 0.33,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 6",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_35",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-6",
+      "type": "SINGLE_CHOICE",
+      "content": "Nhận xét nào sau đây là đúng về vai trò của lực lượng chính trị trong Cách mạng tháng Tám năm 1945 ở Việt Nam?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lực lượng hỗ trợ cho tổng khởi nghĩa tiến lên chiến tranh cách mạng."
+        },
+        {
+          "key": "B",
+          "text": "Là lực lượng chủ yếu và đông đảo nhất để tiến hành tổng khởi nghĩa."
+        },
+        {
+          "key": "C",
+          "text": "Là lực lượng nòng cốt, xung kích trong tổng công kích, tổng khởi nghĩa."
+        },
+        {
+          "key": "D",
+          "text": "Lực lượng nòng cốt, hỗ trợ lực lượng vũ trang tiến lên giành chính quyền."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: B. Là lực lượng chủ yếu và đông đảo nhất để tiến hành tổng khởi nghĩa.",
+      "difficulty": "MEDIUM",
+      "score": 0.33,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 6",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_36",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-6",
+      "type": "SINGLE_CHOICE",
+      "content": "Về tính chất, Cách mạng tháng Tám năm 1945 ở Việt Nam được đánh giá là cuộc cách mạng giải phóng dân tộc, đồng thời mang tính dân chủ vì lí do nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Là một bộ phận của các lực lượng hòa bình, tiến bộ chống chủ nghĩa phát xít."
+        },
+        {
+          "key": "B",
+          "text": "Đã lật đổ chế độ phong kiến và xóa bỏ hoàn toàn các tàn tích của chế độ cũ."
+        },
+        {
+          "key": "C",
+          "text": "Hoàn thành mục tiêu chiến lược của cách mạng là độc lập và ruộng đất cho dân cày."
+        },
+        {
+          "key": "D",
+          "text": "Cuộc cách mạng thực hiện thành công khẩu hiệu “Người cày có ruộng” trên cả nước."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: A. Là một bộ phận của các lực lượng hòa bình, tiến bộ chống chủ nghĩa phát xít.",
+      "difficulty": "MEDIUM",
+      "score": 0.33,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 6",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_37",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-6",
+      "type": "SINGLE_CHOICE",
+      "content": "Cách mạng tháng Tám năm 1945 ở Việt Nam được đánh giá là cuộc cách mạng giải phóng dân tộc điển hình vì lí do nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quyền lợi của nông dân đã được giải quyết triệt để."
+        },
+        {
+          "key": "B",
+          "text": "Đã xóa bỏ mọi cơ sở kinh tế - xã hội của chế độ thực dân."
+        },
+        {
+          "key": "C",
+          "text": "Đã xoá bỏ hoàn toàn các tàn dư của chủ nghĩa đế quốc."
+        },
+        {
+          "key": "D",
+          "text": "Lập ra nhà nước vì nhân dân, do nhân dân làm chủ."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: D. Lập ra nhà nước vì nhân dân, do nhân dân làm chủ.",
+      "difficulty": "MEDIUM",
+      "score": 0.34,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 6",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_38",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-6",
+      "type": "SINGLE_CHOICE",
+      "content": "Một trong những nét độc đáo về nghệ thuật giành chính quyền trong cuộc Tổng khởi nghĩa tháng Tám năm 1945 ở Việt Nam là",
+      "options": [
+        {
+          "key": "A",
+          "text": "kết hợp lực lượng chính trị và lực lượng vũ trang ba thứ quân."
+        },
+        {
+          "key": "B",
+          "text": "quá trình giành chính quyền diễn ra nhanh chóng và ít đổ máu."
+        },
+        {
+          "key": "C",
+          "text": "đồng loạt Tổng khởi nghĩa và tổng công kích trên toàn quốc."
+        },
+        {
+          "key": "D",
+          "text": "tiến hành Tổng khởi nghĩa ngay khi quân Nhật đảo chính Pháp."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: B. quá trình giành chính quyền diễn ra nhanh chóng và ít đổ máu.",
+      "difficulty": "MEDIUM",
+      "score": 0.34,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 6",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p2_3-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-su-bai-6",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nĐọc đoạn tư liệu sau đây:\n“Không những giật tung được xiêng xích của bọn đế quốc phát xít, Cách mạng tháng Tám lại lật nhào được chế độ quân chủ thành lập trên đất nước ta hàng chục thế kỉ, làm cho nước Việt Nam thành một nước cộng hòa dân chủ ...\nCách mạng tháng Tám tỏ rõ tinh thần chống phát xít và yêu chuộng dân chủ và hòa bình của nhân dân Việt Nam... Cách mạng tháng Tám đã chọc thủng được hệ thống thuộc địa của chủ nghĩa đế quốc ở một trong những mắt xích yếu nhất của nó, mở đầu cho quá trình tan rã không thể cứu vẫn được của chủ nghĩa thực dân thế giới”.\n(Trường Chinh, Cách mạng dân tộc dân chủ nhân dân Việt Nam - Tác phẩm chọn lọc, Tập I, NXB Sự thật, Hà Nội, 1975, tr.388 - 389, 391)\n\n**Ý a) Cách mạng tháng Tám năm 1945 ở Việt Nam đã chấm dứt chế độ quân chủ tồn tại nhiều thế kỉ.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Theo đáp án chuẩn trong file đề cương gốc.",
+      "difficulty": "MEDIUM",
+      "score": 0.34,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 6",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-su_p2_3-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-su-bai-6",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nĐọc đoạn tư liệu sau đây:\n“Không những giật tung được xiêng xích của bọn đế quốc phát xít, Cách mạng tháng Tám lại lật nhào được chế độ quân chủ thành lập trên đất nước ta hàng chục thế kỉ, làm cho nước Việt Nam thành một nước cộng hòa dân chủ ...\nCách mạng tháng Tám tỏ rõ tinh thần chống phát xít và yêu chuộng dân chủ và hòa bình của nhân dân Việt Nam... Cách mạng tháng Tám đã chọc thủng được hệ thống thuộc địa của chủ nghĩa đế quốc ở một trong những mắt xích yếu nhất của nó, mở đầu cho quá trình tan rã không thể cứu vẫn được của chủ nghĩa thực dân thế giới”.\n(Trường Chinh, Cách mạng dân tộc dân chủ nhân dân Việt Nam - Tác phẩm chọn lọc, Tập I, NXB Sự thật, Hà Nội, 1975, tr.388 - 389, 391)\n\n**Ý b) Cách mạng tháng Tám đã xóa bỏ mọi tàn dư của chủ nghĩa thực dân cũ trên đất nước Việt Nam.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Theo đáp án chuẩn trong file đề cương gốc.",
+      "difficulty": "MEDIUM",
+      "score": 0.34,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 6",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-su_p2_3-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-su-bai-6",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nĐọc đoạn tư liệu sau đây:\n“Không những giật tung được xiêng xích của bọn đế quốc phát xít, Cách mạng tháng Tám lại lật nhào được chế độ quân chủ thành lập trên đất nước ta hàng chục thế kỉ, làm cho nước Việt Nam thành một nước cộng hòa dân chủ ...\nCách mạng tháng Tám tỏ rõ tinh thần chống phát xít và yêu chuộng dân chủ và hòa bình của nhân dân Việt Nam... Cách mạng tháng Tám đã chọc thủng được hệ thống thuộc địa của chủ nghĩa đế quốc ở một trong những mắt xích yếu nhất của nó, mở đầu cho quá trình tan rã không thể cứu vẫn được của chủ nghĩa thực dân thế giới”.\n(Trường Chinh, Cách mạng dân tộc dân chủ nhân dân Việt Nam - Tác phẩm chọn lọc, Tập I, NXB Sự thật, Hà Nội, 1975, tr.388 - 389, 391)\n\n**Ý c) Cách mạng tháng Tám góp phần làm tan rã hệ thống thuộc địa của chủ nghĩa thực dân trên thế giới.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Theo đáp án chuẩn trong file đề cương gốc.",
+      "difficulty": "MEDIUM",
+      "score": 0.34,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 6",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-su_p2_3-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-su-bai-6",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nĐọc đoạn tư liệu sau đây:\n“Không những giật tung được xiêng xích của bọn đế quốc phát xít, Cách mạng tháng Tám lại lật nhào được chế độ quân chủ thành lập trên đất nước ta hàng chục thế kỉ, làm cho nước Việt Nam thành một nước cộng hòa dân chủ ...\nCách mạng tháng Tám tỏ rõ tinh thần chống phát xít và yêu chuộng dân chủ và hòa bình của nhân dân Việt Nam... Cách mạng tháng Tám đã chọc thủng được hệ thống thuộc địa của chủ nghĩa đế quốc ở một trong những mắt xích yếu nhất của nó, mở đầu cho quá trình tan rã không thể cứu vẫn được của chủ nghĩa thực dân thế giới”.\n(Trường Chinh, Cách mạng dân tộc dân chủ nhân dân Việt Nam - Tác phẩm chọn lọc, Tập I, NXB Sự thật, Hà Nội, 1975, tr.388 - 389, 391)\n\n**Ý d) Cách mạng tháng Tám ở Việt Nam mang tính chất dân chủ, góp phần vào giài phóng con người.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Theo đáp án chuẩn trong file đề cương gốc.",
+      "difficulty": "MEDIUM",
+      "score": 0.34,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 6",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-su_p2_4-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-su-bai-6",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nĐọc đoạn tư liệu sau đây:\n“Cách mạng tháng Tám... kêt hợp tài tình đấu tranh chính trị và đấu tranh quân sự, một cuộc nổi dậy ở cả nông thôn và thành thị khắp Bắc, Trung, Nam mà đòn quyết định là các cuộc khởi nghĩa ở Hà Nội, Huế, Sài Gòn và ở các thành phố quan trọng khác. Hành động mau lẹ của Đảng ta chuyển nhanh từ chiến tranh du kích cục bộ ở nông thôn sang phát động tuyệt đại đa số quần chúng nhất tề đứng lên cùng với lực lượng võ trang mới tổ chức và ít ỏi lúc ban đầu, tiến hành tổng khởi nghĩa ở thành thị là một chủ trương vô cùng sáng suốt của Trung ương Đảng lúc bây giờ trong việc nắm thời cơ”.\n(Lê Duẩn, Tuyển tập, Tập 2, NXB Chính trị quốc gia, Hà Nội, 2008, tr.786)\n\n**Ý a) Cách mạng tháng Tám năm 1945 ở Việt Nam mang đặc điểm độc đáo là có sự kết hợp giữa sử dụng lực lượng chính trị và lực lượng vũ trang ba thứ quân.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Theo đáp án chuẩn trong file đề cương gốc.",
+      "difficulty": "MEDIUM",
+      "score": 0.34,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 6",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-su_p2_4-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-su-bai-6",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nĐọc đoạn tư liệu sau đây:\n“Cách mạng tháng Tám... kêt hợp tài tình đấu tranh chính trị và đấu tranh quân sự, một cuộc nổi dậy ở cả nông thôn và thành thị khắp Bắc, Trung, Nam mà đòn quyết định là các cuộc khởi nghĩa ở Hà Nội, Huế, Sài Gòn và ở các thành phố quan trọng khác. Hành động mau lẹ của Đảng ta chuyển nhanh từ chiến tranh du kích cục bộ ở nông thôn sang phát động tuyệt đại đa số quần chúng nhất tề đứng lên cùng với lực lượng võ trang mới tổ chức và ít ỏi lúc ban đầu, tiến hành tổng khởi nghĩa ở thành thị là một chủ trương vô cùng sáng suốt của Trung ương Đảng lúc bây giờ trong việc nắm thời cơ”.\n(Lê Duẩn, Tuyển tập, Tập 2, NXB Chính trị quốc gia, Hà Nội, 2008, tr.786)\n\n**Ý b) Tiến trình của cuộc Tổng khởi nghĩa tháng Tám năm 1945 ở Việt Nam phát triển từ chiến tranh du kích cục bộ ở địa phương lên chiến tranh chính quy trên phạm vi cả nước.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Theo đáp án chuẩn trong file đề cương gốc.",
+      "difficulty": "MEDIUM",
+      "score": 0.34,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 6",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-su_p2_4-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-su-bai-6",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nĐọc đoạn tư liệu sau đây:\n“Cách mạng tháng Tám... kêt hợp tài tình đấu tranh chính trị và đấu tranh quân sự, một cuộc nổi dậy ở cả nông thôn và thành thị khắp Bắc, Trung, Nam mà đòn quyết định là các cuộc khởi nghĩa ở Hà Nội, Huế, Sài Gòn và ở các thành phố quan trọng khác. Hành động mau lẹ của Đảng ta chuyển nhanh từ chiến tranh du kích cục bộ ở nông thôn sang phát động tuyệt đại đa số quần chúng nhất tề đứng lên cùng với lực lượng võ trang mới tổ chức và ít ỏi lúc ban đầu, tiến hành tổng khởi nghĩa ở thành thị là một chủ trương vô cùng sáng suốt của Trung ương Đảng lúc bây giờ trong việc nắm thời cơ”.\n(Lê Duẩn, Tuyển tập, Tập 2, NXB Chính trị quốc gia, Hà Nội, 2008, tr.786)\n\n**Ý c) Trong Cách mạng tháng Tám, khởi nghĩa nổ ra đồng loạt ở các địa phương, thắng lợi ở mỗi địa phương có vai trò, vị trí như nhau.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Theo đáp án chuẩn trong file đề cương gốc.",
+      "difficulty": "MEDIUM",
+      "score": 0.34,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 6",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-su_p2_4-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-su-bai-6",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nĐọc đoạn tư liệu sau đây:\n“Cách mạng tháng Tám... kêt hợp tài tình đấu tranh chính trị và đấu tranh quân sự, một cuộc nổi dậy ở cả nông thôn và thành thị khắp Bắc, Trung, Nam mà đòn quyết định là các cuộc khởi nghĩa ở Hà Nội, Huế, Sài Gòn và ở các thành phố quan trọng khác. Hành động mau lẹ của Đảng ta chuyển nhanh từ chiến tranh du kích cục bộ ở nông thôn sang phát động tuyệt đại đa số quần chúng nhất tề đứng lên cùng với lực lượng võ trang mới tổ chức và ít ỏi lúc ban đầu, tiến hành tổng khởi nghĩa ở thành thị là một chủ trương vô cùng sáng suốt của Trung ương Đảng lúc bây giờ trong việc nắm thời cơ”.\n(Lê Duẩn, Tuyển tập, Tập 2, NXB Chính trị quốc gia, Hà Nội, 2008, tr.786)\n\n**Ý d) Nét đặc sắc về nghệ thuật chỉ đạo khởi nghĩa của Đảng là tận dụng thời cơ để đẩy lùi nguy cơ; kết hợp sức mạnh các lực lượng dân tộc và giành chính quyền trên cả hai địa bàn chiến lược.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Theo đáp án chuẩn trong file đề cương gốc.",
+      "difficulty": "MEDIUM",
+      "score": 0.34,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 6",
+        "đúng – sai"
+      ]
+    }
+  ]
+}

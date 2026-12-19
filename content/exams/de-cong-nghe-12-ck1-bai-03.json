@@ -1,0 +1,1603 @@
+{
+  "id": "de-cong-nghe-12-ck1-bai-03",
+  "title": "Ôn tập cuối kì 1 Công nghệ 12 – Bài 3: Mạch điện xoay chiều ba pha",
+  "slug": "de-cong-nghe-12-ck1-bai-03",
+  "description": "Bộ câu hỏi ôn tập cuối học kì 1 môn Công nghệ 12 – Điện – Điện tử (Bài 3: Mạch điện xoay chiều ba pha). Gồm 48 câu hỏi luyện tập (các nhận định đúng – sai đã tách thành từng câu hai lựa chọn) kèm đáp án và giải thích.",
+  "subject": "cong-nghe",
+  "grade": 12,
+  "type": "TOPIC_TEST",
+  "durationMinutes": 45,
+  "totalScore": 10,
+  "examYear": 2026,
+  "examCode": "CN12-CK1-B03",
+  "isFree": true,
+  "isFeatured": false,
+  "publishedAt": "2026-12-19T08:00:00+07:00",
+  "updatedAt": "2026-12-19T08:00:00+07:00",
+  "questions": [
+    {
+      "id": "ck1-cn_p1_1",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "Ba sức điện động của nguồn ba pha đối xứng có độ lệch pha từng đôi kế tiếp là bao nhiêu?",
+      "options": [
+        {
+          "key": "A",
+          "text": "90°."
+        },
+        {
+          "key": "B",
+          "text": "120°."
+        },
+        {
+          "key": "C",
+          "text": "180°."
+        },
+        {
+          "key": "D",
+          "text": "60°."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng: B. Ba pha phân bố đều trong một chu kì 360° nên lệch nhau 120°.",
+      "difficulty": "EASY",
+      "score": 0.2,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_2",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "Trong máy phát điện ba pha, phần đặt giữa ba cuộn dây AX, BY, CZ là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trục turbine."
+        },
+        {
+          "key": "B",
+          "text": "Rotor."
+        },
+        {
+          "key": "C",
+          "text": "Stator."
+        },
+        {
+          "key": "D",
+          "text": "Bộ chỉnh lưu."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng: B. – theo đúng đề in. (Lưu ý: File đáp án gốc ghi C – Stator với lời giải \"Stator là phần tĩnh đặt các cuộn dây pha\". Tuy nhiên đề in hỏi \"phần đặt giữa ba cuộn dây AX, BY, CZ\", mà trong máy phát điện ba pha phần ở giữa quay là Rotor (nam châm điện). Bạn nên hỏi lại giáo viên nếu chấm cứng theo file đáp án.)",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_3",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "Trong nối sao, ba đầu cuối của ba pha được nối như thế nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nối chung thành điểm trung tính."
+        },
+        {
+          "key": "B",
+          "text": "Nối mỗi đầu cuối vào hai dây pha nguồn."
+        },
+        {
+          "key": "C",
+          "text": "Nối lần lượt với ba đầu đầu cùng pha."
+        },
+        {
+          "key": "D",
+          "text": "Để hở riêng cả ba đầu cuối."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng: A. Nối chung ba đầu cuối tạo điểm sao (điểm trung tính O).",
+      "difficulty": "EASY",
+      "score": 0.2,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_4",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "Điện áp dây được đo giữa hai điểm nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Một dây pha và trung tính."
+        },
+        {
+          "key": "B",
+          "text": "Hai dây pha."
+        },
+        {
+          "key": "C",
+          "text": "Trung tính và điểm sao đã nối trực tiếp."
+        },
+        {
+          "key": "D",
+          "text": "Hai đầu cùng một dây dẫn lí tưởng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng: B. Điện áp giữa hai dây pha là điện áp dây (Ud).",
+      "difficulty": "EASY",
+      "score": 0.2,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_5",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "Dòng điện pha của một tải ba pha là dòng điện chạy ở đâu?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trong cả ba dây cộng lại."
+        },
+        {
+          "key": "B",
+          "text": "Trong một pha của tải."
+        },
+        {
+          "key": "C",
+          "text": "Trong dây trung tính duy nhất."
+        },
+        {
+          "key": "D",
+          "text": "Qua vỏ kim loại của tải."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng: B. Phân biệt dòng trong phần tử pha (Ip) với dòng trên dây cấp nguồn (Id).",
+      "difficulty": "EASY",
+      "score": 0.2,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_6",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "Với tải nối sao đối xứng, quan hệ nào đúng?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Id = Ip."
+        },
+        {
+          "key": "B",
+          "text": "Id = 3Ip."
+        },
+        {
+          "key": "C",
+          "text": "Ip = √3Id."
+        },
+        {
+          "key": "D",
+          "text": "Id = √3Ip."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng: A. Nối sao: mỗi dây pha nối tiếp với một pha tải nên Id = Ip.",
+      "difficulty": "EASY",
+      "score": 0.2,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_7",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "Với tải nối tam giác đối xứng, quan hệ điện áp nào đúng?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Up = √3Ud."
+        },
+        {
+          "key": "B",
+          "text": "Ud = 3Up."
+        },
+        {
+          "key": "C",
+          "text": "Ud = √3Up."
+        },
+        {
+          "key": "D",
+          "text": "Ud = Up."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng: D. Mỗi pha tải tam giác nối trực tiếp giữa hai dây pha nên Ud = Up.",
+      "difficulty": "EASY",
+      "score": 0.2,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_8",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "Mạch điện ba pha đối xứng phải có đặc điểm nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chỉ cần nguồn có ba đầu dây ra."
+        },
+        {
+          "key": "B",
+          "text": "Chỉ cần ba dây có cùng màu."
+        },
+        {
+          "key": "C",
+          "text": "Chỉ cần tải cùng công suất ghi nhãn."
+        },
+        {
+          "key": "D",
+          "text": "Nguồn đối xứng và ba tổng trở pha tải bằng nhau."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng: D. Mạch đối xứng cần cả nguồn và tải đối xứng (ZA = ZB = ZC).",
+      "difficulty": "EASY",
+      "score": 0.2,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_9",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "Dòng điện hình sin có biên độ 10√2 A. Giá trị hiệu dụng là bao nhiêu?",
+      "options": [
+        {
+          "key": "A",
+          "text": "20 A."
+        },
+        {
+          "key": "B",
+          "text": "10√2 A."
+        },
+        {
+          "key": "C",
+          "text": "5 A."
+        },
+        {
+          "key": "D",
+          "text": "10 A."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng: D. I = Imax / √2 = 10√2 / √2 = 10 A.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_10",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "Dòng điện có tần số 50 Hz. Chu kì của dòng điện là bao nhiêu?",
+      "options": [
+        {
+          "key": "A",
+          "text": "2 s."
+        },
+        {
+          "key": "B",
+          "text": "0,2 s."
+        },
+        {
+          "key": "C",
+          "text": "0,02 s."
+        },
+        {
+          "key": "D",
+          "text": "50 s."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng: C. T = 1 / f = 1 / 50 = 0,02 s.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_11",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "Nguồn ba pha bốn dây có thông số 380/220 V. Điện áp giữa A và N xấp xỉ bao nhiêu?",
+      "options": [
+        {
+          "key": "A",
+          "text": "600 V."
+        },
+        {
+          "key": "B",
+          "text": "220 V."
+        },
+        {
+          "key": "C",
+          "text": "380 V."
+        },
+        {
+          "key": "D",
+          "text": "160 V."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng: B. A–N là điện áp pha của nguồn (Up = 220 V).",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_12",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "Tải sao đối xứng có điện áp pha 230 V. Điện áp dây gần nhất là bao nhiêu?",
+      "options": [
+        {
+          "key": "A",
+          "text": "398 V."
+        },
+        {
+          "key": "B",
+          "text": "690 V."
+        },
+        {
+          "key": "C",
+          "text": "133 V."
+        },
+        {
+          "key": "D",
+          "text": "230 V."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng: A. Ud = √3 × 230 ≈ 398 V.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_13",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "Tải tam giác đối xứng có dòng điện pha 4 A. Dòng điện dây gần nhất là bao nhiêu?",
+      "options": [
+        {
+          "key": "A",
+          "text": "6,93 A."
+        },
+        {
+          "key": "B",
+          "text": "12,00 A."
+        },
+        {
+          "key": "C",
+          "text": "4,00 A."
+        },
+        {
+          "key": "D",
+          "text": "2,31 A."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng: A. Id = √3 × 4 ≈ 6,93 A.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_14",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "Nguồn nối sao cấp cho tải tam giác. Kết luận nào đúng?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Điện áp trên tải tam giác luôn bằng điện áp pha nguồn."
+        },
+        {
+          "key": "B",
+          "text": "Tải nhất thiết phải đổi sang sao."
+        },
+        {
+          "key": "C",
+          "text": "Mỗi tải tam giác phải có dây trung tính riêng."
+        },
+        {
+          "key": "D",
+          "text": "Cách nối tải không bắt buộc giống cách nối nguồn."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng: D. Nguồn sao có thể cấp tải tam giác; khi đó mỗi pha tải chịu điện áp dây.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_15",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "Sáu đèn giống nhau, định mức 220 V, cần dùng trên nguồn 380/220 V. Cách mắc cân bằng phù hợp là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mỗi pha mắc hai đèn song song giữa hai dây pha."
+        },
+        {
+          "key": "B",
+          "text": "Cả sáu đèn song song giữa A và B."
+        },
+        {
+          "key": "C",
+          "text": "Mỗi pha mắc hai đèn song song giữa pha và trung tính."
+        },
+        {
+          "key": "D",
+          "text": "Mỗi pha mắc hai đèn nối tiếp giữa pha và trung tính."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng: C. Mỗi đèn nhận đúng 220 V và ba pha có tải bằng nhau (mỗi pha 2 đèn song song).",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_16",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "Ba điện trở bằng nhau nối sao có dây trung tính lí tưởng. Một điện trở đứt, nguồn pha không đổi. Điện áp trên hai điện trở còn lại thế nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giảm còn một nửa."
+        },
+        {
+          "key": "B",
+          "text": "Tăng lên bằng điện áp dây."
+        },
+        {
+          "key": "C",
+          "text": "Vẫn bằng điện áp pha nguồn."
+        },
+        {
+          "key": "D",
+          "text": "Cùng bằng không."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng: C. Dây trung tính lí tưởng cố định điểm sao tải ở trung tính nguồn.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_17",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "Ba điện trở 44 Ω nối sao vào nguồn có điện áp pha 220 V. Dòng điện dây là bao nhiêu?",
+      "options": [
+        {
+          "key": "A",
+          "text": "15 A."
+        },
+        {
+          "key": "B",
+          "text": "5 A."
+        },
+        {
+          "key": "C",
+          "text": "8,66 A."
+        },
+        {
+          "key": "D",
+          "text": "2,89 A."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng: B. Nối sao: Id = Ip = 220 / 44 = 5 A.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_18",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "Ba điện trở 38 Ω nối tam giác, điện áp dây 380 V. Dòng điện pha là bao nhiêu?",
+      "options": [
+        {
+          "key": "A",
+          "text": "5,77 A."
+        },
+        {
+          "key": "B",
+          "text": "30 A."
+        },
+        {
+          "key": "C",
+          "text": "17,32 A."
+        },
+        {
+          "key": "D",
+          "text": "10 A."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng: D. Nối tam giác: Up = 380 V; Ip = 380 / 38 = 10 A.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_19",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "Ba điện trở 22 Ω nối sao vào nguồn có Ud = 220√3 V. Dòng điện dây là bao nhiêu?",
+      "options": [
+        {
+          "key": "A",
+          "text": "10√3 A."
+        },
+        {
+          "key": "B",
+          "text": "10/√3 A."
+        },
+        {
+          "key": "C",
+          "text": "10 A."
+        },
+        {
+          "key": "D",
+          "text": "30 A."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng: C. Up = Ud / √3 = 220 V; Id = Ip = 220 / 22 = 10 A.",
+      "difficulty": "HARD",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_20",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "Ba điện trở 44 Ω nối tam giác vào nguồn có Ud = 220 V. Dòng điện dây gần nhất là bao nhiêu?",
+      "options": [
+        {
+          "key": "A",
+          "text": "5,00 A."
+        },
+        {
+          "key": "B",
+          "text": "2,89 A."
+        },
+        {
+          "key": "C",
+          "text": "8,66 A."
+        },
+        {
+          "key": "D",
+          "text": "15,00 A."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng: C. Ip = 220 / 44 = 5 A; Id = √3 × 5 ≈ 8,66 A.",
+      "difficulty": "HARD",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_21",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "Giữ nguyên ba điện trở và điện áp dây, chuyển tải đối xứng từ sao sang tam giác. Dòng điện dây tăng bao nhiêu lần?",
+      "options": [
+        {
+          "key": "A",
+          "text": "√3 lần."
+        },
+        {
+          "key": "B",
+          "text": "1/3 lần."
+        },
+        {
+          "key": "C",
+          "text": "1/√3 lần."
+        },
+        {
+          "key": "D",
+          "text": "3 lần."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng: D. IdY = Ud / (√3 × R); IdΔ = √3 × Ud / R nên tỉ số IdΔ / IdY = 3.",
+      "difficulty": "HARD",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_22",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "Ba phần tử tải giống nhau định mức 220 V cần nối với nguồn có Ud = 220√3 V. Chọn cách nối nào để mỗi phần tử nhận đúng định mức?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nối sao."
+        },
+        {
+          "key": "B",
+          "text": "Nối cả ba nối tiếp giữa A và N."
+        },
+        {
+          "key": "C",
+          "text": "Nối tam giác."
+        },
+        {
+          "key": "D",
+          "text": "Nối cả ba song song giữa A và B."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng: A. Nối sao cho điện áp mỗi phần tử bằng Ud / √3 = 220 V.",
+      "difficulty": "HARD",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_23",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "Ba đèn thuần trở 110 W – 220 V mắc lần lượt giữa A–N, B–N, C–N của nguồn đối xứng. Khi hoạt động định mức, dòng điện trong dây trung tính lí tưởng bằng bao nhiêu?",
+      "options": [
+        {
+          "key": "A",
+          "text": "0 A."
+        },
+        {
+          "key": "B",
+          "text": "0,5 A."
+        },
+        {
+          "key": "C",
+          "text": "1,5 A."
+        },
+        {
+          "key": "D",
+          "text": "1,0 A."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng: A. Ba dòng bằng nhau lệch 120° có tổng tức thời bằng 0.",
+      "difficulty": "HARD",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_24",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "Tải tam giác gồm ba điện trở bằng nhau dùng Ud = 380 V, đo được Id = 6,58 A. Điện trở mỗi pha gần nhất là bao nhiêu?",
+      "options": [
+        {
+          "key": "A",
+          "text": "173 Ω."
+        },
+        {
+          "key": "B",
+          "text": "100 Ω."
+        },
+        {
+          "key": "C",
+          "text": "33,3 Ω."
+        },
+        {
+          "key": "D",
+          "text": "57,8 Ω."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng: B. Ip = 6,58 / √3 ≈ 3,80 A; R = 380 / 3,80 ≈ 100 Ω.",
+      "difficulty": "HARD",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_1-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nBa điện trở giống nhau R = 44 Ω nối với nguồn đối xứng Ud = 220√3 V, dây trung tính và dây pha lí tưởng.\n\n**Ý a) Tải trên hình được nối sao có dây trung tính.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Ba đầu cuối nối chung và nối về N.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_1-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nBa điện trở giống nhau R = 44 Ω nối với nguồn đối xứng Ud = 220√3 V, dây trung tính và dây pha lí tưởng.\n\n**Ý b) Điện áp trên mỗi điện trở bằng 220√3 V.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Mỗi điện trở nhận Ud / √3 = 220 V.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_1-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nBa điện trở giống nhau R = 44 Ω nối với nguồn đối xứng Ud = 220√3 V, dây trung tính và dây pha lí tưởng.\n\n**Ý c) Dòng điện trên mỗi dây pha bằng 5 A.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Id = Ip = 220 / 44 = 5 A.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_1-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nBa điện trở giống nhau R = 44 Ω nối với nguồn đối xứng Ud = 220√3 V, dây trung tính và dây pha lí tưởng.\n\n**Ý d) Nếu RA bị đứt, hai điện trở còn lại vẫn nhận điện áp 220 V.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Dây trung tính lí tưởng giữ điện áp hai pha còn lại.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_2-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNguồn ba pha bốn dây Ud = 380 V; tải là lò điện trở ba pha mỗi pha R = 19 Ω nối sao có dây trung tính.\n\n**Ý a) Tải được nối hình sao có dây trung tính.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Nhận định đúng theo lý thuyết/công thức SGK.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_2-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNguồn ba pha bốn dây Ud = 380 V; tải là lò điện trở ba pha mỗi pha R = 19 Ω nối sao có dây trung tính.\n\n**Ý b) Điện áp pha xác định theo Up = Ud / √3.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Nhận định đúng theo lý thuyết/công thức SGK.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_2-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNguồn ba pha bốn dây Ud = 380 V; tải là lò điện trở ba pha mỗi pha R = 19 Ω nối sao có dây trung tính.\n\n**Ý c) Khi lò hoạt động, dòng điện pha là 20 A.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Ip = 380 / (√3 × 19) = 20 / √3 ≈ 11,55 A.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_2-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNguồn ba pha bốn dây Ud = 380 V; tải là lò điện trở ba pha mỗi pha R = 19 Ω nối sao có dây trung tính.\n\n**Ý d) Khi tải nối tam giác, dòng điện dây là 40 A.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** IdΔ = √3 × 380 / 19 = 20√3 ≈ 34,64 A.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_3-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nTải ba pha đối xứng nối tam giác, mỗi điện trở 76 Ω, điện áp dây nguồn 380 V.\n\n**Ý a) Ba điện trở trên hình được nối sao.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Nối thành vòng kín tam giác.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_3-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nTải ba pha đối xứng nối tam giác, mỗi điện trở 76 Ω, điện áp dây nguồn 380 V.\n\n**Ý b) Điện áp trên mỗi điện trở bằng 380 V.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Mỗi điện trở nối giữa hai dây pha.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_3-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nTải ba pha đối xứng nối tam giác, mỗi điện trở 76 Ω, điện áp dây nguồn 380 V.\n\n**Ý c) Dòng điện trên mỗi dây pha bằng 5 A.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** 5 A là dòng pha Ip; dòng dây Id = 5√3 ≈ 8,66 A.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_3-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nTải ba pha đối xứng nối tam giác, mỗi điện trở 76 Ω, điện áp dây nguồn 380 V.\n\n**Ý d) Nếu đổi sang nối sao, dòng điện dây giảm còn 1/3 so với trước.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Cùng R và Ud: IdY / IdΔ = 1 / 3.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_4-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nMạch ba pha 380/220 V gồm Tải 1 (3 bóng 100 W – 220 V nối sao có dây trung tính) và Tải 2 (lò điện trở mỗi pha R = 38 Ω nối tam giác).\n\n**Ý a) Tải 1 nối hình sao có dây trung tính.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Nhận định đúng theo lý thuyết/công thức SGK.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_4-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nMạch ba pha 380/220 V gồm Tải 1 (3 bóng 100 W – 220 V nối sao có dây trung tính) và Tải 2 (lò điện trở mỗi pha R = 38 Ω nối tam giác).\n\n**Ý b) Điện áp pha của Tải 2 là 220 V.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Tải 2 nối tam giác nên Up = Ud = 380 V.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_4-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nMạch ba pha 380/220 V gồm Tải 1 (3 bóng 100 W – 220 V nối sao có dây trung tính) và Tải 2 (lò điện trở mỗi pha R = 38 Ω nối tam giác).\n\n**Ý c) Dòng điện pha của Tải 2 là 10 A.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Ip = 380 / 38 = 10 A.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_4-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nMạch ba pha 380/220 V gồm Tải 1 (3 bóng 100 W – 220 V nối sao có dây trung tính) và Tải 2 (lò điện trở mỗi pha R = 38 Ω nối tam giác).\n\n**Ý d) Nếu Tải 1 nối theo cách nối của Tải 2 thì các bóng đèn vẫn sáng bình thường.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Đèn chịu 380 V > 220 V nên quá áp, cháy hỏng.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_5-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNguồn 380/220 V, dây trung tính lí tưởng, 9 đèn thuần trở 44 W – 220 V chia đều cho ba pha.\n\n**Ý a) Mỗi đèn cần cấp điện giữa một dây pha và dây trung tính.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Cấp đúng 220 V.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_5-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNguồn 380/220 V, dây trung tính lí tưởng, 9 đèn thuần trở 44 W – 220 V chia đều cho ba pha.\n\n**Ý b) Ba đèn trên một pha phải mắc nối tiếp để mỗi đèn nhận 220 V.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Cần mắc song song; nối tiếp chỉ chia điện áp 220 V.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_5-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNguồn 380/220 V, dây trung tính lí tưởng, 9 đèn thuần trở 44 W – 220 V chia đều cho ba pha.\n\n**Ý c) Dòng điện của nhóm ba đèn trên một pha bằng 0,6 A.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** I = 3 × 44 / 220 = 0,6 A.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_5-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNguồn 380/220 V, dây trung tính lí tưởng, 9 đèn thuần trở 44 W – 220 V chia đều cho ba pha.\n\n**Ý d) Nối toàn bộ 9 đèn vào A–N vẫn tạo tải ba pha đối xứng.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Hai pha B, C không có tải nên mất cân bằng.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_6-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nBa điện trở 20 Ω nối sao vào nguồn đối xứng Up = 100 V, tần số 50 Hz; sau đó đề xuất đổi sang tam giác giữ nguyên Ud.\n\n**Ý a) Chu kì của dòng điện bằng 0,02 s.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** T = 1 / 50 = 0,02 s.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_6-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nBa điện trở 20 Ω nối sao vào nguồn đối xứng Up = 100 V, tần số 50 Hz; sau đó đề xuất đổi sang tam giác giữ nguyên Ud.\n\n**Ý b) Ở cách nối ban đầu, dòng điện cực đại bằng 5 A.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** 5 A là hiệu dụng; cực đại là 5√2 A.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_6-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nBa điện trở 20 Ω nối sao vào nguồn đối xứng Up = 100 V, tần số 50 Hz; sau đó đề xuất đổi sang tam giác giữ nguyên Ud.\n\n**Ý c) Ở cách nối ban đầu, dòng điện dây hiệu dụng bằng 5 A.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Id = Ip = 100 / 20 = 5 A.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_6-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-03",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nBa điện trở 20 Ω nối sao vào nguồn đối xứng Up = 100 V, tần số 50 Hz; sau đó đề xuất đổi sang tam giác giữ nguyên Ud.\n\n**Ý d) Sau khi đổi sang tam giác, dòng điện dây hiệu dụng bằng 15 A.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Cùng R và Ud nên dòng dây tăng 3 lần: 3 × 5 = 15 A.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    }
+  ]
+}

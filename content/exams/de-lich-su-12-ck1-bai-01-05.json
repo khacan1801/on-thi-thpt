@@ -1,0 +1,843 @@
+{
+  "id": "de-lich-su-12-ck1-bai-01-05",
+  "title": "Ôn tập cuối kì 1 Lịch sử 12 – Bài 1 đến Bài 5: Thế giới hiện đại và ASEAN",
+  "slug": "de-lich-su-12-ck1-bai-01-05",
+  "description": "Ngân hàng ôn tập cuối học kì 1 môn Lịch sử 12 (Bài 1, Bài 2, Bài 3, Bài 4, Bài 5) năm học 2026 – 2027. Gồm 24 câu hỏi luyện tập kèm giải thích (các đoạn tư liệu đúng – sai đã được tách thành từng câu hai lựa chọn).",
+  "subject": "lich-su",
+  "grade": 12,
+  "type": "TOPIC_TEST",
+  "durationMinutes": 30,
+  "totalScore": 10,
+  "examYear": 2026,
+  "examCode": "SU12-CK1-B0105",
+  "isFree": true,
+  "isFeatured": false,
+  "publishedAt": "2026-12-19T08:00:00+07:00",
+  "updatedAt": "2026-12-19T08:00:00+07:00",
+  "questions": [
+    {
+      "id": "ck1-su_p1_1",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-1",
+      "type": "SINGLE_CHOICE",
+      "content": "Những quốc gia nào sau đây đóng vai trò quyết định, đồng thời là sáng lập viên của tổ chức Liên hợp quốc?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Liên Xô, Mỹ và Đức."
+        },
+        {
+          "key": "B",
+          "text": "Liên Xô, Mỹ và Anh."
+        },
+        {
+          "key": "C",
+          "text": "Mỹ, Anh và Đức."
+        },
+        {
+          "key": "D",
+          "text": "Liên Xô, Anh và Ba Lan."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: B. Liên Xô, Mỹ và Anh.",
+      "difficulty": "MEDIUM",
+      "score": 0.41,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 1",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_2",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-1",
+      "type": "SINGLE_CHOICE",
+      "content": "Tổ chức Liên hợp quốc được thành lập trong bối cảnh nhân dân thế giới ý thức sâu sắc về hậu quả tàn khốc của",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chiến tranh lạnh."
+        },
+        {
+          "key": "B",
+          "text": "Khủng hoảng kinh tế."
+        },
+        {
+          "key": "C",
+          "text": "Phân hóa giàu nghèo."
+        },
+        {
+          "key": "D",
+          "text": "Chiến tranh thế giới."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: D. Chiến tranh thế giới.",
+      "difficulty": "MEDIUM",
+      "score": 0.41,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 1",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_3",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-1",
+      "type": "SINGLE_CHOICE",
+      "content": "Sự ra đời của tổ chức Liên hợp quốc gắn với vai trò chủ yếu của quốc gia nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Liên Xô."
+        },
+        {
+          "key": "B",
+          "text": "Đức."
+        },
+        {
+          "key": "C",
+          "text": "Trung Quốc."
+        },
+        {
+          "key": "D",
+          "text": "Nhật Bản."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: A. Liên Xô.",
+      "difficulty": "MEDIUM",
+      "score": 0.41,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 1",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_4",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-1",
+      "type": "SINGLE_CHOICE",
+      "content": "Theo nguyên tắc nhất trí giữa 5 nước Ủy viên thường trực, một quyết định của Hội đồng Bảo an Liên hợp quốc sẽ chắc chắn được thông qua khi",
+      "options": [
+        {
+          "key": "A",
+          "text": "chỉ có ít nước bỏ phiếu chống."
+        },
+        {
+          "key": "B",
+          "text": "không có nước nào bỏ phiếu chống."
+        },
+        {
+          "key": "C",
+          "text": "không có nước nào bỏ phiếu trắng."
+        },
+        {
+          "key": "D",
+          "text": "phần lớn các nước bỏ phiếu thuận."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: B. không có nước nào bỏ phiếu chống.",
+      "difficulty": "MEDIUM",
+      "score": 0.41,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 1",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_5",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-2",
+      "type": "SINGLE_CHOICE",
+      "content": "Theo thoả thuận của các cường quốc tại Hội nghị I-an-ta (2/1945), địa bàn nào sau đây ở châu Âu sẽ thuộc phạm vi ảnh hưởng của Mỹ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Béc-lin."
+        },
+        {
+          "key": "B",
+          "text": "Đông Đức."
+        },
+        {
+          "key": "C",
+          "text": "Đông Âu."
+        },
+        {
+          "key": "D",
+          "text": "Tây Âu."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: D. Tây Âu.",
+      "difficulty": "MEDIUM",
+      "score": 0.41,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_6",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-2",
+      "type": "SINGLE_CHOICE",
+      "content": "Hội nghị Ianta diễn ra trong bối cảnh",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chiến tranh thế giới thứ hai chưa diễn ra."
+        },
+        {
+          "key": "B",
+          "text": "Chiến tranh thế giới thứ hai đang diễn ra quyết liệt."
+        },
+        {
+          "key": "C",
+          "text": "Chiến tranh thế giới thứ hai sắp kết thúc."
+        },
+        {
+          "key": "D",
+          "text": "Chiến tranh thế giới thứ hai đã kết thúc."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: C. Chiến tranh thế giới thứ hai sắp kết thúc.",
+      "difficulty": "MEDIUM",
+      "score": 0.41,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_7",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-2",
+      "type": "SINGLE_CHOICE",
+      "content": "Hội nghị Ianta (2-1945) không đưa ra quyết định nào dưới đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thành lập tổ chức Liên hợp quốc."
+        },
+        {
+          "key": "B",
+          "text": "Giải giáp quân Nhật ở Đông Dương."
+        },
+        {
+          "key": "C",
+          "text": "Tiêu diệt tận gốc chủ nghĩa phát xít."
+        },
+        {
+          "key": "D",
+          "text": "Phân chia phạm vi ảnh hưởng ở châu Âu, châu Á."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: B. Giải giáp quân Nhật ở Đông Dương.",
+      "difficulty": "MEDIUM",
+      "score": 0.41,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_8",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-2",
+      "type": "SINGLE_CHOICE",
+      "content": "Quan hệ giữa hai nước Liên Xô và Mỹ chuyển sang căng thẳng sau sự kiện nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thông điệp của Tổng thống Mỹ Tơ-ru-man (12/3/1947)."
+        },
+        {
+          "key": "B",
+          "text": "Những quyết định của Hội nghị Pốt-xđam (1945)."
+        },
+        {
+          "key": "C",
+          "text": "Các điều khoản trong Hiệp định Giơ-ne-vơ (1954)."
+        },
+        {
+          "key": "D",
+          "text": "Các điều khoản trong Hiệp định Pa-ri về Việt Nam (1973)."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: A. Thông điệp của Tổng thống Mỹ Tơ-ru-man (12/3/1947).",
+      "difficulty": "MEDIUM",
+      "score": 0.41,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_9",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-3",
+      "type": "SINGLE_CHOICE",
+      "content": "Nội dung nào sau đây phản ánh đúng một trong những xu thế của thế giới sau Chiến tranh lạnh?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lấy phát triển kinh tế là trung tâm."
+        },
+        {
+          "key": "B",
+          "text": "Lấy phát triển chính trị là trung tâm."
+        },
+        {
+          "key": "C",
+          "text": "Lấy phát triển văn hóa là trung tâm."
+        },
+        {
+          "key": "D",
+          "text": "Lấy phát triển tư tưởng là trung tâm."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: A. Lấy phát triển kinh tế là trung tâm.",
+      "difficulty": "MEDIUM",
+      "score": 0.42,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_10",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-3",
+      "type": "SINGLE_CHOICE",
+      "content": "Một trong những biểu hiện của xu thế đối thoại, hợp tác trong quan hệ quốc tế sau Chiến tranh lạnh là",
+      "options": [
+        {
+          "key": "A",
+          "text": "giải quyết mâu thuẫn bằng biện pháp hòa bình."
+        },
+        {
+          "key": "B",
+          "text": "sự suy giảm sức mạnh tương đối của nước Mĩ."
+        },
+        {
+          "key": "C",
+          "text": "sự hợp nhất các công ty thành các tập đoàn lớn."
+        },
+        {
+          "key": "D",
+          "text": "sự phát triển nhanh quan hệ thương mại quốc tế."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: A. giải quyết mâu thuẫn bằng biện pháp hòa bình.",
+      "difficulty": "MEDIUM",
+      "score": 0.42,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_11",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-3",
+      "type": "SINGLE_CHOICE",
+      "content": "Từ sau khi Chiến tranh lạnh kết thúc (1991), thế giới phát triển theo một trong những xu thế nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đa cực, nhiều trung tâm."
+        },
+        {
+          "key": "B",
+          "text": "Lấy chính trị làm nền tảng."
+        },
+        {
+          "key": "C",
+          "text": "Thỏa hiệp để ổn định toàn cầu."
+        },
+        {
+          "key": "D",
+          "text": "Hạn chế phổ biến vũ khí hạt nhân."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: A. Đa cực, nhiều trung tâm.",
+      "difficulty": "MEDIUM",
+      "score": 0.42,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_12",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-3",
+      "type": "SINGLE_CHOICE",
+      "content": "Nội dung nào thể hiện mối quan hệ đối ngoại giữa Mỹ và Việt Nam trong thế kỷ XXI",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hòa bình, trung lập tích cực."
+        },
+        {
+          "key": "B",
+          "text": "Chạy đua sức mạnh tổng hợp."
+        },
+        {
+          "key": "C",
+          "text": "Đối đầu, xung đột, căng thẳng."
+        },
+        {
+          "key": "D",
+          "text": "Hòa bình, hợp tác, cũng phát triển."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: D. Hòa bình, hợp tác, cũng phát triển.",
+      "difficulty": "MEDIUM",
+      "score": 0.42,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_13",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "Hiệp hội các quốc gia Đông Nam Á (ASEAN) được thành lập trong bối cảnh",
+      "options": [
+        {
+          "key": "A",
+          "text": "xu thế liên kết khu vực đang phát triển."
+        },
+        {
+          "key": "B",
+          "text": "tất cả các nước châu Á đã giành độc lập."
+        },
+        {
+          "key": "C",
+          "text": "trật tự thế giới hai cực I-an-ta đã sụp đổ."
+        },
+        {
+          "key": "D",
+          "text": "chủ nghĩa thực dân cũ đã hoàn toàn sụp đổ."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: A. xu thế liên kết khu vực đang phát triển.",
+      "difficulty": "MEDIUM",
+      "score": 0.42,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 4",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_14",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "Một trong những thành viên sáng lập Hiệp hội các quốc gia Đông Nam Á (ASEAN) là",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mi-an-ma."
+        },
+        {
+          "key": "B",
+          "text": "Cam-pu-chia."
+        },
+        {
+          "key": "C",
+          "text": "Lào."
+        },
+        {
+          "key": "D",
+          "text": "Thái Lan."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: D. Thái Lan.",
+      "difficulty": "MEDIUM",
+      "score": 0.42,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 4",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_15",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "Hiệp hội các quốc gia Đông Nam Á (ASEAN) được thành lập năm 1967 trong bối cảnh",
+      "options": [
+        {
+          "key": "A",
+          "text": "nhiều nước ở Đông Nam Á đã giành được độc lập."
+        },
+        {
+          "key": "B",
+          "text": "Việt Nam đã kết thúc cuộc kháng chiến chống Mĩ."
+        },
+        {
+          "key": "C",
+          "text": "Liên Xô và Mĩ đã tuyên bố chấm dứt Chiến tranh lạnh."
+        },
+        {
+          "key": "D",
+          "text": "trật tự hai cực Ianta đã sụp đổ hoàn toàn."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: A. nhiều nước ở Đông Nam Á đã giành được độc lập.",
+      "difficulty": "MEDIUM",
+      "score": 0.42,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 4",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_16",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "Một trong những mục đích thành lập của ASEAN là",
+      "options": [
+        {
+          "key": "A",
+          "text": "thúc đẩy tăng trưởng kinh tế, tiến bộ xã hội trong khu vực."
+        },
+        {
+          "key": "B",
+          "text": "tăng cường hợp tác quốc phòng, an ninh trong khu vực."
+        },
+        {
+          "key": "C",
+          "text": "thành lập một tổ chức quân sự chung mang tính chất phòng thủ."
+        },
+        {
+          "key": "D",
+          "text": "giải quyết tranh chấp trong khu vực bằng biện pháp hòa bình."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: A. thúc đẩy tăng trưởng kinh tế, tiến bộ xã hội trong khu vực.",
+      "difficulty": "MEDIUM",
+      "score": 0.42,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 4",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p2_1-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-su-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nCho đoạn tư liệu sau đây:\n“Liên hợp quốc đánh giá cao sự tham dự và cam kết vững chắc của ASEAN đối với chủ nghĩa đa phương và hợp tác khu vực. ASEAN có vai trò cốt lõi trong việc thúc đẩy nhân quyền, các quyền cơ bản và sự tham dự chính trị rộng rãi như các thành tố để xây dựng các xã hội thực sự hoà bình, ổn định. Và ASEAN cũng đóng vai trò nòng cốt trong sự phát triển của một nền kinh tế toàn cầu vững mạnh”.\n(Trích: Phát biểu khai mạc Hội nghị cấp cao ASEAN của Tổng Thư kí Liên hợp quốc   An-tôn-ni-ô Gu-tê-rết (Phnôm Pênh, 2022))\n\n**Ý a) Nội dung tư liệu ghi nhận vai trò của ASEAN về kinh tế, chính trị và xã hội.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Theo đáp án chuẩn trong file đề cương gốc.",
+      "difficulty": "MEDIUM",
+      "score": 0.42,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 5",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-su_p2_1-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-su-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nCho đoạn tư liệu sau đây:\n“Liên hợp quốc đánh giá cao sự tham dự và cam kết vững chắc của ASEAN đối với chủ nghĩa đa phương và hợp tác khu vực. ASEAN có vai trò cốt lõi trong việc thúc đẩy nhân quyền, các quyền cơ bản và sự tham dự chính trị rộng rãi như các thành tố để xây dựng các xã hội thực sự hoà bình, ổn định. Và ASEAN cũng đóng vai trò nòng cốt trong sự phát triển của một nền kinh tế toàn cầu vững mạnh”.\n(Trích: Phát biểu khai mạc Hội nghị cấp cao ASEAN của Tổng Thư kí Liên hợp quốc   An-tôn-ni-ô Gu-tê-rết (Phnôm Pênh, 2022))\n\n**Ý b) ASEAN là tổ chức khu vực thành công nhất thế giới.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Theo đáp án chuẩn trong file đề cương gốc.",
+      "difficulty": "MEDIUM",
+      "score": 0.42,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 5",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-su_p2_1-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-su-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nCho đoạn tư liệu sau đây:\n“Liên hợp quốc đánh giá cao sự tham dự và cam kết vững chắc của ASEAN đối với chủ nghĩa đa phương và hợp tác khu vực. ASEAN có vai trò cốt lõi trong việc thúc đẩy nhân quyền, các quyền cơ bản và sự tham dự chính trị rộng rãi như các thành tố để xây dựng các xã hội thực sự hoà bình, ổn định. Và ASEAN cũng đóng vai trò nòng cốt trong sự phát triển của một nền kinh tế toàn cầu vững mạnh”.\n(Trích: Phát biểu khai mạc Hội nghị cấp cao ASEAN của Tổng Thư kí Liên hợp quốc   An-tôn-ni-ô Gu-tê-rết (Phnôm Pênh, 2022))\n\n**Ý c) ASEAN là tổ chức hợp tác chính trị, quân sự toàn cầu.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Theo đáp án chuẩn trong file đề cương gốc.",
+      "difficulty": "MEDIUM",
+      "score": 0.42,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 5",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-su_p2_1-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-su-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nCho đoạn tư liệu sau đây:\n“Liên hợp quốc đánh giá cao sự tham dự và cam kết vững chắc của ASEAN đối với chủ nghĩa đa phương và hợp tác khu vực. ASEAN có vai trò cốt lõi trong việc thúc đẩy nhân quyền, các quyền cơ bản và sự tham dự chính trị rộng rãi như các thành tố để xây dựng các xã hội thực sự hoà bình, ổn định. Và ASEAN cũng đóng vai trò nòng cốt trong sự phát triển của một nền kinh tế toàn cầu vững mạnh”.\n(Trích: Phát biểu khai mạc Hội nghị cấp cao ASEAN của Tổng Thư kí Liên hợp quốc   An-tôn-ni-ô Gu-tê-rết (Phnôm Pênh, 2022))\n\n**Ý d) ASEAN đóng vai trò quan trọng đối với nền kinh tế toàn cầu.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Theo đáp án chuẩn trong file đề cương gốc.",
+      "difficulty": "MEDIUM",
+      "score": 0.42,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 5",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-su_p2_2-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-su-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nCho đoạn tư liệu sau đây:\n“ASEAN đang trên đà hội nhập mạnh mẽ khi thành lập Cộng đồng chung năm 2015. Trong ba trụ cột của Cộng đồng, thì “cột trụ” Cộng đồng Kinh tế ASEAN (AEC) là nội dung hội nhập quan trọng nhất. AEC ra đời là một bước ngoặt đánh dấu sự hội nhập khu vực một cách toàn diện của các nền kinh tế Đông Nam Á và đặt ra nhiều cơ hội đối với đối với kinh tế các nước ASEAN, trong đó có Việt Nam”.\n(Hồng Phong, Tìm hiểu về ASEAN, NXB Chính trị Quốc gia  Sự thật, Hà Nội, 2018, tr.150)\n\n**Ý a) Nội dung tư liệu khẳng định vai trò của Cộng đồng ASEAN được thành lập từ năm 2015.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Theo đáp án chuẩn trong file đề cương gốc.",
+      "difficulty": "MEDIUM",
+      "score": 0.42,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 5",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-su_p2_2-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-su-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nCho đoạn tư liệu sau đây:\n“ASEAN đang trên đà hội nhập mạnh mẽ khi thành lập Cộng đồng chung năm 2015. Trong ba trụ cột của Cộng đồng, thì “cột trụ” Cộng đồng Kinh tế ASEAN (AEC) là nội dung hội nhập quan trọng nhất. AEC ra đời là một bước ngoặt đánh dấu sự hội nhập khu vực một cách toàn diện của các nền kinh tế Đông Nam Á và đặt ra nhiều cơ hội đối với đối với kinh tế các nước ASEAN, trong đó có Việt Nam”.\n(Hồng Phong, Tìm hiểu về ASEAN, NXB Chính trị Quốc gia  Sự thật, Hà Nội, 2018, tr.150)\n\n**Ý b) Nội dung tư liệu ghi nhận Cộng đồng Văn hóa – Xã hội ASEAN (ASCC) là nội dung hội nhập quan trọng nhất.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Theo đáp án chuẩn trong file đề cương gốc.",
+      "difficulty": "MEDIUM",
+      "score": 0.42,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 5",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-su_p2_2-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-su-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nCho đoạn tư liệu sau đây:\n“ASEAN đang trên đà hội nhập mạnh mẽ khi thành lập Cộng đồng chung năm 2015. Trong ba trụ cột của Cộng đồng, thì “cột trụ” Cộng đồng Kinh tế ASEAN (AEC) là nội dung hội nhập quan trọng nhất. AEC ra đời là một bước ngoặt đánh dấu sự hội nhập khu vực một cách toàn diện của các nền kinh tế Đông Nam Á và đặt ra nhiều cơ hội đối với đối với kinh tế các nước ASEAN, trong đó có Việt Nam”.\n(Hồng Phong, Tìm hiểu về ASEAN, NXB Chính trị Quốc gia  Sự thật, Hà Nội, 2018, tr.150)\n\n**Ý c) Nền kinh tế Việt Nam có nhiều cơ hội hội nhập toàn diện với nền kinh tế các nước ASEAN.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Theo đáp án chuẩn trong file đề cương gốc.",
+      "difficulty": "MEDIUM",
+      "score": 0.42,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 5",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-su_p2_2-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-su-bai-5",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nCho đoạn tư liệu sau đây:\n“ASEAN đang trên đà hội nhập mạnh mẽ khi thành lập Cộng đồng chung năm 2015. Trong ba trụ cột của Cộng đồng, thì “cột trụ” Cộng đồng Kinh tế ASEAN (AEC) là nội dung hội nhập quan trọng nhất. AEC ra đời là một bước ngoặt đánh dấu sự hội nhập khu vực một cách toàn diện của các nền kinh tế Đông Nam Á và đặt ra nhiều cơ hội đối với đối với kinh tế các nước ASEAN, trong đó có Việt Nam”.\n(Hồng Phong, Tìm hiểu về ASEAN, NXB Chính trị Quốc gia  Sự thật, Hà Nội, 2018, tr.150)\n\n**Ý d) Cộng đồng Kinh tế ASEAN (AEC) là tổ chức hợp tác kinh tế - chính trị toàn diện.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Theo đáp án chuẩn trong file đề cương gốc.",
+      "difficulty": "MEDIUM",
+      "score": 0.42,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 5",
+        "đúng – sai"
+      ]
+    }
+  ]
+}

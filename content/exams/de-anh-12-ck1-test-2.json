@@ -1,0 +1,1869 @@
+{
+  "id": "de-anh-12-ck1-test-2",
+  "title": "Ôn tập cuối kì 1 Tiếng Anh 12 – Test 2",
+  "slug": "de-anh-12-ck1-test-2",
+  "description": "Đề ôn tập cuối học kì 1 môn Tiếng Anh 12 (Test 2), gồm 50 câu hỏi trắc nghiệm bao quát phát âm, ngữ pháp, từ vựng, sắp xếp đoạn văn và đọc hiểu kèm giải thích. Lưu ý: một số câu đọc hiểu ở cuối đề chỉ có tóm tắt ngữ liệu trong tệp nguồn nên cần đối chiếu thêm bài đọc ở đề gốc nếu cần.",
+  "subject": "tieng-anh",
+  "grade": 12,
+  "type": "FULL_EXAM",
+  "durationMinutes": 50,
+  "totalScore": 10,
+  "examYear": 2026,
+  "examCode": "ANH12-CK1-T2",
+  "isFree": true,
+  "isFeatured": false,
+  "publishedAt": "2026-12-19T08:00:00+07:00",
+  "updatedAt": "2026-12-19T08:00:00+07:00",
+  "questions": [
+    {
+      "id": "ck1-en_t2_q1",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "The government should invest more in building _________ for low-income families so that everyone can afford a place to live.",
+      "options": [
+        {
+          "key": "A",
+          "text": "affordable housing"
+        },
+        {
+          "key": "B",
+          "text": "temporary accommodation"
+        },
+        {
+          "key": "C",
+          "text": "luxury apartments"
+        },
+        {
+          "key": "D",
+          "text": "residential facilities"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Đáp án đúng: A. affordable housing\n• Giải thích: Nhà ở giá phải chăng cho gia đình thu nhập thấp.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q2",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "Public transport needs to be more _________ to encourage people to use buses and trains instead of private cars.",
+      "options": [
+        {
+          "key": "A",
+          "text": "dependent"
+        },
+        {
+          "key": "B",
+          "text": "reliable"
+        },
+        {
+          "key": "C",
+          "text": "occasional"
+        },
+        {
+          "key": "D",
+          "text": "flexible"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. reliable\n• Giải thích: Giao thông công cộng cần đáng tin cậy hơn.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q3",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "Many rural areas are expected to _________ rapidly as more people move to cities in search of better job opportunities.",
+      "options": [
+        {
+          "key": "A",
+          "text": "preserve"
+        },
+        {
+          "key": "B",
+          "text": "maintain"
+        },
+        {
+          "key": "C",
+          "text": "urbanise"
+        },
+        {
+          "key": "D",
+          "text": "disappear"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Đáp án đúng: C. urbanise\n• Giải thích: Đô thị hóa nhanh chóng.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q4",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "The young _________ is receiving practical training from an experienced electrician before starting his career.",
+      "options": [
+        {
+          "key": "A",
+          "text": "employee"
+        },
+        {
+          "key": "B",
+          "text": "apprentice"
+        },
+        {
+          "key": "C",
+          "text": "employer"
+        },
+        {
+          "key": "D",
+          "text": "supervisor"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. apprentice\n• Giải thích: Người học việc đang được thợ điện đào tạo.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q5",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "Regular physical exercise can _________ students' concentration and improve their academic performance.",
+      "options": [
+        {
+          "key": "A",
+          "text": "reduce"
+        },
+        {
+          "key": "B",
+          "text": "prevent"
+        },
+        {
+          "key": "C",
+          "text": "boost"
+        },
+        {
+          "key": "D",
+          "text": "limit"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Đáp án đúng: C. boost\n• Giải thích: Tăng cường / thúc đẩy sự tập trung.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q6",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "Local authorities have warned residents against using water from the nearby river because it has been severely _________ by untreated industrial chemicals and waste discharged from factories. Long-term exposure to this polluted water may pose serious risks to human health and aquatic life.",
+      "options": [
+        {
+          "key": "A",
+          "text": "recycled"
+        },
+        {
+          "key": "B",
+          "text": "contaminated"
+        },
+        {
+          "key": "C",
+          "text": "purified"
+        },
+        {
+          "key": "D",
+          "text": "processed"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. contaminated\n• Giải thích: Bị ô nhiễm, nhiễm độc bởi hóa chất công nghiệp.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q7",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "Instead of throwing away food scraps and vegetable waste, households can use them to make _________ for their gardens.",
+      "options": [
+        {
+          "key": "A",
+          "text": "plastic"
+        },
+        {
+          "key": "B",
+          "text": "chemicals"
+        },
+        {
+          "key": "C",
+          "text": "compost"
+        },
+        {
+          "key": "D",
+          "text": "fuel"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Đáp án đúng: C. compost\n• Giải thích: Phân hữu cơ / phân trộn từ thức ăn thừa.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q8",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "Traffic congestion and air pollution are becoming increasingly serious problems in densely populated _________.",
+      "options": [
+        {
+          "key": "A",
+          "text": "coastal villages"
+        },
+        {
+          "key": "B",
+          "text": "urban areas"
+        },
+        {
+          "key": "C",
+          "text": "farming communities"
+        },
+        {
+          "key": "D",
+          "text": "mountain regions"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. urban areas\n• Giải thích: Khu vực đô thị đông dân cư.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q9",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "Many people prefer living in _________ buildings because they provide more accommodation in areas where land is limited.",
+      "options": [
+        {
+          "key": "A",
+          "text": "low-cost"
+        },
+        {
+          "key": "B",
+          "text": "well-equipped"
+        },
+        {
+          "key": "C",
+          "text": "high-rise"
+        },
+        {
+          "key": "D",
+          "text": "environmentally friendly"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Đáp án đúng: C. high-rise\n• Giải thích: Tòa nhà cao tầng (nơi đất đai hạn hẹp).",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q10",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "Many people want to live in big cities, _________ the high cost of living makes it difficult for some families to settle there.",
+      "options": [
+        {
+          "key": "A",
+          "text": "because"
+        },
+        {
+          "key": "B",
+          "text": "but"
+        },
+        {
+          "key": "C",
+          "text": "although"
+        },
+        {
+          "key": "D",
+          "text": "so that"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. but\n• Giải thích: Nối hai mệnh đề độc lập mang nghĩa tương phản.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q11",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "_________ public transport is becoming more convenient, many residents still prefer travelling by private cars.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because"
+        },
+        {
+          "key": "B",
+          "text": "Moreover"
+        },
+        {
+          "key": "C",
+          "text": "Although"
+        },
+        {
+          "key": "D",
+          "text": "As a result"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Đáp án đúng: C. Although\n• Giải thích: Mặc dù (mệnh đề nhượng bộ).",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q12",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "The factory was forced to close temporarily _________ it had failed to meet environmental standards.",
+      "options": [
+        {
+          "key": "A",
+          "text": "because"
+        },
+        {
+          "key": "B",
+          "text": "but"
+        },
+        {
+          "key": "C",
+          "text": "however"
+        },
+        {
+          "key": "D",
+          "text": "so that"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Đáp án đúng: A. because\n• Giải thích: Bởi vì (chỉ nguyên nhân).",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q13",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "The city has invested heavily in renewable energy. _________, air quality has gradually improved.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Although"
+        },
+        {
+          "key": "B",
+          "text": "Moreover"
+        },
+        {
+          "key": "C",
+          "text": "As a result"
+        },
+        {
+          "key": "D",
+          "text": "However"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Đáp án đúng: C. As a result\n• Giải thích: Kết quả là (chỉ hệ quả).",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q14",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "Over the past ten years, my town has rapidly _________ into a city as more areas have been urbanized.",
+      "options": [
+        {
+          "key": "A",
+          "text": "decreased"
+        },
+        {
+          "key": "B",
+          "text": "expanded"
+        },
+        {
+          "key": "C",
+          "text": "remained stable"
+        },
+        {
+          "key": "D",
+          "text": "gone down"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. expanded\n• Giải thích: Mở rộng / phát triển thành thành phố.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q15",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "_________ you practise speaking English, the more fluent your English becomes.",
+      "options": [
+        {
+          "key": "A",
+          "text": "The better than"
+        },
+        {
+          "key": "B",
+          "text": "The more than"
+        },
+        {
+          "key": "C",
+          "text": "The more"
+        },
+        {
+          "key": "D",
+          "text": "More than"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Đáp án đúng: C. The more\n• Giải thích: So sánh kép: The more + S + V, the + so sánh hơn + S + V.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q16",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "We organised a multicultural fair in our community, _________ gave people the opportunity to share their food, customs, and traditions.",
+      "options": [
+        {
+          "key": "A",
+          "text": "who"
+        },
+        {
+          "key": "B",
+          "text": "which"
+        },
+        {
+          "key": "C",
+          "text": "whose"
+        },
+        {
+          "key": "D",
+          "text": "that"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. which\n• Giải thích: Đại từ quan hệ sau dấu phẩy, thay cho mệnh đề trước.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q17",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "_________ products the company produces, _________ workers it requires.",
+      "options": [
+        {
+          "key": "A",
+          "text": "The more/ the more"
+        },
+        {
+          "key": "B",
+          "text": "The fewer/ the more"
+        },
+        {
+          "key": "C",
+          "text": "The fewer/ the less"
+        },
+        {
+          "key": "D",
+          "text": "The more/ the bigger"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Đáp án đúng: A. The more/ the more\n• Giải thích: So sánh kép: sản xuất càng nhiều càng cần nhiều công nhân.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q18",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "It was _________ an environmentally friendly project that many other cities decided to follow its example.",
+      "options": [
+        {
+          "key": "A",
+          "text": "so"
+        },
+        {
+          "key": "B",
+          "text": "such"
+        },
+        {
+          "key": "C",
+          "text": "although"
+        },
+        {
+          "key": "D",
+          "text": "because"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. such\n• Giải thích: Cấu trúc such + a/an + adj + N + that.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q19",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "He is not _________ and finds it difficult to pay for daily necessities.",
+      "options": [
+        {
+          "key": "A",
+          "text": "well-educated"
+        },
+        {
+          "key": "B",
+          "text": "well-paid"
+        },
+        {
+          "key": "C",
+          "text": "well-prepared"
+        },
+        {
+          "key": "D",
+          "text": "well-trained"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. well-paid\n• Giải thích: Không được trả lương cao nên khó chi trả sinh hoạt.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q20",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "Despite careful preparation, the candidate got _________ when asked a challenging question and gave an unsatisfactory answer.",
+      "options": [
+        {
+          "key": "A",
+          "text": "cold arm"
+        },
+        {
+          "key": "B",
+          "text": "cold feet"
+        },
+        {
+          "key": "C",
+          "text": "big head"
+        },
+        {
+          "key": "D",
+          "text": "cold hand"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. cold feet\n• Giải thích: Thành ngữ get cold feet: lo lắng, chùn bước.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q21",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> (Đoạn tờ rơi hướng dẫn sống xanh: dùng bình nước tái sử dụng, lên kế hoạch bữa ăn, dùng dung dịch tẩy rửa tự nhiên từ chanh/giấm/baking soda, tiết kiệm năng lượng, ra quyết định sáng suốt và ưu tiên hành động đơn giản.)\n\nChọn đáp án đúng cho câu 21 (Test 2):",
+      "options": [
+        {
+          "key": "A",
+          "text": "other"
+        },
+        {
+          "key": "B",
+          "text": "another"
+        },
+        {
+          "key": "C",
+          "text": "the other"
+        },
+        {
+          "key": "D",
+          "text": "the others"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Đáp án đúng: A. other (key lớp: B)\n• Giải thích: Ngữ pháp chuẩn: other + danh từ số nhiều (plastic ones).",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q22",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> (Đoạn tờ rơi hướng dẫn sống xanh: dùng bình nước tái sử dụng, lên kế hoạch bữa ăn, dùng dung dịch tẩy rửa tự nhiên từ chanh/giấm/baking soda, tiết kiệm năng lượng, ra quyết định sáng suốt và ưu tiên hành động đơn giản.)\n\nChọn đáp án đúng cho câu 22 (Test 2):",
+      "options": [
+        {
+          "key": "A",
+          "text": "throw away"
+        },
+        {
+          "key": "B",
+          "text": "cut down on"
+        },
+        {
+          "key": "C",
+          "text": "give up"
+        },
+        {
+          "key": "D",
+          "text": "turn off"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. cut down on\n• Giải thích: Cắt giảm những món đồ mua không cần thiết.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q23",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> (Đoạn tờ rơi hướng dẫn sống xanh: dùng bình nước tái sử dụng, lên kế hoạch bữa ăn, dùng dung dịch tẩy rửa tự nhiên từ chanh/giấm/baking soda, tiết kiệm năng lượng, ra quyết định sáng suốt và ưu tiên hành động đơn giản.)\n\nChọn đáp án đúng cho câu 23 (Test 2):",
+      "options": [
+        {
+          "key": "A",
+          "text": "substances"
+        },
+        {
+          "key": "B",
+          "text": "materials"
+        },
+        {
+          "key": "C",
+          "text": "solutions"
+        },
+        {
+          "key": "D",
+          "text": "products"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Đáp án đúng: C. solutions\n• Giải thích: (Đã sửa) Khớp tiêu đề Natural Cleaning Solutions.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q24",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> (Đoạn tờ rơi hướng dẫn sống xanh: dùng bình nước tái sử dụng, lên kế hoạch bữa ăn, dùng dung dịch tẩy rửa tự nhiên từ chanh/giấm/baking soda, tiết kiệm năng lượng, ra quyết định sáng suốt và ưu tiên hành động đơn giản.)\n\nChọn đáp án đúng cho câu 24 (Test 2):",
+      "options": [
+        {
+          "key": "A",
+          "text": "By means of"
+        },
+        {
+          "key": "B",
+          "text": "By contrast"
+        },
+        {
+          "key": "C",
+          "text": "However"
+        },
+        {
+          "key": "D",
+          "text": "In addition"
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "**Đáp án: D.** • Đáp án đúng: D. In addition\n• Giải thích: Ngoài ra, thêm vào đó.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q25",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> (Đoạn tờ rơi hướng dẫn sống xanh: dùng bình nước tái sử dụng, lên kế hoạch bữa ăn, dùng dung dịch tẩy rửa tự nhiên từ chanh/giấm/baking soda, tiết kiệm năng lượng, ra quyết định sáng suốt và ưu tiên hành động đơn giản.)\n\nChọn đáp án đúng cho câu 25 (Test 2):",
+      "options": [
+        {
+          "key": "A",
+          "text": "wise"
+        },
+        {
+          "key": "B",
+          "text": "careless"
+        },
+        {
+          "key": "C",
+          "text": "foolish"
+        },
+        {
+          "key": "D",
+          "text": "unimportant"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Đáp án đúng: A. wise\n• Giải thích: Wise informed decisions: những quyết định sáng suốt.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q26",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> (Đoạn tờ rơi hướng dẫn sống xanh: dùng bình nước tái sử dụng, lên kế hoạch bữa ăn, dùng dung dịch tẩy rửa tự nhiên từ chanh/giấm/baking soda, tiết kiệm năng lượng, ra quyết định sáng suốt và ưu tiên hành động đơn giản.)\n\nChọn đáp án đúng cho câu 26 (Test 2):",
+      "options": [
+        {
+          "key": "A",
+          "text": "prioritize"
+        },
+        {
+          "key": "B",
+          "text": "practise"
+        },
+        {
+          "key": "C",
+          "text": "overlook"
+        },
+        {
+          "key": "D",
+          "text": "avoid"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Đáp án đúng: A. prioritize\n• Giải thích: (Đã sửa) Always prioritize simple actions: luôn ưu tiên.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q27",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "(Email from Hoang to Thao about no extra classes next week, study group, assignments, support, and study tips)",
+      "options": [
+        {
+          "key": "A",
+          "text": "d-b-a-c-e"
+        },
+        {
+          "key": "B",
+          "text": "b-a-d-c-e"
+        },
+        {
+          "key": "C",
+          "text": "a-e-c-b-d"
+        },
+        {
+          "key": "D",
+          "text": "c-b-e-a-d"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Đáp án đúng: C. a-e-c-b-d\n• Giải thích: Mở đầu email bằng lời chào và hỏi thăm (a).",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q28",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "(Paragraph about maintaining friendships: consistent effort, communication, support in hard times, fun activities, conclusion)",
+      "options": [
+        {
+          "key": "A",
+          "text": "b-c-a-d-e"
+        },
+        {
+          "key": "B",
+          "text": "b-a-d-c-e"
+        },
+        {
+          "key": "C",
+          "text": "d-c-b-a-e"
+        },
+        {
+          "key": "D",
+          "text": "a-d-c-b-e"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Đáp án đúng: A. b-c-a-d-e\n• Giải thích: Chủ đề (b) → giao tiếp (c) → hỗ trợ (a) → vui chơi (d) → kết (e).",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q29",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "(Paragraph about saving money while traveling: planning/budget, local transport/cheap eateries, free attractions, conclusion)",
+      "options": [
+        {
+          "key": "A",
+          "text": "b-c-a-d-e"
+        },
+        {
+          "key": "B",
+          "text": "c-a-d-b-e"
+        },
+        {
+          "key": "C",
+          "text": "b-e-a-c-d"
+        },
+        {
+          "key": "D",
+          "text": "b-d-e-a-c"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. c-a-d-b-e\n• Giải thích: Tiết kiệm (c) → ngân sách (a) → rẻ (d) → miễn phí (b) → kết (e).",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q30",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "(Paragraph about keeping pets and mental health: overview, reducing loneliness, physical activity/social interaction, therefore, conclusion)",
+      "options": [
+        {
+          "key": "A",
+          "text": "b-d-a-c-e"
+        },
+        {
+          "key": "B",
+          "text": "e-a-d-b-c"
+        },
+        {
+          "key": "C",
+          "text": "b-e-a-c-d"
+        },
+        {
+          "key": "D",
+          "text": "b-d-e-a-c"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. e-a-d-b-c\n• Giải thích: Thú cưng (e) → giảm cô đơn (a) → vận động (d) → Therefore (b) → kết (c).",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q31",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> (Đoạn văn nêu khó khăn khi làm việc ngoài trời: thời tiết khắc nghiệt, đòi hỏi thể lực, tính khó dự đoán và nguy cơ sức khỏe/an toàn.)\n\nChọn đáp án đúng cho câu 31 (Test 2):",
+      "options": [
+        {
+          "key": "A",
+          "text": "working outdoors comes with some unexpected challenges"
+        },
+        {
+          "key": "B",
+          "text": "working outdoors coming with some unexpected challenges"
+        },
+        {
+          "key": "C",
+          "text": "there are some challenges for unexpected outdoor jobs"
+        },
+        {
+          "key": "D",
+          "text": "unexpected jobs have some outdoor challenges."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Đáp án đúng: A. working outdoors comes...\n• Giải thích: Cần mệnh đề hoàn chỉnh sau However,.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q32",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> (Đoạn văn nêu khó khăn khi làm việc ngoài trời: thời tiết khắc nghiệt, đòi hỏi thể lực, tính khó dự đoán và nguy cơ sức khỏe/an toàn.)\n\nChọn đáp án đúng cho câu 32 (Test 2):",
+      "options": [
+        {
+          "key": "A",
+          "text": "the elements include rain, wind, and heat"
+        },
+        {
+          "key": "B",
+          "text": "the elements, such as rain, wind, and heat"
+        },
+        {
+          "key": "C",
+          "text": "the elements except rain, wind, and heat"
+        },
+        {
+          "key": "D",
+          "text": "the elements involve rain, wind, and heat"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. the elements, such as...\n• Giải thích: Cụm exposed to the elements (thời tiết khắc nghiệt).",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q33",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> (Đoạn văn nêu khó khăn khi làm việc ngoài trời: thời tiết khắc nghiệt, đòi hỏi thể lực, tính khó dự đoán và nguy cơ sức khỏe/an toàn.)\n\nChọn đáp án đúng cho câu 33 (Test 2):",
+      "options": [
+        {
+          "key": "A",
+          "text": "who take improper precautions"
+        },
+        {
+          "key": "B",
+          "text": "by taking improper precautions"
+        },
+        {
+          "key": "C",
+          "text": "if proper precautions are not taken"
+        },
+        {
+          "key": "D",
+          "text": "because of taking precautions improperly"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Đáp án đúng: C. if proper precautions are not taken\n• Giải thích: (Đã sửa) Cụm chuẩn take proper precautions + mệnh đề điều kiện.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q34",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> (Đoạn văn nêu khó khăn khi làm việc ngoài trời: thời tiết khắc nghiệt, đòi hỏi thể lực, tính khó dự đoán và nguy cơ sức khỏe/an toàn.)\n\nChọn đáp án đúng cho câu 34 (Test 2):",
+      "options": [
+        {
+          "key": "A",
+          "text": "have tasks demanding physics"
+        },
+        {
+          "key": "B",
+          "text": "have physically demanding tasks"
+        },
+        {
+          "key": "C",
+          "text": "have the demand for physics tasks"
+        },
+        {
+          "key": "D",
+          "text": "demand physics task"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. have physically demanding tasks\n• Giải thích: Công việc đòi hỏi thể lực.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q35",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> (Đoạn văn nêu khó khăn khi làm việc ngoài trời: thời tiết khắc nghiệt, đòi hỏi thể lực, tính khó dự đoán và nguy cơ sức khỏe/an toàn.)\n\nChọn đáp án đúng cho câu 35 (Test 2):",
+      "options": [
+        {
+          "key": "A",
+          "text": "On the contrary, outdoor work is unpredictable"
+        },
+        {
+          "key": "B",
+          "text": "Similarly, outdoor work is predictable"
+        },
+        {
+          "key": "C",
+          "text": "Additionally, outdoor work can be unpredictable"
+        },
+        {
+          "key": "D",
+          "text": "However, outdoor work is more predictable"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Đáp án đúng: C. Additionally, outdoor work...\n• Giải thích: Bổ sung ý khó đoán trước, khớp với change unexpectedly.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q36",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem bài đọc trang 10–11 đề gốc: lập kế hoạch nghề nghiệp cho học sinh THPT qua sở thích, tìm hiểu doanh nghiệp địa phương và thực tập.\n\nWhich could be the best title for the passage?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The best time to start thinking about careers"
+        },
+        {
+          "key": "B",
+          "text": "Career planning for high school students."
+        },
+        {
+          "key": "C",
+          "text": "How to get a job in a local company"
+        },
+        {
+          "key": "D",
+          "text": "Part time job for high school students."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. Career planning for high school students.\n• Giải thích: Bao quát toàn bài.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q37",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem bài đọc trang 10–11 đề gốc: lập kế hoạch nghề nghiệp cho học sinh THPT qua sở thích, tìm hiểu doanh nghiệp địa phương và thực tập.\n\nThe benefits of investigating the subjects and activities you like best is that _________.",
+      "options": [
+        {
+          "key": "A",
+          "text": "you can learn about yourself and your interests"
+        },
+        {
+          "key": "B",
+          "text": "You can do whatever you want before start work."
+        },
+        {
+          "key": "C",
+          "text": "you can easily choose the suitable career path"
+        },
+        {
+          "key": "D",
+          "text": "You can put your interests into activities at school"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Đáp án đúng: C. you can easily choose...\n• Giải thích: Đoạn 3: hiểu sở thích giúp tìm nghề phù hợp.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q38",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem bài đọc trang 10–11 đề gốc: lập kế hoạch nghề nghiệp cho học sinh THPT qua sở thích, tìm hiểu doanh nghiệp địa phương và thực tập.\n\nAll of the following are the ways to identify career interests EXCEPT _________.",
+      "options": [
+        {
+          "key": "A",
+          "text": "studying the subjects and activities you like best"
+        },
+        {
+          "key": "B",
+          "text": "have contacts with workers in the sector you are interested in"
+        },
+        {
+          "key": "C",
+          "text": "investigating the local economy and the types of jobs they offer"
+        },
+        {
+          "key": "D",
+          "text": "talking with your parents, friends or teachers about careers"
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "**Đáp án: D.** • Đáp án đúng: D. talking with your parents...\n• Giải thích: Đoạn 4 chỉ hỏi bố mẹ/bạn bè/thầy cô để xin liên hệ.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q39",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem bài đọc trang 10–11 đề gốc: lập kế hoạch nghề nghiệp cho học sinh THPT qua sở thích, tìm hiểu doanh nghiệp địa phương và thực tập.\n\nThe word \"manufacturing\" in paragraph 4 means _________.",
+      "options": [
+        {
+          "key": "A",
+          "text": "studying medicine"
+        },
+        {
+          "key": "B",
+          "text": "designing things"
+        },
+        {
+          "key": "C",
+          "text": "selling foods and drinks"
+        },
+        {
+          "key": "D",
+          "text": "producing goods"
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "**Đáp án: D.** • Đáp án đúng: D. producing goods\n• Giải thích: Manufacturing = sản xuất hàng hóa.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q40",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem bài đọc trang 10–11 đề gốc: lập kế hoạch nghề nghiệp cho học sinh THPT qua sở thích, tìm hiểu doanh nghiệp địa phương và thực tập.\n\nThe word \"internships\" in paragraph 5 is CLOSEST in meaning to _________.",
+      "options": [
+        {
+          "key": "A",
+          "text": "sponsorships"
+        },
+        {
+          "key": "B",
+          "text": "traineeships"
+        },
+        {
+          "key": "C",
+          "text": "part time employees"
+        },
+        {
+          "key": "D",
+          "text": "volunteers"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. traineeships\n• Giải thích: Internships = kỳ thực tập / đào tạo thực tế.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q41",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem bài đọc trang 10–11 đề gốc: lập kế hoạch nghề nghiệp cho học sinh THPT qua sở thích, tìm hiểu doanh nghiệp địa phương và thực tập.\n\nWe can infer from the passage that high school students _________.",
+      "options": [
+        {
+          "key": "A",
+          "text": "should get right qualifications for future jobs"
+        },
+        {
+          "key": "B",
+          "text": "take internship as a type of practical career training"
+        },
+        {
+          "key": "C",
+          "text": "don't need to get any jobs to get experience"
+        },
+        {
+          "key": "D",
+          "text": "talk directly to workers to know what to do soon"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. take internship...\n• Giải thích: Đoạn 5: thực tập giúp đào tạo thực tế.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q42",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem bài đọc trang 10–11 đề gốc: lập kế hoạch nghề nghiệp cho học sinh THPT qua sở thích, tìm hiểu doanh nghiệp địa phương và thực tập.\n\nAll of the following are true about internships EXCEPT that _________.",
+      "options": [
+        {
+          "key": "A",
+          "text": "they are a good way to get experience"
+        },
+        {
+          "key": "B",
+          "text": "they don't last a very long time"
+        },
+        {
+          "key": "C",
+          "text": "they needn't be related to a career"
+        },
+        {
+          "key": "D",
+          "text": "their tasks are well-prepared"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Đáp án đúng: C. they needn't be related...\n• Giải thích: Sai vì đoạn 5 ghi rõ career-related experiences.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q43",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem bài đọc trang 11–12 đề gốc: thực trạng đô thị hóa toàn cầu, thách thức nhà ở giá rẻ, giao thông và phát triển bền vững.\n\nWhich of the following is NOT mentioned as a challenge of urbanization?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Providing affordable housing"
+        },
+        {
+          "key": "B",
+          "text": "Managing traffic congestion"
+        },
+        {
+          "key": "C",
+          "text": "Reducing energy consumption"
+        },
+        {
+          "key": "D",
+          "text": "Creating sustainable environments"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Đáp án đúng: C. Reducing energy consumption\n• Giải thích: Không được nêu là một thách thức trong bài.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q44",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem bài đọc trang 11–12 đề gốc: thực trạng đô thị hóa toàn cầu, thách thức nhà ở giá rẻ, giao thông và phát triển bền vững.\n\nThe word urbanization in paragraph 1 is closest in meaning to _________.",
+      "options": [
+        {
+          "key": "A",
+          "text": "moving to rural areas"
+        },
+        {
+          "key": "B",
+          "text": "growth of city populations"
+        },
+        {
+          "key": "C",
+          "text": "reducing population density"
+        },
+        {
+          "key": "D",
+          "text": "increasing agricultural production"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. growth of city populations\n• Giải thích: Urbanization = sự gia tăng dân số đô thị.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q45",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem bài đọc trang 11–12 đề gốc: thực trạng đô thị hóa toàn cầu, thách thức nhà ở giá rẻ, giao thông và phát triển bền vững.\n\nThe word soar in paragraph 2 is OPPOSITE in meaning to _________.",
+      "options": [
+        {
+          "key": "A",
+          "text": "increase significantly"
+        },
+        {
+          "key": "B",
+          "text": "remain stable"
+        },
+        {
+          "key": "C",
+          "text": "decrease slowly"
+        },
+        {
+          "key": "D",
+          "text": "stay the same"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Đáp án đúng: C. decrease slowly\n• Giải thích: Trái nghĩa với soar (tăng vọt).",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q46",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem bài đọc trang 11–12 đề gốc: thực trạng đô thị hóa toàn cầu, thách thức nhà ở giá rẻ, giao thông và phát triển bền vững.\n\nThe word them in paragraph 4 refers to _________.",
+      "options": [
+        {
+          "key": "A",
+          "text": "some cities"
+        },
+        {
+          "key": "B",
+          "text": "public transportation systems"
+        },
+        {
+          "key": "C",
+          "text": "bicycles"
+        },
+        {
+          "key": "D",
+          "text": "people moving to cities"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. public transportation systems\n• Giải thích: Them thay cho danh từ số nhiều ngay trước đó.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q47",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem bài đọc trang 11–12 đề gốc: thực trạng đô thị hóa toàn cầu, thách thức nhà ở giá rẻ, giao thông và phát triển bền vững.\n\nWhich of the following best paraphrases the underlined sentence in paragraph 4?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Solving these urban problems is essential to make cities more eco-friendly and better places to live."
+        },
+        {
+          "key": "B",
+          "text": "By tackling these issues, cities will become more sustainable and will attract more people in the future."
+        },
+        {
+          "key": "C",
+          "text": "Overcoming urban challenges is important for making cities more livable, but it may take time to implement solutions."
+        },
+        {
+          "key": "D",
+          "text": "Addressing the problems faced by cities can make them more convenient and livable, but it requires considerable effort."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Đáp án đúng: A. Solving these urban problems...\n• Giải thích: Sát nghĩa nhất với câu gạch chân.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q48",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem bài đọc trang 11–12 đề gốc: thực trạng đô thị hóa toàn cầu, thách thức nhà ở giá rẻ, giao thông và phát triển bền vững.\n\nWhich of the following is TRUE according to the passage?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The number of people living in cities is expected to decrease."
+        },
+        {
+          "key": "B",
+          "text": "Governments are encouraging eco-friendly building projects."
+        },
+        {
+          "key": "C",
+          "text": "All urban areas have excellent public transportation systems."
+        },
+        {
+          "key": "D",
+          "text": "Traffic congestion has been solved in many cities."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. Governments are encouraging...\n• Giải thích: Đoạn 2 nêu chính phủ khuyến khích công trình thân thiện môi trường.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q49",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem bài đọc trang 11–12 đề gốc: thực trạng đô thị hóa toàn cầu, thách thức nhà ở giá rẻ, giao thông và phát triển bền vững.\n\nIn which paragraph does the writer mention providing cost-effective living options?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph 1"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph 2"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph 3"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph 4"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. Paragraph 2\n• Giải thích: Nhắc đến affordable housing.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t2_q50",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem bài đọc trang 11–12 đề gốc: thực trạng đô thị hóa toàn cầu, thách thức nhà ở giá rẻ, giao thông và phát triển bền vững.\n\nIn which paragraph does the writer discuss real-world trends of urbanization?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph 1"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph 2"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph 3"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph 4"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Đáp án đúng: A. Paragraph 1\n• Giải thích: Nêu số liệu thực tế (>50% dân số sống ở đô thị).",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 2",
+        "trắc nghiệm"
+      ]
+    }
+  ]
+}

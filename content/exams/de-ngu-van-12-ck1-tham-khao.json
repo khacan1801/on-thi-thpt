@@ -1,0 +1,1539 @@
+{
+  "id": "de-ngu-van-12-ck1-tham-khao",
+  "title": "Ôn tập cuối kì 1 Ngữ văn 12 – Bộ câu hỏi tham khảo",
+  "slug": "de-ngu-van-12-ck1-tham-khao",
+  "description": "Bản mẫu tham khảo ôn tập cuối học kì 1 môn Ngữ văn 12 (theo hướng dẫn ôn thi cuối kì I lớp 12C14), gồm 40 câu trắc nghiệm kiến thức Tiếng Việt, Đọc hiểu Thơ, Đọc hiểu Truyện, Văn bản nghị luận và Phần Viết kèm giải thích chi tiết.",
+  "subject": "ngu-van",
+  "grade": 12,
+  "type": "TOPIC_TEST",
+  "durationMinutes": 45,
+  "totalScore": 10,
+  "examYear": 2026,
+  "examCode": "VAN12-CK1-TK",
+  "isFree": true,
+  "isFeatured": false,
+  "publishedAt": "2026-12-19T08:00:00+07:00",
+  "updatedAt": "2026-12-19T08:00:00+07:00",
+  "questions": [
+    {
+      "id": "ck1-van_tv_1",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-nghi-luan",
+      "type": "SINGLE_CHOICE",
+      "content": "Trong câu “Cậu giỏi lắm, cả tháng đi học muộn không sót hôm nào”, biện pháp tu từ nào đã được sử dụng?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nghịch ngữ"
+        },
+        {
+          "key": "B",
+          "text": "Nói mỉa"
+        },
+        {
+          "key": "C",
+          "text": "Nhân hóa"
+        },
+        {
+          "key": "D",
+          "text": "Ẩn dụ"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** Chọn B. Từ “giỏi lắm” mang nghĩa mỉa mai ngược với nghĩa bề mặt để châm biếm, phê phán thói quen đi học muộn thiếu kỉ luật.\nLoại A: nghịch ngữ kết hợp hai khái niệm đối lập thoạt nghe phi lí nhưng chứa đựng chân lí sâu sắc.\nLoại C, D: câu không nhân hóa sự vật hay gọi tên sự vật này bằng sự vật khác.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "tiếng việt",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_tv_2",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-nghi-luan",
+      "type": "SINGLE_CHOICE",
+      "content": "Cụm từ “Niềm vui cô đơn” hoặc “Tiếng im lặng đáng sợ” thuộc biện pháp tu từ nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nói mỉa"
+        },
+        {
+          "key": "B",
+          "text": "Hoán dụ"
+        },
+        {
+          "key": "C",
+          "text": "Nghịch ngữ"
+        },
+        {
+          "key": "D",
+          "text": "Điệp ngữ"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** Chọn C. Nghịch ngữ kết hợp hai khái niệm trái ngược nhau thoạt nghe phi lí nhưng nhấn mạnh mâu thuẫn sâu xa hoặc nghịch lí đời sống.\nLoại A: nói mỉa dùng nghĩa bề mặt ngược với ý châm biếm thực sự.\nLoại B, D: không có chuyển đổi tên gọi theo quan hệ gần gũi hay lặp lại từ ngữ.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "tiếng việt",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_tv_3",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-nghi-luan",
+      "type": "SINGLE_CHOICE",
+      "content": "Câu “Em thích đọc tiểu thuyết, truyện ngắn và sách giáo khoa Ngữ văn.” mắc lỗi logic nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai quan hệ từ liên kết"
+        },
+        {
+          "key": "B",
+          "text": "Sai trình tự thời gian hoặc nhân quả"
+        },
+        {
+          "key": "C",
+          "text": "Lẫn phạm trù nghĩa"
+        },
+        {
+          "key": "D",
+          "text": "Câu mơ hồ do từ đồng âm"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** Chọn C. “Tiểu thuyết” và “truyện ngắn” là thể loại văn học, còn “sách giáo khoa Ngữ văn” là tên sách học tập nên không cùng nhóm khái niệm. Nên sửa thành “Em thích đọc tiểu thuyết, truyện ngắn và các tác phẩm thơ.”",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "tiếng việt",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_tv_4",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-nghi-luan",
+      "type": "SINGLE_CHOICE",
+      "content": "Câu “Dù trời mưa to nên chúng em vẫn đi học.” cần sửa lại cặp quan hệ từ như thế nào cho đúng logic?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vì... nên..."
+        },
+        {
+          "key": "B",
+          "text": "Dù... nhưng..."
+        },
+        {
+          "key": "C",
+          "text": "Tuy... nên..."
+        },
+        {
+          "key": "D",
+          "text": "Không chỉ... mà còn..."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** Chọn B. Hai vế mang quan hệ tương phản (trời mưa to đối lập với vẫn đi học) nên phải dùng cặp quan hệ từ “Dù... nhưng...”: “Dù trời mưa to nhưng chúng em vẫn đi học.”",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "tiếng việt",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_tv_5",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-nghi-luan",
+      "type": "SINGLE_CHOICE",
+      "content": "Câu “Bài làm đã được nộp lên bàn rồi em mới bắt đầu chép đề.” mắc lỗi gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai trình tự thời gian hoặc nhân quả"
+        },
+        {
+          "key": "B",
+          "text": "Lẫn phạm trù nghĩa"
+        },
+        {
+          "key": "C",
+          "text": "Mơ hồ cấu trúc ngữ pháp"
+        },
+        {
+          "key": "D",
+          "text": "Sai phong cách ngôn ngữ"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** Chọn A. Hành động chép đề phải diễn ra trước khi nộp bài. Cần sắp xếp lại đúng trình tự: “Em chép đề cẩn thận rồi mới làm bài và nộp lên bàn.”",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "tiếng việt",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_tv_6",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-nghi-luan",
+      "type": "SINGLE_CHOICE",
+      "content": "Vì sao câu “Bức tranh vẽ anh ấy rất đẹp.” là câu mơ hồ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vì thiếu chủ ngữ"
+        },
+        {
+          "key": "B",
+          "text": "Vì có thể hiểu anh ấy là người vẽ hoặc là người được vẽ chân dung"
+        },
+        {
+          "key": "C",
+          "text": "Vì dùng sai quan hệ từ"
+        },
+        {
+          "key": "D",
+          "text": "Vì lặp từ không cần thiết"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** Chọn B. Câu mơ hồ do cấu trúc ngữ pháp có hai cách hiểu. Để chỉ còn một nghĩa duy nhất, phải sửa thành “Bức tranh do anh ấy vẽ rất đẹp.” hoặc “Bức tranh vẽ chân dung anh ấy rất đẹp.”",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "tiếng việt",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_tv_7",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-nghi-luan",
+      "type": "SINGLE_CHOICE",
+      "content": "Khi giải thích từ “tương thân” bằng cách tách “tương” là lẫn nhau, “thân” là gắn bó, gần gũi, ta đã dùng cách nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dùng từ trái nghĩa"
+        },
+        {
+          "key": "B",
+          "text": "Dùng từ đồng nghĩa"
+        },
+        {
+          "key": "C",
+          "text": "Giải thích từng thành tố cấu tạo từ"
+        },
+        {
+          "key": "D",
+          "text": "Nêu ví dụ minh họa"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** Chọn C. Có 3 cách giải thích nghĩa của từ trong văn bản: phân tích nội dung nghĩa, dùng từ đồng nghĩa hoặc trái nghĩa, và giải thích từng thành tố cấu tạo từ rồi chốt nghĩa đúng theo ngữ cảnh.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "tiếng việt",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_tv_8",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-nghi-luan",
+      "type": "SINGLE_CHOICE",
+      "content": "Cặp câu “Nam học giỏi. Cậu ấy đạt giải nhất.” sử dụng phép liên kết câu nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phép lặp"
+        },
+        {
+          "key": "B",
+          "text": "Phép thế"
+        },
+        {
+          "key": "C",
+          "text": "Phép nối"
+        },
+        {
+          "key": "D",
+          "text": "Phép liên tưởng"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** Chọn B. Từ “Cậu ấy” ở câu sau thay thế cho “Nam” ở câu trước.\nLoại A: lặp nguyên từ ngữ (“lũy tre... lũy tre”).\nLoại C: dùng từ nối (“Trời tối. Vì vậy...”).\nLoại D: các từ cùng trường nghĩa (“mùa thu... lá vàng rơi”).",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "tiếng việt",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_tv_9",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-nghi-luan",
+      "type": "SINGLE_CHOICE",
+      "content": "Nhóm nào sau đây kể đúng 6 phương thức biểu đạt?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nghị luận, biểu cảm, tự sự, miêu tả, thuyết minh, hành chính - công vụ"
+        },
+        {
+          "key": "B",
+          "text": "Nghệ thuật, báo chí, sinh hoạt, chính luận, khoa học, hành chính"
+        },
+        {
+          "key": "C",
+          "text": "Giải thích, phân tích, chứng minh, so sánh, bác bỏ, bình luận"
+        },
+        {
+          "key": "D",
+          "text": "Phép lặp, phép thế, phép nối, phép liên tưởng, nói mỉa, nghịch ngữ"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** Chọn A.\nLoại B: đó là 6 phong cách ngôn ngữ.\nLoại C: đó là 6 thao tác lập luận.\nLoại D: gồm 4 phép liên kết câu và 2 biện pháp tu từ.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "tiếng việt",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_tv_10",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-nghi-luan",
+      "type": "SINGLE_CHOICE",
+      "content": "Theo lưu ý chung khi làm bài Ngữ văn 12C14, quy tắc viết tắt và trình bày phần đọc hiểu nào là đúng?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Được phép viết tắt các cụm quen thuộc như biện pháp tu từ hay Trung học phổ thông"
+        },
+        {
+          "key": "B",
+          "text": "Không viết tắt bất kì từ ngữ hay tên riêng nào; trình bày thành câu hoặc đoạn văn hoàn chỉnh"
+        },
+        {
+          "key": "C",
+          "text": "Phần đọc hiểu nên gạch đầu dòng rời rạc cho giáo viên dễ nhìn"
+        },
+        {
+          "key": "D",
+          "text": "Nên tự bổ sung thêm nhiều ý ngoài yêu cầu đề để được điểm cộng"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** Chọn B. Hướng dẫn ôn tập nhấn mạnh tuyệt đối không viết tắt bất kì từ ngữ hay tên riêng nào, trình bày đọc hiểu thành câu hoặc đoạn văn hoàn chỉnh, không gạch đầu dòng rời rạc và hỏi bao nhiêu nêu đúng bấy nhiêu.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "tiếng việt",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_tho_1",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-tho",
+      "type": "SINGLE_CHOICE",
+      "content": "Khi đề yêu cầu “Xác định thể thơ và nêu dấu hiệu nhận biết”, cần trả lời đủ những ý nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chỉ cần gọi đúng tên thể thơ"
+        },
+        {
+          "key": "B",
+          "text": "Gọi tên thể thơ và nêu dấu hiệu nhận biết (số chữ mỗi dòng, quy luật gieo vần, cách ngắt nhịp)"
+        },
+        {
+          "key": "C",
+          "text": "Gọi tên thể thơ và tóm tắt nội dung toàn bài"
+        },
+        {
+          "key": "D",
+          "text": "Nêu hoàn cảnh sáng tác và tên tác giả"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** Chọn B. Câu nhận biết thể thơ luôn phải trả lời đủ 2 ý: gọi đúng tên thể thơ và nêu rõ dấu hiệu nhận biết về số chữ mỗi dòng, quy luật gieo vần, cách ngắt nhịp.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "đọc hiểu thơ",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_tho_2",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-tho",
+      "type": "SINGLE_CHOICE",
+      "content": "Dấu hiệu để nhận biết chủ thể trữ tình ẩn trong bài thơ là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xuất hiện đại từ xưng hô như tôi, ta, chúng tôi"
+        },
+        {
+          "key": "B",
+          "text": "Xuất hiện các từ xưng hô như con, anh, em"
+        },
+        {
+          "key": "C",
+          "text": "Không xuất hiện đại từ xưng hô trực tiếp trong bài thơ"
+        },
+        {
+          "key": "D",
+          "text": "Bài thơ viết theo thể tự do"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** Chọn C. Chủ thể trữ tình trực tiếp xưng bằng các đại từ tôi, ta, chúng tôi, con, anh, em; còn chủ thể trữ tình ẩn thì không xuất hiện đại từ xưng hô.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "đọc hiểu thơ",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_tho_3",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-tho",
+      "type": "SINGLE_CHOICE",
+      "content": "Khi đề hỏi “Liệt kê từ ngữ, hình ảnh thể hiện nội dung X theo văn bản”, điều nào cần tuyệt đối tránh?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhặt đúng từ ngữ theo số lượng đề yêu cầu"
+        },
+        {
+          "key": "B",
+          "text": "Chép lại nguyên dòng hoặc nguyên đoạn thơ trong ngoặc kép"
+        },
+        {
+          "key": "C",
+          "text": "Trích chính xác từ ngữ xuất hiện trong văn bản"
+        },
+        {
+          "key": "D",
+          "text": "Đọc kĩ lệnh hỏi của đề"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** Chọn B. Hướng dẫn nhấn mạnh phải nhặt đúng từ ngữ, hình ảnh theo đúng số lượng đề yêu cầu, tuyệt đối không chép lại nguyên dòng hoặc nguyên đoạn thơ trong ngoặc kép.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "đọc hiểu thơ",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_tho_4",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-tho",
+      "type": "SINGLE_CHOICE",
+      "content": "Khi gọi tên và trích dẫn phép điệp cấu trúc trong bài thơ, cần lưu ý điều gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phải viết kèm dấu ba chấm, ví dụ “giỏi...”"
+        },
+        {
+          "key": "B",
+          "text": "Chỉ ghi tên biện pháp, không trích từ ngữ"
+        },
+        {
+          "key": "C",
+          "text": "Phải chép cả khổ thơ"
+        },
+        {
+          "key": "D",
+          "text": "Phải đổi sang lời văn xuôi"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** Chọn A. Riêng phép điệp cấu trúc phải có dấu ba chấm ở phần biến đổi hoặc lặp theo khuôn (ví dụ “giỏi...”).",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "đọc hiểu thơ",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_tho_5",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-tho",
+      "type": "SINGLE_CHOICE",
+      "content": "Khi phân tích tác dụng biện pháp tu từ trong thơ, phải nêu đủ hai phương diện nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Xuất xứ và thể thơ"
+        },
+        {
+          "key": "B",
+          "text": "Hình thức và nội dung"
+        },
+        {
+          "key": "C",
+          "text": "Ngôi kể và điểm nhìn"
+        },
+        {
+          "key": "D",
+          "text": "Dẫn chứng và phản biện"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** Chọn B. Về hình thức: tăng sức gợi hình, gợi cảm, tạo nhịp điệu, giúp lời thơ sinh động. Về nội dung: làm nổi bật hình ảnh hoặc sự vật, thể hiện tâm trạng nhân vật trữ tình và thái độ, tình cảm của tác giả.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "đọc hiểu thơ",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_tho_6",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-tho",
+      "type": "SINGLE_CHOICE",
+      "content": "Khung 4 bước khi nêu ý nghĩa của một hình ảnh, từ ngữ hoặc dòng thơ gồm trình tự nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đánh giá chung → Nghĩa thực, tượng trưng → Nghĩa biểu cảm → Thông điệp tác giả"
+        },
+        {
+          "key": "B",
+          "text": "Thông điệp → Chép thơ → Thể thơ → Kết luận"
+        },
+        {
+          "key": "C",
+          "text": "Xuất xứ → Hoàn cảnh sáng tác → Nhan đề → Chủ đề"
+        },
+        {
+          "key": "D",
+          "text": "Luận đề → Luận điểm → Phản biện → Liên hệ"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** Chọn A. Đủ 4 bước: (1) Đánh giá chung; (2) Nghĩa thực, tượng trưng; (3) Nghĩa biểu cảm (tâm trạng nhân vật trữ tình); (4) Thông điệp tác giả.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "đọc hiểu thơ",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_tho_7",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-tho",
+      "type": "SINGLE_CHOICE",
+      "content": "Khi nhận xét sự vận động mạch cảm xúc của nhân vật trữ tình, cách trình bày nào đúng?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gạch đầu dòng từng khổ: khổ 1, khổ 2, khổ 3"
+        },
+        {
+          "key": "B",
+          "text": "Viết thành một đoạn liền mạch theo công thức “đi từ... cho đến... và khép lại...” (không ghi “khổ 1, khổ 2”)"
+        },
+        {
+          "key": "C",
+          "text": "Chỉ nêu cảm xúc ở dòng thơ cuối cùng"
+        },
+        {
+          "key": "D",
+          "text": "Chép lại toàn bộ bài thơ"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** Chọn B. Viết thành một đoạn liền mạch, không ghi “khổ 1, khổ 2”, theo công thức: “Cảm xúc của nhân vật trữ tình đi từ [cảm xúc đầu bài] cho đến [diễn biến, trăn trở giữa bài] và khép lại bài thơ chính là [niềm tin, hy vọng, tình cảm cuối bài].”",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "đọc hiểu thơ",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_tho_8",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-tho",
+      "type": "SINGLE_CHOICE",
+      "content": "Nếu đề hỏi “giá trị văn bản”, cần chia đủ 3 ý nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giá trị lịch sử, giá trị kinh tế, giá trị xã hội"
+        },
+        {
+          "key": "B",
+          "text": "Giá trị nhận thức, giá trị thẩm mỹ, giá trị giáo dục"
+        },
+        {
+          "key": "C",
+          "text": "Mở bài, thân bài, kết bài"
+        },
+        {
+          "key": "D",
+          "text": "Nhân vật, cốt truyện, điểm nhìn"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** Chọn B. Ba giá trị văn bản là: giá trị nhận thức (hiểu thêm gì), giá trị thẩm mỹ (cái đẹp ngôn từ, hình ảnh) và giá trị giáo dục (bồi dưỡng tình cảm, hành động gì).",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "đọc hiểu thơ",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_tho_9",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-tho",
+      "type": "SINGLE_CHOICE",
+      "content": "Ở Câu 5 (2 điểm), nếu đề yêu cầu “Hai ngữ liệu trên có gì giống hoặc khác nhau?”, cần đối chiếu đủ 3 mặt nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Số chữ, số dòng, năm xuất bản"
+        },
+        {
+          "key": "B",
+          "text": "Nội dung; thái độ, tình cảm của tác giả; thông điệp gửi gắm đến người đọc"
+        },
+        {
+          "key": "C",
+          "text": "Tiểu sử tác giả, tên nhà xuất bản, giá bìa"
+        },
+        {
+          "key": "D",
+          "text": "Tên thể thơ, số câu hỏi, thời gian làm bài"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** Chọn B. Theo Trường hợp 3 của Câu 5 (2 điểm), phải đối chiếu đủ 3 mặt: nội dung; thái độ, tình cảm của tác giả; và thông điệp gửi gắm đến người đọc.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "đọc hiểu thơ",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_tr_1",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-van-xuoi",
+      "type": "SINGLE_CHOICE",
+      "content": "Điểm nhìn “toàn tri” khác điểm nhìn “hạn tri” ở chỗ nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Toàn tri xuất hiện nhiều nhân vật, nhiều điểm nhìn; hạn tri tập trung vào một nhân vật chính"
+        },
+        {
+          "key": "B",
+          "text": "Toàn tri luôn dùng ngôi thứ nhất; hạn tri luôn dùng ngôi thứ ba"
+        },
+        {
+          "key": "C",
+          "text": "Toàn tri chỉ có ở thơ; hạn tri chỉ có ở văn bản nghị luận"
+        },
+        {
+          "key": "D",
+          "text": "Toàn tri không có lời đối thoại; hạn tri chỉ có đối thoại"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** Chọn A. Cần phân biệt rõ: Toàn tri (xuất hiện nhiều nhân vật, nhiều điểm nhìn) và Hạn tri (một nhân vật chính); Điểm nhìn bên trong (của nhân vật qua đối thoại, độc thoại nội tâm) và Điểm nhìn bên ngoài (của tác giả).",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "đọc hiểu truyện",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_tr_2",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-van-xuoi",
+      "type": "SINGLE_CHOICE",
+      "content": "Khi đề yêu cầu chỉ ra câu văn có sự đan xen giữa lời người kể chuyện và lời nhân vật, cần trình bày thế nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chỉ ghi số thứ tự dòng"
+        },
+        {
+          "key": "B",
+          "text": "Trích nguyên văn câu đó rồi tách rõ 2 dòng: “Lời của người kể chuyện: ...” và “Lời của nhân vật: ...”"
+        },
+        {
+          "key": "C",
+          "text": "Chỉ tóm tắt lại ý chính"
+        },
+        {
+          "key": "D",
+          "text": "Phân tích tiểu sử nhân vật"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** Chọn B. Đây là cách trình bày chuẩn theo hướng dẫn đọc hiểu Truyện để giám khảo dễ thấy sự tách bạch hai lớp lời.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "đọc hiểu truyện",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_tr_3",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-van-xuoi",
+      "type": "SINGLE_CHOICE",
+      "content": "Tác dụng đặc trưng của ngôi kể thứ ba là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tạo cảm giác tự thuật trực tiếp của nhân vật xưng “tôi”"
+        },
+        {
+          "key": "B",
+          "text": "Giúp câu chuyện mang tính khách quan, mang lại nhiều góc nhìn"
+        },
+        {
+          "key": "C",
+          "text": "Làm cho truyện ngắn lại"
+        },
+        {
+          "key": "D",
+          "text": "Thay thế hoàn toàn vai trò của điểm nhìn"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** Chọn B.\nLoại A: đó là tác dụng của ngôi thứ nhất (tạo cảm giác chân thật, hấp dẫn qua lời kể trực tiếp của nhân vật xưng “tôi”).",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "đọc hiểu truyện",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_tr_4",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-van-xuoi",
+      "type": "SINGLE_CHOICE",
+      "content": "Khi nêu tác dụng của việc kết hợp ngôi kể và điểm nhìn, cần triển khai đủ 3 ý nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "(1) Câu chuyện sinh động, góc nhìn chân thực, thể hiện chủ đề; (2) Làm rõ hoàn cảnh, tính cách, tâm trạng nhân vật; (3) Bộc lộ thái độ, tình cảm của tác giả"
+        },
+        {
+          "key": "B",
+          "text": "(1) Xuất xứ; (2) Năm sáng tác; (3) Nhan đề"
+        },
+        {
+          "key": "C",
+          "text": "(1) Mở bài; (2) Giải thích; (3) Phản biện"
+        },
+        {
+          "key": "D",
+          "text": "(1) Số chữ; (2) Gieo vần; (3) Ngắt nhịp"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** Chọn A. Gọi rõ ngôi kể và điểm nhìn đang kết hợp rồi triển khai đủ 3 ý trên để đảm bảo trọn vẹn điểm thông hiểu.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "đọc hiểu truyện",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_tr_5",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-van-xuoi",
+      "type": "SINGLE_CHOICE",
+      "content": "Dấu hiệu nhận diện nhanh sự dịch chuyển điểm nhìn từ bên ngoài sang bên trong là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Câu chuyện chuyển từ ngôi thứ ba sang lời bình của nhà xuất bản"
+        },
+        {
+          "key": "B",
+          "text": "Người kể đang thuật lại hành động, ngoại hình bên ngoài rồi bất ngờ miêu tả suy nghĩ thầm kín, cảm xúc chủ quan hoặc câu hỏi tự vấn của nhân vật"
+        },
+        {
+          "key": "C",
+          "text": "Số lượng nhân vật tăng lên"
+        },
+        {
+          "key": "D",
+          "text": "Đoạn văn kết thúc bằng dấu chấm hỏi"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** Chọn B. Đây là mẹo nhận diện nhanh trong mục 4 (trang 8) giúp chỉ ra chính xác khoảnh khắc điểm nhìn dịch chuyển từ tác giả (bên ngoài) sang nhân vật (bên trong).",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "đọc hiểu truyện",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_tr_6",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-van-xuoi",
+      "type": "SINGLE_CHOICE",
+      "content": "Khung trả lời khi nhận xét về nhân vật qua hành động, chi tiết, lời thoại là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "“Qua các hành động của nhân vật như [liệt kê hành động], ta thấy nhân vật là người [tính cách, phẩm chất]. Từ đó, ta thấy tác giả [ca ngợi, đề cao, xót thương, phê phán]...”"
+        },
+        {
+          "key": "B",
+          "text": "Chỉ liệt kê lại toàn bộ lời thoại của nhân vật"
+        },
+        {
+          "key": "C",
+          "text": "Chỉ nêu tên nhân vật chính và nhân vật phụ"
+        },
+        {
+          "key": "D",
+          "text": "So sánh ngay với một tác phẩm thơ khác"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** Chọn A. Khung 3 bước: nêu hành động cụ thể → rút ra tính cách, phẩm chất → chốt thái độ của tác giả.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "đọc hiểu truyện",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_tr_7",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-van-xuoi",
+      "type": "SINGLE_CHOICE",
+      "content": "Khi đề hỏi “Anh hoặc chị có đồng tình với quan điểm, hành động của nhân vật không? Rút ra bài học.”, nên trả lời thế nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chỉ viết một chữ “Có” hoặc “Không”"
+        },
+        {
+          "key": "B",
+          "text": "Nêu rõ quan điểm (đồng tình, không đồng tình hoặc đồng tình một phần), lí giải 2 đến 3 ý bám sát văn bản rồi rút bài học cho bản thân"
+        },
+        {
+          "key": "C",
+          "text": "Phủ nhận hoàn toàn mọi chi tiết trong truyện"
+        },
+        {
+          "key": "D",
+          "text": "Kể lại toàn bộ cốt truyện từ đầu đến cuối"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** Chọn B. Đáp án vận dụng cần lập trường rõ ràng, lí giải chặt chẽ bám văn bản và liên hệ bài học cụ thể.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "đọc hiểu truyện",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_nl_1",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-nghi-luan",
+      "type": "SINGLE_CHOICE",
+      "content": "Trong văn bản nghị luận, “luận đề” khác “luận điểm” ở chỗ nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Luận đề là vấn đề chính bao trùm toàn văn bản; luận điểm là ý kiến triển khai (thường nằm ở câu đầu đoạn)"
+        },
+        {
+          "key": "B",
+          "text": "Luận đề là số liệu; luận điểm là tên tác giả"
+        },
+        {
+          "key": "C",
+          "text": "Luận đề chỉ có ở đoạn kết; luận điểm chỉ có ở mở bài"
+        },
+        {
+          "key": "D",
+          "text": "Hai khái niệm hoàn toàn giống nhau"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** Chọn A. Còn “lí lẽ” là cách lập luận giải thích vì sao, và “dẫn chứng” là số liệu, sự việc thực tế được nêu để chứng minh.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "văn bản nghị luận",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_nl_2",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-nghi-luan",
+      "type": "SINGLE_CHOICE",
+      "content": "Thao tác lập luận nào trả lời câu hỏi “là gì, nghĩa là gì”?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phân tích"
+        },
+        {
+          "key": "B",
+          "text": "Giải thích"
+        },
+        {
+          "key": "C",
+          "text": "Chứng minh"
+        },
+        {
+          "key": "D",
+          "text": "Bác bỏ"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** Chọn B. Giải thích có dấu hiệu nhận biết là định nghĩa từ khóa, làm rõ khái niệm, nghĩa đen và nghĩa bóng.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "văn bản nghị luận",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_nl_3",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-nghi-luan",
+      "type": "SINGLE_CHOICE",
+      "content": "Thao tác lập luận nào chia nhỏ đối tượng thành nhiều mặt, bóc tách nguyên nhân, biểu hiện, hậu quả?",
+      "options": [
+        {
+          "key": "A",
+          "text": "So sánh"
+        },
+        {
+          "key": "B",
+          "text": "Chứng minh"
+        },
+        {
+          "key": "C",
+          "text": "Phân tích"
+        },
+        {
+          "key": "D",
+          "text": "Bình luận"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** Chọn C. Phân tích chia nhỏ đối tượng để hiểu sâu từng khía cạnh.\nLoại A: đối chiếu giống, khác.\nLoại B: đưa số liệu, sự việc thực tế.\nLoại D: đưa nhận xét, đánh giá đúng hay sai.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "văn bản nghị luận",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_nl_4",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-nghi-luan",
+      "type": "SINGLE_CHOICE",
+      "content": "Thao tác lập luận nào đưa số liệu, nhân vật, sự việc thực tế đã xảy ra để làm bằng chứng?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chứng minh"
+        },
+        {
+          "key": "B",
+          "text": "Giải thích"
+        },
+        {
+          "key": "C",
+          "text": "Bác bỏ"
+        },
+        {
+          "key": "D",
+          "text": "So sánh"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** Chọn A. Chứng minh dùng sự thật để khẳng định điều đang nói là đúng.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "văn bản nghị luận",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_nl_5",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-nghi-luan",
+      "type": "SINGLE_CHOICE",
+      "content": "Dấu hiệu “có cấu trúc đặt cạnh nhau như tương đồng, khác biệt, hơn, kém, cũng như, trái lại” thuộc thao tác lập luận nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bình luận"
+        },
+        {
+          "key": "B",
+          "text": "So sánh"
+        },
+        {
+          "key": "C",
+          "text": "Phân tích"
+        },
+        {
+          "key": "D",
+          "text": "Giải thích"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** Chọn B. Thao tác so sánh đối chiếu hai hay nhiều đối tượng để thấy rõ điểm giống và khác.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "văn bản nghị luận",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_nl_6",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-nghi-luan",
+      "type": "SINGLE_CHOICE",
+      "content": "Thao tác lập luận nào nêu quan điểm trái chiều rồi dùng lí lẽ và dẫn chứng để lật ngược lại?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bình luận"
+        },
+        {
+          "key": "B",
+          "text": "Chứng minh"
+        },
+        {
+          "key": "C",
+          "text": "Bác bỏ"
+        },
+        {
+          "key": "D",
+          "text": "Phân tích"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** Chọn C. Bác bỏ chỉ ra chỗ sai, thiếu thuyết phục của một ý kiến.\nLoại A: bình luận đưa nhận xét đúng hay sai, tốt hay xấu và đề xuất hướng nhìn nhận, hành động.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "văn bản nghị luận",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_nl_7",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-doc-hieu-nghi-luan",
+      "type": "SINGLE_CHOICE",
+      "content": "Khi rút ra bài học từ văn bản nghị luận, cần lí giải đủ 3 ý nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ý nghĩa với cá nhân; tác động với cộng đồng; hành động thực tế cần làm"
+        },
+        {
+          "key": "B",
+          "text": "Tên tác giả; năm sáng tác; thể loại"
+        },
+        {
+          "key": "C",
+          "text": "Phép lặp; phép thế; phép nối"
+        },
+        {
+          "key": "D",
+          "text": "Nghĩa đen; nghĩa bóng; nghệ thuật"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** Chọn A. Sau khi phát biểu bài học bằng một câu khẳng định rõ ràng, cần lí giải đủ 3 ý: ý nghĩa với cá nhân, tác động với cộng đồng và hành động thực tế cần làm.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "văn bản nghị luận",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_viet_1",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-viet-bai",
+      "type": "SINGLE_CHOICE",
+      "content": "Trong bài văn so sánh, đánh giá hai tác phẩm, trình tự 4 bước ở phần Thân bài là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khái quát → Điểm giống nhau → Điểm khác nhau → Đánh giá chung"
+        },
+        {
+          "key": "B",
+          "text": "Điểm khác nhau → Điểm giống nhau → Mở bài → Khái quát"
+        },
+        {
+          "key": "C",
+          "text": "Đánh giá chung → Giải thích → Phản biện → Liên hệ"
+        },
+        {
+          "key": "D",
+          "text": "Tóm tắt → Kể lại tiểu sử → Nêu số liệu → Kết luận"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** Chọn A. Bốn bước thân bài: (1) Khái quát; (2) Điểm giống nhau (nội dung, nghệ thuật + lí giải); (3) Điểm khác nhau (nội dung, nghệ thuật + lí giải); (4) Đánh giá chung.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "phần viết",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_viet_2",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-viet-bai",
+      "type": "SINGLE_CHOICE",
+      "content": "Trong Mở bài của bài văn nghị luận xã hội, điều nào sau đây KHÔNG được làm?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dẫn một câu nói trích dẫn phù hợp có ghi rõ tên tác giả"
+        },
+        {
+          "key": "B",
+          "text": "Giải thích khái niệm hoặc dùng câu hỏi tu từ ở mở bài"
+        },
+        {
+          "key": "C",
+          "text": "Khẳng định ý nghĩa của vấn đề với xã hội, con người, đặc biệt là thế hệ trẻ"
+        },
+        {
+          "key": "D",
+          "text": "Phân tích ngắn câu trích dẫn để nối thẳng vào vấn đề nghị luận"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** Chọn B. Giải thích khái niệm luôn đặt ở Bước 1 của Thân bài (tách thành một đoạn riêng), không đặt ở Mở bài và không dùng câu hỏi tu từ.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "phần viết",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_viet_3",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-viet-bai",
+      "type": "SINGLE_CHOICE",
+      "content": "Khi đề bài nghị luận xã hội hỏi về “giải pháp”, mỗi giải pháp cần làm rõ đủ 4 yếu tố nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ai thực hiện, làm gì, làm như thế nào và đem lại kết quả gì"
+        },
+        {
+          "key": "B",
+          "text": "Khi nào, ở đâu, giá bao nhiêu và bao nhiêu chữ"
+        },
+        {
+          "key": "C",
+          "text": "Tên tác giả, năm sáng tác, nhà xuất bản và dịch giả"
+        },
+        {
+          "key": "D",
+          "text": "Mở đoạn, giữa đoạn, cuối đoạn và chú thích"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** Chọn A. Trong Bước 3 (phần trọng tâm đề hỏi), nếu là giải pháp thì mỗi giải pháp phải cụ thể hóa đủ: ai thực hiện, làm gì, làm như thế nào và đem lại kết quả gì.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "phần viết",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_viet_4",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-viet-bai",
+      "type": "SINGLE_CHOICE",
+      "content": "Công thức Phản biện chuẩn ở Bước 5 bài nghị luận xã hội gồm 4 bước nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nêu thẳng ý kiến trái chiều → đánh giá đó là góc nhìn phiến diện → phản bác bằng lí lẽ kèm dẫn chứng kiểm chứng → chốt lại quan điểm đó chưa xác đáng"
+        },
+        {
+          "key": "B",
+          "text": "Đồng tình hoàn toàn → kể chuyện bản thân → đặt câu hỏi tu từ → kết thúc"
+        },
+        {
+          "key": "C",
+          "text": "Chép lại đề bài → giải thích từ khóa → khen tác giả → nêu số liệu"
+        },
+        {
+          "key": "D",
+          "text": "Dùng cụm “hoàn toàn sai trái” → liệt kê 5 nhân vật → chốt ngắn"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** Chọn A. Lưu ý chỉ dùng cách nói khách quan “chưa xác đáng / góc nhìn phiến diện”, tránh khẳng định gay gắt kiểu “hoàn toàn sai trái”.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "phần viết",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_viet_5",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-viet-bai",
+      "type": "SINGLE_CHOICE",
+      "content": "Ở khung dự phòng nếu đề yêu cầu viết đoạn văn nghị luận xã hội ngắn, phần mở đoạn có gì khác bài văn?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bắt buộc phải mở bằng câu thơ"
+        },
+        {
+          "key": "B",
+          "text": "Mở trực tiếp vào vấn đề, không cần câu trích dẫn"
+        },
+        {
+          "key": "C",
+          "text": "Phải trích 2 câu danh ngôn"
+        },
+        {
+          "key": "D",
+          "text": "Không cần giải thích hay phản đề"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** Chọn B. Đoạn văn nghị luận xã hội ngắn đi theo trình tự: mở trực tiếp vào vấn đề (không cần câu trích dẫn) → giải thích ngắn → 3 ý trọng tâm kèm dẫn chứng → phản đề ngắn → bài học nhận thức và hành động.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "phần viết",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_viet_6",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-viet-bai",
+      "type": "SINGLE_CHOICE",
+      "content": "Trong danh sách tự kiểm tra nhanh 1 phút trước khi nộp bài, quy tắc nào về từ ngữ và xưng hô là đúng?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có thể gọi người đọc là “bạn” để tạo sự thân mật"
+        },
+        {
+          "key": "B",
+          "text": "Giữ thống nhất một hệ xưng hô xuyên suốt bài viết; không gọi người đọc là “bạn”"
+        },
+        {
+          "key": "C",
+          "text": "Có thể dùng phủ định kép và dấu gạch ngang dài để nhấn mạnh"
+        },
+        {
+          "key": "D",
+          "text": "Có thể dùng một dẫn chứng lặp lại ở cả 3 luận điểm"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** Chọn B. Checklist trang 10 quy định rõ: không dùng từ đệm sáo rỗng, phủ định kép, dấu gạch ngang dài hay dấu hai chấm nối ý; giữ thống nhất ngôi xưng; không gọi người đọc là “bạn”; mỗi dẫn chứng chỉ dùng đúng một lần và có nguồn kiểm chứng rõ ràng.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "phần viết",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-van_viet_7",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-van-viet-bai",
+      "type": "SINGLE_CHOICE",
+      "content": "Trong phần so sánh hai tác phẩm văn học, điểm khác nhau cần lưu ý giữa “nhân vật” và “nhân vật trữ tình” là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "“Nhân vật” xuất hiện trong truyện hoặc hình tượng được khắc họa; “nhân vật trữ tình” trực tiếp bộc lộ cảm xúc trong thơ"
+        },
+        {
+          "key": "B",
+          "text": "Hai khái niệm hoàn toàn giống nhau"
+        },
+        {
+          "key": "C",
+          "text": "“Nhân vật trữ tình” chỉ có trong văn bản thông tin"
+        },
+        {
+          "key": "D",
+          "text": "“Nhân vật” chỉ có ở thể thơ lục bát"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** Chọn A. Lưu ý ở trang 3 nhấn mạnh phải phân biệt rõ nhân vật (trong truyện hoặc hình tượng được khắc họa) với nhân vật trữ tình (người trực tiếp bộc lộ cảm xúc trong thơ) và lọc kỹ yếu tố nào không giống nhau thì tách hẳn sang phần Khác nhau.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "ngữ văn 12",
+        "cuối kì 1",
+        "tham khảo",
+        "phần viết",
+        "trắc nghiệm"
+      ]
+    }
+  ]
+}

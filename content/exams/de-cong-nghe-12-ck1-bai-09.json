@@ -1,0 +1,1603 @@
+{
+  "id": "de-cong-nghe-12-ck1-bai-09",
+  "title": "Ôn tập cuối kì 1 Công nghệ 12 – Bài 9: Thiết bị điện trong hệ thống điện gia đình",
+  "slug": "de-cong-nghe-12-ck1-bai-09",
+  "description": "Bộ câu hỏi ôn tập cuối học kì 1 môn Công nghệ 12 – Điện – Điện tử (Bài 9: Thiết bị điện trong hệ thống điện gia đình). Gồm 48 câu hỏi luyện tập (các nhận định đúng – sai đã tách thành từng câu hai lựa chọn) kèm đáp án và giải thích.",
+  "subject": "cong-nghe",
+  "grade": 12,
+  "type": "TOPIC_TEST",
+  "durationMinutes": 45,
+  "totalScore": 10,
+  "examYear": 2026,
+  "examCode": "CN12-CK1-B09",
+  "isFree": true,
+  "isFeatured": false,
+  "publishedAt": "2026-12-19T08:00:00+07:00",
+  "updatedAt": "2026-12-19T08:00:00+07:00",
+  "questions": [
+    {
+      "id": "ck1-cn_p1_73",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "Công tơ điện dùng để đo đại lượng nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Điện trở cách điện."
+        },
+        {
+          "key": "B",
+          "text": "Công suất cơ trên trục động cơ."
+        },
+        {
+          "key": "C",
+          "text": "Điện năng tiêu thụ."
+        },
+        {
+          "key": "D",
+          "text": "Dòng điện rò tức thời."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng: C. Công tơ ghi điện năng, thường theo kWh.",
+      "difficulty": "EASY",
+      "score": 0.2,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_74",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "Công tơ ghi 220 V – 10(40) A. Số 40 A chỉ giá trị nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dòng điện tối đa cho phép qua công tơ theo thông số đã ghi."
+        },
+        {
+          "key": "B",
+          "text": "Dòng điện rò tác động."
+        },
+        {
+          "key": "C",
+          "text": "Dòng điện định mức cơ bản 10 A."
+        },
+        {
+          "key": "D",
+          "text": "Dòng điện làm công tơ tự cắt mạch."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng: A. 10 A là dòng định mức, 40 A là dòng tối đa.",
+      "difficulty": "EASY",
+      "score": 0.2,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_75",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "Cầu dao điện thông thường không kèm bảo vệ có chức năng nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tự chống dòng rò."
+        },
+        {
+          "key": "B",
+          "text": "Đo điện năng."
+        },
+        {
+          "key": "C",
+          "text": "Tự cắt mọi quá tải."
+        },
+        {
+          "key": "D",
+          "text": "Đóng cắt mạch điện bằng tay."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng: D. Không đồng nhất cầu dao với cầu chì hoặc aptomat.",
+      "difficulty": "EASY",
+      "score": 0.2,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_76",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "Aptomat bảo vệ quá dòng thông thường tự cắt khi xảy ra tình trạng nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bất kì thay đổi độ sáng đèn."
+        },
+        {
+          "key": "B",
+          "text": "Quá tải hoặc ngắn mạch phù hợp đặc tính bảo vệ."
+        },
+        {
+          "key": "C",
+          "text": "Mọi trường hợp người chạm điện với dòng rất nhỏ."
+        },
+        {
+          "key": "D",
+          "text": "Điện năng tiêu thụ đạt một kWh."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng: B. Bảo vệ quá dòng không mặc nhiên có chức năng bảo vệ dòng rò.",
+      "difficulty": "EASY",
+      "score": 0.2,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_77",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "Thông số mm² ghi trên dây dẫn biểu thị gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đường kính ngoài của vỏ dây."
+        },
+        {
+          "key": "B",
+          "text": "Chiều dài cả cuộn dây."
+        },
+        {
+          "key": "C",
+          "text": "Điện năng truyền trong một giờ."
+        },
+        {
+          "key": "D",
+          "text": "Tiết diện lõi dẫn điện."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng: D. Tiết diện là diện tích mặt cắt ngang lõi dẫn.",
+      "difficulty": "EASY",
+      "score": 0.2,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_78",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "Thiết bị nào chủ yếu đóng cắt đồ dùng công suất nhỏ trong gia đình?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phích cắm ba chấu dùng như thiết bị bảo vệ."
+        },
+        {
+          "key": "B",
+          "text": "Công tắc điện."
+        },
+        {
+          "key": "C",
+          "text": "Máy biến áp phân phối."
+        },
+        {
+          "key": "D",
+          "text": "Công tơ điện."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng: B. Công tắc điều khiển đóng cắt tải phù hợp định mức.",
+      "difficulty": "EASY",
+      "score": 0.2,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_79",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "Ổ cắm kéo dài có vai trò gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đổi tần số cho thiết bị."
+        },
+        {
+          "key": "B",
+          "text": "Đưa điểm lấy điện tới vị trí thuận tiện từ ổ cố định."
+        },
+        {
+          "key": "C",
+          "text": "Tăng công suất cho phép của ổ cố định."
+        },
+        {
+          "key": "D",
+          "text": "Tăng điện áp nguồn đến mọi mức."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng: B. Nó mở rộng vị trí lấy điện, không tự nâng khả năng cấp nguồn.",
+      "difficulty": "EASY",
+      "score": 0.2,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_80",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "Kí hiệu Cu trên dây dẫn chỉ vật liệu nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhôm."
+        },
+        {
+          "key": "B",
+          "text": "Nhựa cách điện."
+        },
+        {
+          "key": "C",
+          "text": "Đồng."
+        },
+        {
+          "key": "D",
+          "text": "Sắt."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng: C. Cu là kí hiệu hóa học của đồng.",
+      "difficulty": "EASY",
+      "score": 0.2,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_81",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "Công tơ cấp chính xác 1 được hiểu như thế nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Luôn tiêu thụ 1 kW."
+        },
+        {
+          "key": "B",
+          "text": "Chỉ đo được 1 kWh."
+        },
+        {
+          "key": "C",
+          "text": "Cấp sai số 1% trong điều kiện quy định."
+        },
+        {
+          "key": "D",
+          "text": "Chỉ làm việc ở 1 A."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng: C. Cấp chính xác liên quan sai số đo, không phải công suất.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_82",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "Ổ cắm ghi 250 V – 10 A có thể hiểu thế nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bảo đảm cấp 10 kW cho mọi tải."
+        },
+        {
+          "key": "B",
+          "text": "Được sử dụng trong giới hạn điện áp và dòng điện đã ghi."
+        },
+        {
+          "key": "C",
+          "text": "Tự ngắt chính xác khi dòng đạt 10 A."
+        },
+        {
+          "key": "D",
+          "text": "Luôn cấp 250 V dù nguồn là 220 V."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng: B. Thông số là giới hạn thiết kế, không phải bộ điều áp hay bảo vệ mặc định.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_83",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "Với tải một pha nhận công suất điện P, điện áp U và hệ số công suất cosφ, dòng điện được tính thế nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "I = P cosφ / U."
+        },
+        {
+          "key": "B",
+          "text": "I = U cosφ / P."
+        },
+        {
+          "key": "C",
+          "text": "I = PU / cosφ."
+        },
+        {
+          "key": "D",
+          "text": "I = P / (U cosφ)."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng: D. Từ P = UI cosφ suy ra I.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_84",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "Theo mô hình mật độ dòng điện J, tiết diện tính toán là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "S = J / I."
+        },
+        {
+          "key": "B",
+          "text": "S = I²J."
+        },
+        {
+          "key": "C",
+          "text": "S = I / J."
+        },
+        {
+          "key": "D",
+          "text": "S = IJ."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng: C. J = I / S, đơn vị A/mm².",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_85",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "Cùng công suất điện và điện áp, tải có cosφ = 0,8 so với cosφ = 1 có dòng điện thế nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lớn hơn 2 lần."
+        },
+        {
+          "key": "B",
+          "text": "Lớn hơn 1,25 lần."
+        },
+        {
+          "key": "C",
+          "text": "Nhỏ hơn 0,8 lần."
+        },
+        {
+          "key": "D",
+          "text": "Bằng nhau."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng: B. I tỉ lệ nghịch với cosφ: 1 / 0,8 = 1,25.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_86",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "Dây có tiết diện tính toán 1,82 mm². Trong các cỡ 1,0; 1,5; 2,5; 4,0 mm², cỡ nhỏ nhất không thấp hơn kết quả là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "2,5 mm²."
+        },
+        {
+          "key": "B",
+          "text": "1,0 mm²."
+        },
+        {
+          "key": "C",
+          "text": "1,5 mm²."
+        },
+        {
+          "key": "D",
+          "text": "4,0 mm²."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng: A. Chọn cỡ chuẩn nhỏ nhất thỏa Schọn ≥ Stính.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_87",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "Tính chọn thiết bị bảo vệ có tính chọn lọc nhằm mục tiêu gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tách phần sự cố, hạn chế ảnh hưởng đến phần còn lại."
+        },
+        {
+          "key": "B",
+          "text": "Bỏ bảo vệ ở nhánh xa."
+        },
+        {
+          "key": "C",
+          "text": "Tăng điện áp khi có quá tải."
+        },
+        {
+          "key": "D",
+          "text": "Làm mọi bảo vệ cắt đồng thời trong mọi trường hợp."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng: A. Chọn lọc hướng đến cô lập đúng vùng sự cố.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_88",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "Bình đun thuần trở 1 760 W – 220 V có dòng điện định mức bao nhiêu?",
+      "options": [
+        {
+          "key": "A",
+          "text": "12,5 A."
+        },
+        {
+          "key": "B",
+          "text": "17,6 A."
+        },
+        {
+          "key": "C",
+          "text": "0,8 A."
+        },
+        {
+          "key": "D",
+          "text": "8 A."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng: D. I = 1 760 / 220 = 8 A.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_89",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "Máy bơm nhận công suất điện 880 W ở 220 V, cosφ = 0,8. Dòng điện là bao nhiêu?",
+      "options": [
+        {
+          "key": "A",
+          "text": "3,2 A."
+        },
+        {
+          "key": "B",
+          "text": "4 A."
+        },
+        {
+          "key": "C",
+          "text": "8 A."
+        },
+        {
+          "key": "D",
+          "text": "5 A."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng: D. I = 880 / (220 × 0,8) = 5 A.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_90",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "Aptomat ghi dòng định mức 16 A và khả năng cắt ngắn mạch 6 kA. Số 6 kA biểu thị gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khả năng cắt dòng ngắn mạch theo điều kiện quy định."
+        },
+        {
+          "key": "B",
+          "text": "Dòng điện làm việc liên tục của tải."
+        },
+        {
+          "key": "C",
+          "text": "Dòng điện tối thiểu để đóng bằng tay."
+        },
+        {
+          "key": "D",
+          "text": "Dòng rò bảo vệ người."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng: A. 6 kA khác với dòng định mức 16 A.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_91",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "Một nhánh thuần trở có 5 đèn 20 W và bình đun 2 100 W chạy đồng thời ở 220 V. Dòng điện tổng bằng bao nhiêu?",
+      "options": [
+        {
+          "key": "A",
+          "text": "10 A."
+        },
+        {
+          "key": "B",
+          "text": "9,55 A."
+        },
+        {
+          "key": "C",
+          "text": "0,45 A."
+        },
+        {
+          "key": "D",
+          "text": "100 A."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng: A. P = 5 × 20 + 2 100 = 2 200 W; I = 2 200 / 220 = 10 A.",
+      "difficulty": "HARD",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_92",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "Tải một pha nhận P = 2 200 W, U = 220 V, cosφ = 1. Với J = 4 A/mm², tiết diện tính toán bằng bao nhiêu?",
+      "options": [
+        {
+          "key": "A",
+          "text": "40 mm²."
+        },
+        {
+          "key": "B",
+          "text": "4,0 mm²."
+        },
+        {
+          "key": "C",
+          "text": "2,5 mm²."
+        },
+        {
+          "key": "D",
+          "text": "0,4 mm²."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng: C. I = 2 200 / 220 = 10 A; S = 10 / 4 = 2,5 mm².",
+      "difficulty": "HARD",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_93",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "Bình nước nóng thuần trở 2 200 W – 220 V. Cho hệ số 1,2; chọn dòng định mức aptomat nhỏ nhất không dưới 1,2I trong các mức 6, 10, 16, 20 A. Chọn mức nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "20 A."
+        },
+        {
+          "key": "B",
+          "text": "10 A."
+        },
+        {
+          "key": "C",
+          "text": "16 A."
+        },
+        {
+          "key": "D",
+          "text": "6 A."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng: C. I = 10 A; 1,2I = 12 A; mức đầu tiên đạt là 16 A.",
+      "difficulty": "HARD",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_94",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "Máy bơm nhận 704 W ở 220 V, cosφ = 0,8. Cho hệ số chọn aptomat bằng 2. Chọn mức nhỏ nhất không dưới 2I trong 6, 10, 16, 20 A.",
+      "options": [
+        {
+          "key": "A",
+          "text": "6 A."
+        },
+        {
+          "key": "B",
+          "text": "10 A."
+        },
+        {
+          "key": "C",
+          "text": "16 A."
+        },
+        {
+          "key": "D",
+          "text": "20 A."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng: B. I = 704 / (220 × 0,8) = 4 A; yêu cầu 2I = 8 A → chọn 10 A.",
+      "difficulty": "HARD",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_95",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "Một tải nhận 1 980 W ở 220 V, cosφ = 0,9. Cho J = 5 A/mm², chọn dây nhỏ nhất không dưới S = I / J trong 1; 1,5; 2,5; 4 mm².",
+      "options": [
+        {
+          "key": "A",
+          "text": "2,5 mm²."
+        },
+        {
+          "key": "B",
+          "text": "1,5 mm²."
+        },
+        {
+          "key": "C",
+          "text": "1 mm²."
+        },
+        {
+          "key": "D",
+          "text": "4 mm²."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng: A. I = 1 980 / (220 × 0,9) = 10 A; S = 10 / 5 = 2 mm² → chọn 2,5 mm².",
+      "difficulty": "HARD",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_96",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "Nhánh có dòng tải 12 A. Đề yêu cầu 1,2Itải ≤ In ≤ 18 A (18 A là khả năng chịu dòng của dây). Trong 10, 16, 20, 25 A, chọn aptomat nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "10 A."
+        },
+        {
+          "key": "B",
+          "text": "20 A."
+        },
+        {
+          "key": "C",
+          "text": "25 A."
+        },
+        {
+          "key": "D",
+          "text": "16 A."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng: D. Giới hạn là 14,4 ≤ In ≤ 18 A; chỉ 16 A thỏa.",
+      "difficulty": "HARD",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_15-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nSơ đồ mạch phòng bếp gồm Ap1, Ap2, cầu chì CC, công tắc CT, đèn Đ, ổ cắm OC và bếp điện BĐ (3 500 W – 220 V, cosφ = 1).\n\n**Ý a) Aptomat Ap1 là thiết bị đóng cắt và bảo vệ cho toàn mạch điện.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Nhận định đúng theo lý thuyết/công thức SGK.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_15-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nSơ đồ mạch phòng bếp gồm Ap1, Ap2, cầu chì CC, công tắc CT, đèn Đ, ổ cắm OC và bếp điện BĐ (3 500 W – 220 V, cosφ = 1).\n\n**Ý b) Cầu chì CC dùng bảo vệ mạch gồm công tắc CT, bóng đèn Đ và ổ cắm OC.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Nhận định đúng theo lý thuyết/công thức SGK.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_15-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nSơ đồ mạch phòng bếp gồm Ap1, Ap2, cầu chì CC, công tắc CT, đèn Đ, ổ cắm OC và bếp điện BĐ (3 500 W – 220 V, cosφ = 1).\n\n**Ý c) Với J = 6 A/mm², hai loại dây 2,5 mm² và 4,0 mm², tiết diện phù hợp cho bếp điện là 2,5 mm².**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** I = 3 500 / 220 ≈ 15,91 A → S ≈ 2,65 mm² > 2,5 mm² → phải chọn 4,0 mm².",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_15-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nSơ đồ mạch phòng bếp gồm Ap1, Ap2, cầu chì CC, công tắc CT, đèn Đ, ổ cắm OC và bếp điện BĐ (3 500 W – 220 V, cosφ = 1).\n\n**Ý d) Với hệ số an toàn 1,2 thì aptomat Ap2 có dòng định mức phù hợp là 16 A.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** 1,2 × 15,91 ≈ 19,09 A > 16 A.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_16-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nCông tơ 220 V – 5(20) A, cấp chính xác 2; chỉ số đầu tháng 1 250 kWh, cuối tháng 1 430 kWh; giá điện 2 000 đồng/kWh.\n\n**Ý a) Công tơ dùng để đo điện năng tiêu thụ.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Nhận định đúng theo lý thuyết/công thức SGK.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_16-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nCông tơ 220 V – 5(20) A, cấp chính xác 2; chỉ số đầu tháng 1 250 kWh, cuối tháng 1 430 kWh; giá điện 2 000 đồng/kWh.\n\n**Ý b) Công tơ này là thiết bị bảo vệ tự cắt chính xác khi dòng đạt 20 A.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Thông số dòng không biến công tơ thành aptomat.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_16-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nCông tơ 220 V – 5(20) A, cấp chính xác 2; chỉ số đầu tháng 1 250 kWh, cuối tháng 1 430 kWh; giá điện 2 000 đồng/kWh.\n\n**Ý c) Điện năng tiêu thụ trong tháng là 180 kWh.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** 1 430 − 1 250 = 180 kWh.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_16-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nCông tơ 220 V – 5(20) A, cấp chính xác 2; chỉ số đầu tháng 1 250 kWh, cuối tháng 1 430 kWh; giá điện 2 000 đồng/kWh.\n\n**Ý d) Tiền điện phần năng lượng là 360 000 đồng.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** 180 × 2 000 = 360 000 đồng.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_17-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nSơ đồ phòng khách gồm Ap1, Ap2, CC, CT, MĐH (1 500 W – 220 V, cosφ = 0,8), đèn huỳnh quang Đ (36 W), ổ cắm OC cấp ti vi (120 W); J = 5 A/mm².\n\n**Ý a) Đây là sơ đồ lắp đặt của mạch điện.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Đây là sơ đồ nguyên lí.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_17-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nSơ đồ phòng khách gồm Ap1, Ap2, CC, CT, MĐH (1 500 W – 220 V, cosφ = 0,8), đèn huỳnh quang Đ (36 W), ổ cắm OC cấp ti vi (120 W); J = 5 A/mm².\n\n**Ý b) Aptomat Ap1 được dùng để đóng cắt và bảo vệ cho toàn mạch điện.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Nhận định đúng theo lý thuyết/công thức SGK.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_17-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nSơ đồ phòng khách gồm Ap1, Ap2, CC, CT, MĐH (1 500 W – 220 V, cosφ = 0,8), đèn huỳnh quang Đ (36 W), ổ cắm OC cấp ti vi (120 W); J = 5 A/mm².\n\n**Ý c) Khi MĐH, Đ và ti vi hoạt động đồng thời, tổng công suất tiêu thụ là 1 860 W.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** 1 500 + 36 + 120 = 1 656 W.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_17-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nSơ đồ phòng khách gồm Ap1, Ap2, CC, CT, MĐH (1 500 W – 220 V, cosφ = 0,8), đèn huỳnh quang Đ (36 W), ổ cắm OC cấp ti vi (120 W); J = 5 A/mm².\n\n**Ý d) Chọn dây dẫn cho mạch nhánh MĐH có tiết diện phù hợp là 2,0 mm².**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** I = 1 500 / (220 × 0,8) ≈ 8,52 A → S ≈ 1,70 mm² → chọn 2,0 mm².",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_18-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nBình đun thuần trở 2 640 W ở 220 V; J = 6 A/mm²; cỡ dây 1,0; 1,5; 2,5; 4,0 mm²; aptomat hệ số 1,2 từ 10; 16; 20; 25 A.\n\n**Ý a) Dòng điện tải bằng 12 A.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** I = 2 640 / 220 = 12 A.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_18-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nBình đun thuần trở 2 640 W ở 220 V; J = 6 A/mm²; cỡ dây 1,0; 1,5; 2,5; 4,0 mm²; aptomat hệ số 1,2 từ 10; 16; 20; 25 A.\n\n**Ý b) Tiết diện tính toán bằng 0,5 mm².**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** S = 12 / 6 = 2 mm².",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_18-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nBình đun thuần trở 2 640 W ở 220 V; J = 6 A/mm²; cỡ dây 1,0; 1,5; 2,5; 4,0 mm²; aptomat hệ số 1,2 từ 10; 16; 20; 25 A.\n\n**Ý c) Dây được chọn theo tập cỡ đã cho là 2,5 mm².**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Cỡ nhỏ nhất ≥ 2 mm².",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_18-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nBình đun thuần trở 2 640 W ở 220 V; J = 6 A/mm²; cỡ dây 1,0; 1,5; 2,5; 4,0 mm²; aptomat hệ số 1,2 từ 10; 16; 20; 25 A.\n\n**Ý d) Aptomat được chọn là 10 A.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Yêu cầu 1,2 × 12 = 14,4 A → chọn 16 A.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_19-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nMáy bơm 1 056 W ở 220 V, cosφ = 0,8; J = 4 A/mm²; aptomat hệ số 2 từ 6; 10; 16; 20 A.\n\n**Ý a) Dòng điện máy bơm bằng 4,8 A.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** 4,8 A là bỏ qua cosφ; dòng đúng I = 1 056 / (220 × 0,8) = 6 A.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_19-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nMáy bơm 1 056 W ở 220 V, cosφ = 0,8; J = 4 A/mm²; aptomat hệ số 2 từ 6; 10; 16; 20 A.\n\n**Ý b) Tiết diện dây tính toán bằng 0,96 mm².**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** S = 6 / 4 = 1,5 mm².",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_19-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nMáy bơm 1 056 W ở 220 V, cosφ = 0,8; J = 4 A/mm²; aptomat hệ số 2 từ 6; 10; 16; 20 A.\n\n**Ý c) Aptomat 10 A đáp ứng ngưỡng tính chọn của bài này.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Ngưỡng 2 × 6 = 12 A > 10 A.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_19-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nMáy bơm 1 056 W ở 220 V, cosφ = 0,8; J = 4 A/mm²; aptomat hệ số 2 từ 6; 10; 16; 20 A.\n\n**Ý d) Mức aptomat được chọn theo đề bài là 16 A.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Nhận định đúng theo lý thuyết/công thức SGK.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_20-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nỔ kéo dài 250 V – 10 A dùng ở 220 V cấp đồng thời bếp 1 800 W và ấm 1 200 W (thuần trở).\n\n**Ý a) Ổ cắm là thiết bị lấy điện.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Nhận định đúng theo lý thuyết/công thức SGK.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_20-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nỔ kéo dài 250 V – 10 A dùng ở 220 V cấp đồng thời bếp 1 800 W và ấm 1 200 W (thuần trở).\n\n**Ý b) Tổng công suất hai tải là 3 000 W.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** 1 800 + 1 200 = 3 000 W.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_20-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nỔ kéo dài 250 V – 10 A dùng ở 220 V cấp đồng thời bếp 1 800 W và ấm 1 200 W (thuần trở).\n\n**Ý c) Dòng điện tổng nhỏ hơn 10 A nên có thể dùng đồng thời.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** I = 3 000 / 220 ≈ 13,64 A > 10 A.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_20-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-09",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nỔ kéo dài 250 V – 10 A dùng ở 220 V cấp đồng thời bếp 1 800 W và ấm 1 200 W (thuần trở).\n\n**Ý d) Thay aptomat phía trước lớn hơn sẽ làm ổ cắm chịu được dòng 13,64 A theo định mức cũ.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Thay bảo vệ không tăng định mức chịu dòng của ổ.",
+      "difficulty": "MEDIUM",
+      "score": 0.21,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    }
+  ]
+}

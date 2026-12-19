@@ -1,0 +1,1260 @@
+{
+  "id": "de-ktpl-12-ck1-bai-03",
+  "title": "Ôn tập cuối kì 1 GDKT&PL 12 – Bài 3: Bảo hiểm",
+  "slug": "de-ktpl-12-ck1-bai-03",
+  "description": "Bộ câu hỏi ôn tập cuối học kì 1 môn Giáo dục Kinh tế và Pháp luật 12 (Bài 3: Bảo hiểm), phân mức Nhận biết – Thông hiểu – Vận dụng – Vận dụng cao. Gồm 21 câu trắc nghiệm bốn lựa chọn và 16 nhận định đúng – sai (tách thành câu hai lựa chọn).",
+  "subject": "kinh-te-va-phap-luat",
+  "grade": 12,
+  "type": "TOPIC_TEST",
+  "durationMinutes": 45,
+  "totalScore": 10,
+  "examYear": 2026,
+  "examCode": "KTPL12-CK1-B03",
+  "isFree": true,
+  "isFeatured": false,
+  "publishedAt": "2026-12-19T08:00:00+07:00",
+  "updatedAt": "2026-12-19T08:00:00+07:00",
+  "questions": [
+    {
+      "id": "ck1-ktpl_b3_1",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "Sự cam kết bồi thường của bên cung cấp với bên tham gia khi xảy ra rủi ro, sự kiện bảo hiểm nhằm ổn định tài chính và hướng tới an sinh xã hội được gọi là",
+      "options": [
+        {
+          "key": "A",
+          "text": "tín dụng ngân hàng."
+        },
+        {
+          "key": "B",
+          "text": "bảo hiểm."
+        },
+        {
+          "key": "C",
+          "text": "đầu tư tài chính."
+        },
+        {
+          "key": "D",
+          "text": "tiết kiệm cá nhân."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Đúng khái niệm bảo hiểm (SGK KTPL 12 – Kết nối tri thức).\n• Loại A, C, D: Tín dụng là cho vay; đầu tư là bỏ vốn sinh lời; tiết kiệm là tích lũy riêng không có cơ chế chuyển giao rủi ro.",
+      "difficulty": "EASY",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_2",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "Loại hình bảo hiểm nào sau đây có mục đích thay thế hoặc bù đắp một phần thu nhập của người lao động khi họ bị giảm hoặc mất thu nhập do ốm đau, thai sản, tai nạn lao động, hết tuổi lao động?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bảo hiểm y tế."
+        },
+        {
+          "key": "B",
+          "text": "Bảo hiểm xã hội."
+        },
+        {
+          "key": "C",
+          "text": "Bảo hiểm thất nghiệp."
+        },
+        {
+          "key": "D",
+          "text": "Bảo hiểm thương mại."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: BHXH bù đắp thu nhập khi ốm đau, thai sản, tai nạn lao động, hưu trí, tử tuất.\n• Loại A: BHYT chi trả chi phí khám chữa bệnh.\n• Loại C: BHTN dùng khi mất việc làm.",
+      "difficulty": "EASY",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_3",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "Phát biểu nào sau đây thể hiện vai trò về kinh tế (không phải vai trò xã hội) của bảo hiểm?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hình thành lối sống tiết kiệm trong cộng đồng dân cư."
+        },
+        {
+          "key": "B",
+          "text": "Giảm thiểu tổn thất, ổn định đời sống cho người gặp rủi ro."
+        },
+        {
+          "key": "C",
+          "text": "Huy động nguồn vốn dài hạn để đầu tư phát triển kinh tế – xã hội."
+        },
+        {
+          "key": "D",
+          "text": "Góp phần tạo thêm công ăn việc làm, giảm tỉ lệ thất nghiệp."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Chọn C: Huy động nguồn vốn dài hạn để đầu tư phát triển kinh tế – xã hội là vai trò kinh tế.\n• Loại A, B, D: Đều là vai trò xã hội của bảo hiểm.",
+      "difficulty": "EASY",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_4",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "Loại hình bảo hiểm nào hoạt động trên cơ sở kinh doanh vì mục tiêu lợi nhuận thông qua hợp đồng giữa doanh nghiệp bảo hiểm và người tham gia?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bảo hiểm xã hội bắt buộc."
+        },
+        {
+          "key": "B",
+          "text": "Bảo hiểm y tế toàn dân."
+        },
+        {
+          "key": "C",
+          "text": "Bảo hiểm thất nghiệp."
+        },
+        {
+          "key": "D",
+          "text": "Bảo hiểm thương mại."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "**Đáp án: D.** • Chọn D: Bảo hiểm thương mại hoạt động kinh doanh trên thị trường theo hợp đồng tự nguyện.\n• Loại A, B, C: Do Nhà nước tổ chức không vì mục tiêu lợi nhuận.",
+      "difficulty": "EASY",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_5",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "Quỹ bảo hiểm y tế được sử dụng chủ yếu để",
+      "options": [
+        {
+          "key": "A",
+          "text": "chi trả lương hưu hằng tháng cho người nghỉ hưu."
+        },
+        {
+          "key": "B",
+          "text": "hỗ trợ học nghề cho người mất việc."
+        },
+        {
+          "key": "C",
+          "text": "chi trả một phần hoặc toàn bộ chi phí khám, chữa bệnh."
+        },
+        {
+          "key": "D",
+          "text": "bồi thường thiệt hại nhà cửa do hỏa hoạn."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Chọn C: BHYT chi trả chi phí khám, chữa bệnh, chăm sóc sức khỏe.\n• Loại A: BHXH.\n• Loại B: BHTN.\n• Loại D: Bảo hiểm tài sản (thương mại).",
+      "difficulty": "EASY",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_6",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "Anh H bị công ty cho thôi việc do cắt giảm nhân sự. Trước đó anh đã đóng đầy đủ bảo hiểm theo quy định, nên hiện anh được hưởng khoản trợ cấp hàng tháng và hỗ trợ học nghề để tìm việc mới. Anh H đang thụ hưởng loại hình bảo hiểm nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bảo hiểm xã hội."
+        },
+        {
+          "key": "B",
+          "text": "Bảo hiểm thất nghiệp."
+        },
+        {
+          "key": "C",
+          "text": "Bảo hiểm y tế."
+        },
+        {
+          "key": "D",
+          "text": "Bảo hiểm thương mại."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Trợ cấp khi mất việc và hỗ trợ học nghề, tìm việc là đặc trưng của BHTN.\n• Loại A, C, D: Không có quyền lợi hỗ trợ học nghề khi mất việc.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_7",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "Chị M sinh con thứ hai và được nghỉ chế độ 6 tháng, đồng thời nhận khoản trợ cấp thay thế thu nhập trong thời gian nghỉ. Quyền lợi này thuộc loại hình bảo hiểm nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bảo hiểm xã hội."
+        },
+        {
+          "key": "B",
+          "text": "Bảo hiểm y tế."
+        },
+        {
+          "key": "C",
+          "text": "Bảo hiểm thất nghiệp."
+        },
+        {
+          "key": "D",
+          "text": "Bảo hiểm phi nhân thọ."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Chế độ thai sản thuộc BHXH.\n• Loại B: Chi phí sinh con tại viện có thể do BHYT hỗ trợ, nhưng khoản trợ cấp thay thế thu nhập 6 tháng là BHXH.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_8",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "Ông T mua một gói bảo hiểm nhân thọ của doanh nghiệp bảo hiểm nhằm dự phòng tài chính cho con cái khi có rủi ro xảy ra. Loại hình ông T tham gia là",
+      "options": [
+        {
+          "key": "A",
+          "text": "bảo hiểm xã hội bắt buộc."
+        },
+        {
+          "key": "B",
+          "text": "bảo hiểm thương mại."
+        },
+        {
+          "key": "C",
+          "text": "bảo hiểm y tế toàn dân."
+        },
+        {
+          "key": "D",
+          "text": "bảo hiểm thất nghiệp."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Bảo hiểm nhân thọ theo hợp đồng tự nguyện với doanh nghiệp bảo hiểm thuộc bảo hiểm thương mại.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_9",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "Điểm giống nhau cơ bản giữa bảo hiểm xã hội và bảo hiểm y tế là đều hướng tới mục tiêu",
+      "options": [
+        {
+          "key": "A",
+          "text": "tối đa hóa lợi nhuận cho doanh nghiệp bảo hiểm."
+        },
+        {
+          "key": "B",
+          "text": "ổn định đời sống người dân và đảm bảo an sinh xã hội."
+        },
+        {
+          "key": "C",
+          "text": "chỉ áp dụng cho người lao động khu vực tư nhân."
+        },
+        {
+          "key": "D",
+          "text": "tự động chi trả mà không cần người tham gia đóng phí."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Cả BHXH và BHYT đều là trụ cột an sinh xã hội, không vì mục tiêu lợi nhuận.\n• Loại A, C, D: Sai bản chất pháp lí.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_10",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "Công ty vận tải G mua bảo hiểm vật chất cho đội xe tải của mình. Khi một xe gặp tai nạn giao thông, công ty bảo hiểm chi trả tiền sửa chữa theo hợp đồng. Đây là biểu hiện vai trò kinh tế nào của bảo hiểm?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đóng góp trực tiếp vào quỹ hưu trí quốc gia."
+        },
+        {
+          "key": "B",
+          "text": "Chuyển giao rủi ro, giúp doanh nghiệp ổn định sản xuất kinh doanh."
+        },
+        {
+          "key": "C",
+          "text": "Xóa bỏ hoàn toàn tai nạn giao thông."
+        },
+        {
+          "key": "D",
+          "text": "Thay thế nghĩa vụ nộp thuế của doanh nghiệp."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Bồi thường giúp doanh nghiệp không bị gián đoạn hoạt động sản xuất kinh doanh — vai trò chuyển giao rủi ro.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_11",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "So với bảo hiểm xã hội tự nguyện, bảo hiểm xã hội bắt buộc có điểm khác biệt cơ bản nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chỉ dành cho người dân không có việc làm ổn định."
+        },
+        {
+          "key": "B",
+          "text": "Người sử dụng lao động và người lao động đều có nghĩa vụ tham gia theo quy định pháp luật."
+        },
+        {
+          "key": "C",
+          "text": "Không có chế độ hưu trí khi hết tuổi lao động."
+        },
+        {
+          "key": "D",
+          "text": "Do doanh nghiệp bảo hiểm thương mại toàn quyền quản lí."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: BHXH bắt buộc áp dụng với người lao động có hợp đồng thuộc diện luật định, cả hai bên cùng đóng góp.\n• Loại A: Đúng hơn với tự nguyện.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_12",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "Việc doanh nghiệp bảo hiểm đầu tư phần tiền nhàn rỗi từ quỹ bảo hiểm vào trái phiếu chính phủ và các dự án hạ tầng thể hiện vai trò nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Vai trò ổn định chính trị – xã hội."
+        },
+        {
+          "key": "B",
+          "text": "Vai trò huy động vốn dài hạn cho phát triển kinh tế."
+        },
+        {
+          "key": "C",
+          "text": "Vai trò trợ giúp xã hội đột xuất."
+        },
+        {
+          "key": "D",
+          "text": "Vai trò bảo vệ quyền lợi người tiêu dùng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Kênh huy động và tập trung vốn dài hạn cho nền kinh tế là vai trò kinh tế đặc thù của bảo hiểm.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_13",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "Anh P làm thợ cơ khí tự do (không có hợp đồng lao động với công ty). Muốn sau này về già có lương hưu và được khám chữa bệnh giảm chi phí, anh P nên tham gia kết hợp cặp loại hình nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "BHXH tự nguyện và BHYT hộ gia đình."
+        },
+        {
+          "key": "B",
+          "text": "BHTN bắt buộc và bảo hiểm xe cơ giới."
+        },
+        {
+          "key": "C",
+          "text": "Bảo hiểm hàng hải và bảo hiểm cháy nổ."
+        },
+        {
+          "key": "D",
+          "text": "Chỉ cần tham gia BHTN bắt buộc."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Lao động tự do không thuộc diện bắt buộc nên chọn BHXH tự nguyện (để có lương hưu) và BHYT hộ gia đình (để chăm sóc sức khỏe).",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_14",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "Chị L đang hưởng trợ cấp thất nghiệp tháng thứ 2 thì tìm được công việc mới và ký hợp đồng lao động chính thức. Theo tinh thần của chính sách bảo hiểm thất nghiệp, việc làm đúng đắn nhất của chị L là",
+      "options": [
+        {
+          "key": "A",
+          "text": "giấu công việc mới để tiếp tục nhận đủ tiền trợ cấp."
+        },
+        {
+          "key": "B",
+          "text": "thông báo chấm dứt hưởng trợ cấp thất nghiệp theo quy định."
+        },
+        {
+          "key": "C",
+          "text": "chuyển nhượng số tháng trợ cấp còn lại cho người thân."
+        },
+        {
+          "key": "D",
+          "text": "yêu cầu công ty mới không đóng BHXH để giữ trợ cấp."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Khi đã có việc làm mới, người lao động phải thông báo để chấm dứt hưởng trợ cấp thất nghiệp; gian lận trục lợi quỹ là vi phạm pháp luật.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_15",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "Vì muốn tiết kiệm chi phí đầu vào, một xưởng mộc không mua BHYT và không đóng BHXH cho 12 thợ làm việc theo hợp đồng 2 năm. Khi một thợ bị tai nạn lao động nặng, chi phí điều trị lớn khiến xưởng phải vay nợ và bị cơ quan chức năng xử phạt. Bài học rút ra là",
+      "options": [
+        {
+          "key": "A",
+          "text": "bảo hiểm chỉ thực sự cần thiết cho công ty nước ngoài."
+        },
+        {
+          "key": "B",
+          "text": "tham gia bảo hiểm là nghĩa vụ pháp lí giúp chia sẻ rủi ro tài chính cho cả người lao động và doanh nghiệp."
+        },
+        {
+          "key": "C",
+          "text": "không nên ký hợp đồng lao động để tránh phải đóng bảo hiểm."
+        },
+        {
+          "key": "D",
+          "text": "chỉ cần trả lương cao hơn một chút là đủ thay thế mọi bảo hiểm."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Trốn đóng bảo hiểm không chỉ vi phạm pháp luật mà còn khiến doanh nghiệp gánh toàn bộ rủi ro tài chính khi sự cố xảy ra.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_16",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "Nhận định nào sau đây phân biệt ĐÚNG giữa bảo hiểm phi nhân thọ và bảo hiểm nhân thọ trong nhóm bảo hiểm thương mại?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bảo hiểm phi nhân thọ gắn với tuổi thọ con người; nhân thọ gắn với tài sản."
+        },
+        {
+          "key": "B",
+          "text": "Bảo hiểm nhân thọ gắn với tuổi thọ, sinh mạng con người; phi nhân thọ gắn với tài sản, trách nhiệm dân sự, hàng hóa..."
+        },
+        {
+          "key": "C",
+          "text": "Cả hai đều bắt buộc đối với toàn bộ công dân Việt Nam."
+        },
+        {
+          "key": "D",
+          "text": "Chỉ bảo hiểm nhân thọ mới hoạt động theo hợp đồng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Nhân thọ bảo vệ con người/tuổi thọ; phi nhân thọ bảo vệ tài sản (xe, nhà, hàng hóa), trách nhiệm dân sự, du lịch...",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_17",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "Gia đình bà K vừa mua BHYT hộ gia đình vừa mua bảo hiểm cháy nổ cho cửa hàng tạp hóa. Xét về chủ thể tổ chức và mục đích, phát biểu nào ĐÚNG?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cả hai đều là bảo hiểm bắt buộc do Nhà nước trực tiếp chi trả từ ngân sách."
+        },
+        {
+          "key": "B",
+          "text": "BHYT thuộc nhóm an sinh xã hội không vì lợi nhuận; bảo hiểm cháy nổ thuộc bảo hiểm thương mại."
+        },
+        {
+          "key": "C",
+          "text": "BHYT nhằm sinh lời đầu tư; bảo hiểm cháy nổ nhằm hưởng lương hưu."
+        },
+        {
+          "key": "D",
+          "text": "Hai loại hình này hoàn toàn trùng lặp quyền lợi nên không cần mua cả hai."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: BHYT hướng tới an sinh xã hội; bảo hiểm tài sản/cháy nổ là hợp đồng bảo hiểm thương mại.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_18",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "Một công nhân đã đóng BHXH, BHYT, BHTN đầy đủ. Khi bị sa thải trái pháp luật, công nhân đó được chi trả trợ cấp mất việc trong thời gian chờ kiện đòi quyền lợi. Nếu sau đó người lao động thắng kiện và được quay lại làm việc, nhận định nào phản ánh đúng bản chất mối quan hệ giữa các chính sách?",
+      "options": [
+        {
+          "key": "A",
+          "text": "BHXH tự động thay thế trách nhiệm bồi thường của người sử dụng lao động."
+        },
+        {
+          "key": "B",
+          "text": "BHTN đóng vai trò lưới đỡ thu nhập ngắn hạn khi mất việc, không làm mất đi trách nhiệm pháp lí của doanh nghiệp."
+        },
+        {
+          "key": "C",
+          "text": "Đã nhận BHTN thì mất toàn bộ quyền lợi khởi kiện doanh nghiệp."
+        },
+        {
+          "key": "D",
+          "text": "Doanh nghiệp không cần đóng bổ sung bảo hiểm cho thời gian bị sa thải trái luật."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: BHTN là công cụ an sinh hỗ trợ tức thời khi người lao động mất thu nhập, độc lập với trách nhiệm bồi thường của bên vi phạm luật lao động.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_19",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "Trong tình huống suy thoái kinh tế, nhiều doanh nghiệp cắt giảm nhân sự hàng loạt. Vai trò ổn định vĩ mô của quỹ bảo hiểm thất nghiệp thể hiện rõ nhất ở khía cạnh nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng ngay lãi suất ngân hàng để kiềm chế lạm phát."
+        },
+        {
+          "key": "B",
+          "text": "Duy trì một phần sức mua tối thiểu của người lao động và hỗ trợ đào tạo chuyển đổi nghề nghiệp."
+        },
+        {
+          "key": "C",
+          "text": "Tự động mở nhà máy mới do quỹ bảo hiểm làm chủ."
+        },
+        {
+          "key": "D",
+          "text": "Miễn toàn bộ thuế xuất khẩu cho các doanh nghiệp lớn."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Khi mất việc gia tăng, chi trả trợ cấp thất nghiệp giúp duy trì tiêu dùng xã hội (bộ ổn định tự động) và hỗ trợ tái hòa nhập thị trường lao động.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_20",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "Nếu tỉ lệ dân số tham gia BHYT và BHXH quá thấp trong thời gian dài, hệ quả kinh tế – xã hội nghiêm trọng nhất là",
+      "options": [
+        {
+          "key": "A",
+          "text": "doanh nghiệp bảo hiểm thương mại phải ngừng hoạt động ngay."
+        },
+        {
+          "key": "B",
+          "text": "gánh nặng chi tiêu ngân sách cho trợ giúp xã hội và nguy cơ tái nghèo khi ốm đau, về già tăng mạnh."
+        },
+        {
+          "key": "C",
+          "text": "tiền lương trung bình của người lao động tự động tăng gấp đôi."
+        },
+        {
+          "key": "D",
+          "text": "nhà nước không cần ban hành chính sách an sinh xã hội nữa."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Khi mạng lưới bảo hiểm mỏng, người dân dễ rơi vào nghèo đói khi gặp biến cố sức khỏe hoặc hết tuổi lao động, đẩy áp lực lớn lên ngân sách nhà nước.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_21",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "Anh V nghe lời mời chào đóng 'bảo hiểm nhân thọ lợi nhuận cam kết 30%/năm, rút tiền bất cứ lúc nào không mất phí'. Với kiến thức về bảo hiểm, anh V nên nhận diện rủi ro nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đây là mức sinh lời bình thường của mọi hợp đồng bảo hiểm."
+        },
+        {
+          "key": "B",
+          "text": "Bảo hiểm tập trung vào bảo vệ rủi ro và tích lũy dài hạn an toàn, cam kết lợi nhuận bất thường rất có dấu hiệu lừa đảo hoặc tư vấn sai."
+        },
+        {
+          "key": "C",
+          "text": "Hợp đồng bảo hiểm luôn có lãi suất cao hơn đầu tư cổ phiếu mạo hiểm."
+        },
+        {
+          "key": "D",
+          "text": "Mọi gói bảo hiểm thương mại đều do Bảo hiểm xã hội Việt Nam phát hành."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Chức năng gốc của bảo hiểm là bảo vệ tài chính trước rủi ro, không phải kênh làm giàu siêu tốc; cam kết lợi nhuận phi thực tế cần kiểm tra kĩ tính pháp lí.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_tf1-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nAnh N là nhân viên văn phòng, tham gia đầy đủ BHXH, BHYT và BHTN qua công ty. Ngoài ra, anh còn mua thêm một hợp đồng bảo hiểm sức khỏe thương mại của công ty bảo hiểm X để mở rộng quyền lợi khi nằm viện. Đầu năm 2026, anh N phải phẫu thuật và nằm viện 2 tuần.\n\n**Ý a) BHYT sẽ hỗ trợ chi trả một phần hoặc toàn bộ chi phí khám, chữa bệnh của anh N theo đúng quy định.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng quyền lợi cốt lõi của BHYT.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_tf1-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nAnh N là nhân viên văn phòng, tham gia đầy đủ BHXH, BHYT và BHTN qua công ty. Ngoài ra, anh còn mua thêm một hợp đồng bảo hiểm sức khỏe thương mại của công ty bảo hiểm X để mở rộng quyền lợi khi nằm viện. Đầu năm 2026, anh N phải phẫu thuật và nằm viện 2 tuần.\n\n**Ý b) Hợp đồng bảo hiểm sức khỏe mà anh N mua thêm là loại hình bảo hiểm thất nghiệp tự nguyện.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Đó là bảo hiểm thương mại theo hợp đồng tự nguyện.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_tf1-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nAnh N là nhân viên văn phòng, tham gia đầy đủ BHXH, BHYT và BHTN qua công ty. Ngoài ra, anh còn mua thêm một hợp đồng bảo hiểm sức khỏe thương mại của công ty bảo hiểm X để mở rộng quyền lợi khi nằm viện. Đầu năm 2026, anh N phải phẫu thuật và nằm viện 2 tuần.\n\n**Ý c) Khi nghỉ việc để điều trị bệnh theo chỉ định bác sĩ, anh N có thể được hưởng chế độ ốm đau từ quỹ BHXH.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** BHXH bù đắp thu nhập khi ốm đau.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_tf1-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nAnh N là nhân viên văn phòng, tham gia đầy đủ BHXH, BHYT và BHTN qua công ty. Ngoài ra, anh còn mua thêm một hợp đồng bảo hiểm sức khỏe thương mại của công ty bảo hiểm X để mở rộng quyền lợi khi nằm viện. Đầu năm 2026, anh N phải phẫu thuật và nằm viện 2 tuần.\n\n**Ý d) Nếu công ty cắt giảm nhân sự khiến anh N mất việc sau đó, anh vẫn được nhận trợ cấp thất nghiệp dù không đóng BHTN.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Nguyên tắc bảo hiểm là phải có đóng góp mới được hưởng.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_tf2-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nChị T làm việc tại công ty giày da 5 năm và tham gia đầy đủ BHXH, BHYT, BHTN. Tháng 3/2026, chị T nghỉ sinh con. Sau khi hết thời gian nghỉ thai sản, công ty thu hẹp sản xuất nên chấm dứt hợp đồng đúng luật với chị T.\n\n**Ý a) Trong thời gian nghỉ sinh con, chị T được hưởng chế độ thai sản từ quỹ BHXH.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Thai sản là một chế độ bắt buộc của BHXH.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_tf2-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nChị T làm việc tại công ty giày da 5 năm và tham gia đầy đủ BHXH, BHYT, BHTN. Tháng 3/2026, chị T nghỉ sinh con. Sau khi hết thời gian nghỉ thai sản, công ty thu hẹp sản xuất nên chấm dứt hợp đồng đúng luật với chị T.\n\n**Ý b) Tiền viện phí khi chị T sinh con tại bệnh viện đúng tuyến có thể được BHYT hỗ trợ chi trả.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** BHYT hỗ trợ chi phí khám chữa bệnh, sinh con.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_tf2-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nChị T làm việc tại công ty giày da 5 năm và tham gia đầy đủ BHXH, BHYT, BHTN. Tháng 3/2026, chị T nghỉ sinh con. Sau khi hết thời gian nghỉ thai sản, công ty thu hẹp sản xuất nên chấm dứt hợp đồng đúng luật với chị T.\n\n**Ý c) Khi mất việc làm sau đó, chị T không được hưởng BHTN vì đã từng hưởng chế độ thai sản.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Hai quỹ độc lập; đủ điều kiện vẫn được hưởng BHTN.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_tf2-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nChị T làm việc tại công ty giày da 5 năm và tham gia đầy đủ BHXH, BHYT, BHTN. Tháng 3/2026, chị T nghỉ sinh con. Sau khi hết thời gian nghỉ thai sản, công ty thu hẹp sản xuất nên chấm dứt hợp đồng đúng luật với chị T.\n\n**Ý d) Ngoài trợ cấp thất nghiệp, chị T có thể được hỗ trợ tư vấn, giới thiệu việc làm và học nghề để chuyển đổi công việc.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng quyền lợi của BHTN.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_tf3-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nÔng H là chủ một cửa hàng vật liệu xây dựng. Ông mua bảo hiểm cháy nổ cho kho hàng, đồng thời đóng BHXH bắt buộc cho 10 nhân viên có hợp đồng. Con trai ông H làm nghề shipper tự do nên chưa tham gia loại hình bảo hiểm nào.\n\n**Ý a) Gói bảo hiểm cháy nổ kho hàng thuộc nhóm bảo hiểm thương mại phi nhân thọ.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Bảo vệ tài sản theo hợp đồng doanh nghiệp bảo hiểm.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_tf3-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nÔng H là chủ một cửa hàng vật liệu xây dựng. Ông mua bảo hiểm cháy nổ cho kho hàng, đồng thời đóng BHXH bắt buộc cho 10 nhân viên có hợp đồng. Con trai ông H làm nghề shipper tự do nên chưa tham gia loại hình bảo hiểm nào.\n\n**Ý b) Con trai ông H làm shipper tự do nên pháp luật cấm tham gia bất kì loại hình BHXH nào.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Có thể tham gia BHXH tự nguyện và BHYT hộ gia đình.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_tf3-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nÔng H là chủ một cửa hàng vật liệu xây dựng. Ông mua bảo hiểm cháy nổ cho kho hàng, đồng thời đóng BHXH bắt buộc cho 10 nhân viên có hợp đồng. Con trai ông H làm nghề shipper tự do nên chưa tham gia loại hình bảo hiểm nào.\n\n**Ý c) Việc đóng BHXH cho 10 nhân viên thể hiện trách nhiệm pháp lí của ông H đối với người lao động.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng nghĩa vụ theo luật lao động và bảo hiểm.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_tf3-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nÔng H là chủ một cửa hàng vật liệu xây dựng. Ông mua bảo hiểm cháy nổ cho kho hàng, đồng thời đóng BHXH bắt buộc cho 10 nhân viên có hợp đồng. Con trai ông H làm nghề shipper tự do nên chưa tham gia loại hình bảo hiểm nào.\n\n**Ý d) Nếu kho hàng xảy ra cháy do sự kiện được bảo hiểm, doanh nghiệp bảo hiểm sẽ bồi thường theo hợp đồng giúp ông H sớm khôi phục kinh doanh.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng vai trò chuyển giao rủi ro của bảo hiểm.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_tf4-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nCông ty Z chậm đóng BHXH và BHYT cho 50 công nhân suốt 8 tháng dù vẫn trừ tiền phần của người lao động từ bảng lương hằng tháng. Khi chị K bị tai nạn cần phẫu thuật, thẻ BHYT của chị bị khóa quyền lợi do công ty nợ đọng.\n\n**Ý a) Hành vi của công ty Z đã trực tiếp xâm phạm quyền lợi an sinh hợp pháp của người lao động.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Trừ lương nhưng không nộp là chiếm dụng và vi phạm nghiêm trọng.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_tf4-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nCông ty Z chậm đóng BHXH và BHYT cho 50 công nhân suốt 8 tháng dù vẫn trừ tiền phần của người lao động từ bảng lương hằng tháng. Khi chị K bị tai nạn cần phẫu thuật, thẻ BHYT của chị bị khóa quyền lợi do công ty nợ đọng.\n\n**Ý b) Công ty Z hoàn toàn không có lỗi vì người lao động có thể tự đi mua bảo hiểm thương mại thay thế.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** BHXH và BHYT bắt buộc là nghĩa vụ pháp lí của doanh nghiệp.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_tf4-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nCông ty Z chậm đóng BHXH và BHYT cho 50 công nhân suốt 8 tháng dù vẫn trừ tiền phần của người lao động từ bảng lương hằng tháng. Khi chị K bị tai nạn cần phẫu thuật, thẻ BHYT của chị bị khóa quyền lợi do công ty nợ đọng.\n\n**Ý c) Người lao động có quyền yêu cầu cơ quan bảo hiểm, công đoàn hoặc cơ quan quản lí lao động can thiệp bảo vệ quyền lợi.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng quyền khiếu nại, tố cáo của công dân.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b3_tf4-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bao-hiem",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nCông ty Z chậm đóng BHXH và BHYT cho 50 công nhân suốt 8 tháng dù vẫn trừ tiền phần của người lao động từ bảng lương hằng tháng. Khi chị K bị tai nạn cần phẫu thuật, thẻ BHYT của chị bị khóa quyền lợi do công ty nợ đọng.\n\n**Ý d) Để phòng ngừa rủi ro dài hạn, công ty Z nên tiếp tục nợ BHXH để dùng tiền đó đầu tư mở rộng nhà xưởng.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Vi phạm pháp luật nghiêm trọng và chịu chế tài xử phạt nặng.",
+      "difficulty": "VERY_HARD",
+      "score": 0.28,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 3",
+        "đúng – sai"
+      ]
+    }
+  ]
+}

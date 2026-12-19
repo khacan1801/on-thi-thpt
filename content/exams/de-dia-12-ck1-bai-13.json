@@ -1,0 +1,1153 @@
+{
+  "id": "de-dia-12-ck1-bai-13",
+  "title": "Ôn tập cuối kì 1 Địa lí 12 – Bài 13: Vấn đề phát triển ngành lâm nghiệp và thuỷ sản",
+  "slug": "de-dia-12-ck1-bai-13",
+  "description": "Bộ câu hỏi ôn tập cuối học kì 1 môn Địa lí 12 (Bài 13: Vấn đề phát triển ngành lâm nghiệp và thuỷ sản). Gồm câu hỏi trắc nghiệm bốn lựa chọn, các nhận định đúng – sai (đã tách thành câu hai lựa chọn) và bài tập trả lời ngắn kèm bảng số liệu và hướng dẫn tính chi tiết.",
+  "subject": "dia-li",
+  "grade": 12,
+  "type": "TOPIC_TEST",
+  "durationMinutes": 45,
+  "totalScore": 10,
+  "examYear": 2026,
+  "examCode": "DIA12-CK1-B13",
+  "isFree": true,
+  "isFeatured": false,
+  "publishedAt": "2026-12-19T08:00:00+07:00",
+  "updatedAt": "2026-12-19T08:00:00+07:00",
+  "questions": [
+    {
+      "id": "ck1-b13_p1_c1",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "SINGLE_CHOICE",
+      "content": "Biện pháp quan trọng nhất để bảo vệ tài nguyên rừng ở nước ta hiện nay là",
+      "options": [
+        {
+          "key": "A",
+          "text": "hạn chế tình trạng du cư."
+        },
+        {
+          "key": "B",
+          "text": "trồng rừng trên đất trống, đồi trọc."
+        },
+        {
+          "key": "C",
+          "text": "triển khai Luật Lâm nghiệp."
+        },
+        {
+          "key": "D",
+          "text": "giao quyền sử dụng, bảo vệ rừng."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Chọn C: Triển khai Luật Lâm nghiệp là biện pháp quản lí nhà nước và pháp lí quan trọng nhất để bảo vệ rừng bền vững.\n• Loại A, B, D: Là các biện pháp cụ thể/bổ sung, cần được thực thi trong khuôn khổ Luật Lâm nghiệp.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b13_p1_c2",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "SINGLE_CHOICE",
+      "content": "Điều kiện tự nhiên đóng vai trò thuận lợi cho việc trồng và phát triển rừng ở nước ta là",
+      "options": [
+        {
+          "key": "A",
+          "text": "khí hậu nhiệt đới ẩm gió mùa."
+        },
+        {
+          "key": "B",
+          "text": "có nhiều bãi triều và cửa sông."
+        },
+        {
+          "key": "C",
+          "text": "mạng lưới sông ngòi rất dày đặc."
+        },
+        {
+          "key": "D",
+          "text": "địa hình đồng bằng chiếm ưu thế."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Khí hậu nhiệt đới ẩm gió mùa (nhiệt ẩm cao quanh năm) giúp cây rừng sinh trưởng và tái sinh nhanh.\n• Loại B: Chỉ thuận lợi riêng cho rừng ngập mặn ven biển.\n• Loại C, D: Địa hình đồng bằng chủ yếu dùng cho nông nghiệp, không phải trồng rừng.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b13_p1_c3",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "SINGLE_CHOICE",
+      "content": "Thuận lợi nào sau đây hầu như chỉ có ý nghĩa đối với việc khai thác thủy sản?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Các cơ sở chế biến thủy sản ngày càng phát triển."
+        },
+        {
+          "key": "B",
+          "text": "Nhân dân ta có kinh nghiệm về sản xuất thủy sản."
+        },
+        {
+          "key": "C",
+          "text": "Dịch vụ thủy sản phát triển rộng khắp ở các vùng."
+        },
+        {
+          "key": "D",
+          "text": "Các phương tiện tàu thuyền được trang bị tốt hơn."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "**Đáp án: D.** • Chọn D: Tàu thuyền được trang bị tốt hơn phục vụ trực tiếp cho việc đánh bắt/khai thác thủy sản.\n• Loại A, B, C: Chế biến, kinh nghiệm và dịch vụ đều có lợi cho cả khai thác lẫn nuôi trồng thủy sản.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b13_p1_c4",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "SINGLE_CHOICE",
+      "content": "Nguyên nhân nào sau đây là chủ yếu làm cho hoạt động nuôi trồng thủy sản ở nước ta hiện nay phát triển nhanh?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thị trường tiêu thụ ngày càng được mở rộng."
+        },
+        {
+          "key": "B",
+          "text": "Diện tích mặt nước nuôi trồng thủy sản tăng."
+        },
+        {
+          "key": "C",
+          "text": "Công nghiệp chế biến đáp ứng được nhu cầu."
+        },
+        {
+          "key": "D",
+          "text": "Ứng dụng nhiều tiến bộ của khoa học kĩ thuật."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Thị trường tiêu thụ trong nước và xuất khẩu ngày càng mở rộng là động lực kinh tế chủ yếu thúc đẩy nuôi trồng phát triển nhanh.\n• Loại B, C, D: Là các điều kiện hỗ trợ năng lực sản xuất và đầu ra.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b13_p1_c5",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "SINGLE_CHOICE",
+      "content": "Theo bảng số liệu, nhận xét nào đúng về sự thay đổi sản lượng thủy sản khai thác và nuôi trồng giai đoạn 2015 - 2024?\n\n| Năm (nghìn tấn) | 2015 | 2017 | 2019 | 2020 | 2024 |\n| --- | --- | --- | --- | --- | --- |\n| Khai thác | 3176,5 | 3463,9 | 3829,3 | 3896,5 | 3838,7 |\n| Nuôi trồng | 3550,7 | 3938,7 | 4592 | 4739,2 | 5817,6 |",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khai thác tăng chậm hơn nuôi trồng."
+        },
+        {
+          "key": "B",
+          "text": "Khai thác tăng nhanh hơn nuôi trồng."
+        },
+        {
+          "key": "C",
+          "text": "Nuôi trồng tăng ít hơn khai thác."
+        },
+        {
+          "key": "D",
+          "text": "Nuôi trồng tăng gấp 34 lần khai thác."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Khai thác tăng ~20,8% (3176,5 → 3838,7), chậm hơn nuôi trồng tăng ~63,8% (3550,7 → 5817,6).\n• Loại B, C: Ngược với số liệu.\n• Loại D: Sai vì nuôi trồng tăng thêm 2266,9 nghìn tấn, gấp ~3,4 lần khai thác (662,2 nghìn tấn), không phải 34 lần.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b13_p1_c6",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "SINGLE_CHOICE",
+      "content": "Hạn chế trong phát triển ngành thủy sản ở nước ta hiện nay là",
+      "options": [
+        {
+          "key": "A",
+          "text": "thiếu lao động có kinh nghiệm sản xuất."
+        },
+        {
+          "key": "B",
+          "text": "khả năng mở rộng diện tích nuôi trồng hạn chế."
+        },
+        {
+          "key": "C",
+          "text": "khí hậu diễn biến thất thường, nhiều thiên tai."
+        },
+        {
+          "key": "D",
+          "text": "chưa thâm nhập được vào các thị trường khó tính."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Chọn C: Khí hậu diễn biến thất thường, nhiều bão và thiên tai gây thiệt hại lớn cho cả khai thác lẫn nuôi trồng.\n• Loại A: Sai vì lao động nước ta giàu kinh nghiệm.\n• Loại B: Sai vì tiềm năng mặt nước nuôi trồng vẫn còn.\n• Loại D: Sai vì thủy sản Việt Nam đã xuất khẩu tới nhiều thị trường khó tính (EU, Mỹ, Nhật).",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b13_p1_c7",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "SINGLE_CHOICE",
+      "content": "Rừng nào sau đây có vai trò chủ yếu trong việc bảo vệ nguồn nước, chống xói mòn, hạn chế thiên tai và bảo vệ môi trường sinh thái?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rừng sản xuất."
+        },
+        {
+          "key": "B",
+          "text": "Rừng phòng hộ."
+        },
+        {
+          "key": "C",
+          "text": "Rừng trồng công nghiệp."
+        },
+        {
+          "key": "D",
+          "text": "Rừng tre nứa khai thác."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Rừng phòng hộ có vai trò chủ yếu bảo vệ nguồn nước, chống xói mòn, hạn chế thiên tai và bảo vệ môi trường.\n• Loại A, C, D: Chủ yếu phục vụ cung cấp gỗ và lâm sản kinh tế.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b13_p1_c8",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "SINGLE_CHOICE",
+      "content": "Theo bảng diện tích rừng trồng mới giai đoạn 2018 - 2024 (nghìn ha), nhận xét nào đúng?\n\n| Năm | Rừng sản xuất | Rừng phòng hộ | Rừng đặc dụng |\n| --- | --- | --- | --- |\n| 2018 | 267,7 | 12,5 | 1,9 |\n| 2019 | 255,4 | 11,1 | 1,4 |\n| 2020 | 260,3 | 7,8 | 1,8 |\n| 2024 | 296,2 | 6,5 | 1,4 |",
+      "options": [
+        {
+          "key": "A",
+          "text": "Rừng sản xuất tăng, rừng phòng hộ giảm."
+        },
+        {
+          "key": "B",
+          "text": "Rừng phòng hộ giảm, rừng đặc dụng tăng."
+        },
+        {
+          "key": "C",
+          "text": "Rừng đặc dụng tăng, rừng sản xuất giảm."
+        },
+        {
+          "key": "D",
+          "text": "Rừng sản xuất giảm, rừng phòng hộ giảm."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Rừng sản xuất tăng (267,7 → 296,2 nghìn ha); rừng phòng hộ giảm (12,5 → 6,5 nghìn ha).\n• Loại B, C: Sai vì rừng đặc dụng giảm (1,9 → 1,4 nghìn ha) và rừng sản xuất tăng.\n• Loại D: Sai vì rừng sản xuất tăng.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b13_p1_c9",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "SINGLE_CHOICE",
+      "content": "Theo biểu đồ diện tích rừng trồng mới tập trung giai đoạn 2018 - 2024, nhận xét nào đúng?\n\n| Năm (nghìn ha) | 2018 | 2020 | 2022 | 2024 |\n| --- | --- | --- | --- | --- |\n| Tổng | 282,4 | 269,9 | 306,5 | 304 |\n| Rừng sản xuất | 268 | 260,3 | 294,5 | 296,2 |\n| Rừng khác | 14,4 | 9,6 | 12 | 7,8 |",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tổng diện tích rừng trồng mới tập trung của nước ta tăng liên tục."
+        },
+        {
+          "key": "B",
+          "text": "Năm 2024 so với năm 2018, diện tích rừng trồng mới là rừng sản xuất tăng."
+        },
+        {
+          "key": "C",
+          "text": "Năm 2024 so với năm 2018, diện tích rừng trồng mới là rừng khác tăng 6,6 nghìn ha."
+        },
+        {
+          "key": "D",
+          "text": "Tổng diện tích rừng trồng mới tập trung của nước ta giảm liên tục."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Năm 2024 so với 2018, rừng sản xuất tăng từ 268 lên 296,2 nghìn ha.\n• Loại A, D: Sai vì tổng diện tích biến động (282,4 → 269,9 → 306,5 → 304), không tăng hay giảm liên tục.\n• Loại C: Sai vì rừng khác GIẢM 6,6 nghìn ha (14,4 → 7,8).",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b13_p1_c10",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "SINGLE_CHOICE",
+      "content": "Vùng nào sau đây dẫn đầu cả nước về sản lượng thủy sản nuôi trồng?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đồng bằng sông Cửu Long."
+        },
+        {
+          "key": "B",
+          "text": "Đông Nam Bộ."
+        },
+        {
+          "key": "C",
+          "text": "Đồng bằng sông Hồng."
+        },
+        {
+          "key": "D",
+          "text": "Bắc Trung Bộ."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Đồng bằng sông Cửu Long có diện tích mặt nước rộng lớn, dẫn đầu cả nước về sản lượng thủy sản nuôi trồng.\n• Loại B, C, D: Đứng sau ĐBSCL.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b13_p1_c11",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "SINGLE_CHOICE",
+      "content": "Để thể hiện sự chuyển dịch cơ cấu sản lượng thủy sản khai thác và nuôi trồng giai đoạn 2015 - 2024 (5 mốc năm), biểu đồ nào thích hợp nhất?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đường."
+        },
+        {
+          "key": "B",
+          "text": "Miền."
+        },
+        {
+          "key": "C",
+          "text": "Kết hợp."
+        },
+        {
+          "key": "D",
+          "text": "Cột đơn."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Thể hiện sự chuyển dịch cơ cấu qua 5 mốc năm (2015, 2017, 2019, 2020, 2024) dùng biểu đồ miền là thích hợp nhất.\n• Loại A, C, D: Đường dùng cho tốc độ tăng trưởng; kết hợp dùng khi khác đơn vị; cột đơn chỉ thể hiện 1 tiêu chí.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b13_p2_c1-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNuôi trồng thủy sản ngày càng phát triển và có sản lượng luôn cao hơn sản lượng khai thác. Các hình thức cải tiến như công nghệ cao, hữu cơ... Nhiều sản phẩm đáp ứng tiêu chuẩn quốc tế và xuất khẩu.\n\n**Ý a) Cơ cấu sản lượng thủy sản nước ta đang chuyển dịch theo hướng tăng mạnh tỉ trọng của ngành nuôi trồng.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Nuôi trồng tăng nhanh và cao hơn khai thác.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b13_p2_c1-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNuôi trồng thủy sản ngày càng phát triển và có sản lượng luôn cao hơn sản lượng khai thác. Các hình thức cải tiến như công nghệ cao, hữu cơ... Nhiều sản phẩm đáp ứng tiêu chuẩn quốc tế và xuất khẩu.\n\n**Ý b) Nuôi trồng thủy sản công nghệ cao giúp kiểm soát tốt dịch bệnh và nâng cao năng suất trên một đơn vị diện tích.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng ưu điểm công nghệ cao.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b13_p2_c1-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNuôi trồng thủy sản ngày càng phát triển và có sản lượng luôn cao hơn sản lượng khai thác. Các hình thức cải tiến như công nghệ cao, hữu cơ... Nhiều sản phẩm đáp ứng tiêu chuẩn quốc tế và xuất khẩu.\n\n**Ý c) Ngành nuôi trồng thủy sản ở nước ta hiện nay phát triển chủ yếu nhằm mục đích tự cấp tự túc tại chỗ.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Phát triển chủ yếu để sản xuất hàng hóa và xuất khẩu.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b13_p2_c1-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNuôi trồng thủy sản ngày càng phát triển và có sản lượng luôn cao hơn sản lượng khai thác. Các hình thức cải tiến như công nghệ cao, hữu cơ... Nhiều sản phẩm đáp ứng tiêu chuẩn quốc tế và xuất khẩu.\n\n**Ý d) Áp dụng các tiêu chuẩn quốc tế (như VietGAP, GlobalGAP) là hướng đi tất yếu để nâng cao sức cạnh tranh của thủy sản Việt Nam.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đáp ứng yêu cầu thị trường lớn.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b13_p2_c2-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNăm 2024, sản lượng thủy sản đạt 9656,3 nghìn tấn. Nuôi trồng đạt 5817,6 nghìn tấn (cá: 3845,3; tôm: 1301,8). Khai thác đạt 3838,7 nghìn tấn (biển: 3642,9).\n\n**Ý a) Năm 2024, sản lượng thủy sản khai thác nhỏ hơn sản lượng thủy sản nuôi trồng.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** 3838,7 < 5817,6 nghìn tấn.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b13_p2_c2-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNăm 2024, sản lượng thủy sản đạt 9656,3 nghìn tấn. Nuôi trồng đạt 5817,6 nghìn tấn (cá: 3845,3; tôm: 1301,8). Khai thác đạt 3838,7 nghìn tấn (biển: 3642,9).\n\n**Ý b) Trong sản lượng thủy sản nuôi trồng năm 2024, sản lượng cá nuôi chiếm dưới 60%.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** 3845,3 / 5817,6 ≈ 66,1% (> 60%).",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b13_p2_c2-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNăm 2024, sản lượng thủy sản đạt 9656,3 nghìn tấn. Nuôi trồng đạt 5817,6 nghìn tấn (cá: 3845,3; tôm: 1301,8). Khai thác đạt 3838,7 nghìn tấn (biển: 3642,9).\n\n**Ý c) Cơ cấu sản lượng thủy sản có sự chuyển dịch theo hướng giảm dần tỉ trọng nuôi trồng, tăng tỉ trọng khai thác.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Ngược lại: tăng tỉ trọng nuôi trồng, giảm tỉ trọng khai thác.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b13_p2_c2-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNăm 2024, sản lượng thủy sản đạt 9656,3 nghìn tấn. Nuôi trồng đạt 5817,6 nghìn tấn (cá: 3845,3; tôm: 1301,8). Khai thác đạt 3838,7 nghìn tấn (biển: 3642,9).\n\n**Ý d) Sản lượng thủy sản tăng chủ yếu do đẩy mạnh đánh bắt xa bờ và nuôi trồng, phát triển công nghiệp chế biến và dịch vụ.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng nguyên nhân.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b13_p2_c3-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nViệc quản lí, sử dụng và phát triển tài nguyên rừng bền vững là định hướng chiến lược quan trọng, góp phần phát triển kinh tế chung, cải thiện đời sống, bảo tồn đa dạng sinh học...\n\n**Ý a) Để bảo vệ môi trường sinh thái, đảm bảo phát triển bền vững, nước ta chú trọng phát triển hệ thống rừng ngập mặn.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Rừng ngập mặn bảo vệ bờ biển và đa dạng sinh học.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b13_p2_c3-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nViệc quản lí, sử dụng và phát triển tài nguyên rừng bền vững là định hướng chiến lược quan trọng, góp phần phát triển kinh tế chung, cải thiện đời sống, bảo tồn đa dạng sinh học...\n\n**Ý b) Điều kiện chủ yếu để trồng, tái sinh các hệ sinh thái rừng ở nước ta là khí hậu nhiệt đới ẩm gió mùa.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng điều kiện tự nhiên.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b13_p2_c3-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nViệc quản lí, sử dụng và phát triển tài nguyên rừng bền vững là định hướng chiến lược quan trọng, góp phần phát triển kinh tế chung, cải thiện đời sống, bảo tồn đa dạng sinh học...\n\n**Ý c) Vấn đề đặt ra với việc phát triển tài nguyên rừng ở nước ta là đẩy mạnh chế biến sâu các lâm sản và đa dạng cơ cấu sản phẩm.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Nâng cao giá trị kinh tế lâm nghiệp.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b13_p2_c3-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nViệc quản lí, sử dụng và phát triển tài nguyên rừng bền vững là định hướng chiến lược quan trọng, góp phần phát triển kinh tế chung, cải thiện đời sống, bảo tồn đa dạng sinh học...\n\n**Ý d) Giải pháp có ý nghĩa trong việc phát triển lâm nghiệp ở nước ta hiện nay là khai thác hợp lí đi đôi với bảo vệ rừng.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng nguyên tắc phát triển bền vững.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b13_p2_c4-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nSản lượng thủy sản giai đoạn 2010 - 2024 (nghìn tấn) — Lưu ý: bảng gốc bị in đảo nhầm hàng/cột; số liệu chuẩn theo năm là:\n\n| Năm (nghìn tấn) | 2010 | 2015 | 2024 |\n| --- | --- | --- | --- |\n| Khai thác | 2472,2 | 3176,5 | 3838,7 |\n| Nuôi trồng | 2732,3 | 3550,7 | 5817,6 |\n| Tổng sản lượng | 5204,5 | 6727,2 | 9656,3 |\n\n**Ý a) Tổng sản lượng thủy sản của nước ta tăng không liên tục qua các năm.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Số liệu chuẩn tăng liên tục: 5204,5 → 6727,2 → 9656,3 nghìn tấn.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b13_p2_c4-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nSản lượng thủy sản giai đoạn 2010 - 2024 (nghìn tấn) — Lưu ý: bảng gốc bị in đảo nhầm hàng/cột; số liệu chuẩn theo năm là:\n\n| Năm (nghìn tấn) | 2010 | 2015 | 2024 |\n| --- | --- | --- | --- |\n| Khai thác | 2472,2 | 3176,5 | 3838,7 |\n| Nuôi trồng | 2732,3 | 3550,7 | 5817,6 |\n| Tổng sản lượng | 5204,5 | 6727,2 | 9656,3 |\n\n**Ý b) Sản lượng thủy sản khai thác luôn chiếm tỉ trọng thấp hơn sản lượng thủy sản nuôi trồng.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng ở cả 3 mốc năm.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b13_p2_c4-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nSản lượng thủy sản giai đoạn 2010 - 2024 (nghìn tấn) — Lưu ý: bảng gốc bị in đảo nhầm hàng/cột; số liệu chuẩn theo năm là:\n\n| Năm (nghìn tấn) | 2010 | 2015 | 2024 |\n| --- | --- | --- | --- |\n| Khai thác | 2472,2 | 3176,5 | 3838,7 |\n| Nuôi trồng | 2732,3 | 3550,7 | 5817,6 |\n| Tổng sản lượng | 5204,5 | 6727,2 | 9656,3 |\n\n**Ý c) Sản lượng nuôi trồng tăng nhanh hơn khai thác do đáp ứng tốt nhu cầu thị trường.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Nuôi trồng tăng hơn 2,1 lần; khai thác tăng ~1,55 lần.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b13_p2_c4-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nSản lượng thủy sản giai đoạn 2010 - 2024 (nghìn tấn) — Lưu ý: bảng gốc bị in đảo nhầm hàng/cột; số liệu chuẩn theo năm là:\n\n| Năm (nghìn tấn) | 2010 | 2015 | 2024 |\n| --- | --- | --- | --- |\n| Khai thác | 2472,2 | 3176,5 | 3838,7 |\n| Nuôi trồng | 2732,3 | 3550,7 | 5817,6 |\n| Tổng sản lượng | 5204,5 | 6727,2 | 9656,3 |\n\n**Ý d) Biểu đồ tròn là dạng biểu đồ thích hợp nhất để thể hiện cơ cấu sản lượng thủy sản giai đoạn 2010 - 2024.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** 3 mốc năm thể hiện cơ cấu dùng biểu đồ tròn.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b13_p2_c5-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nSản lượng thủy sản khai thác ở nước ta giai đoạn 2010 - 2024 (nghìn tấn):\n\n| Năm | 2010 | 2013 | 2016 | 2024 |\n| --- | --- | --- | --- | --- |\n| Khai thác biển | 2220,0 | 2607,0 | 3035,9 | 3642,9 |\n| Khai thác nội địa | 194,4 | 196,8 | 190,2 | 195,8 |\n\n**Ý a) Sản lượng thủy sản khai thác biển, khai thác nội địa của nước ta có sự biến động từ năm 2010 đến 2024.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Khai thác biển tăng liên tục, chỉ có khai thác nội địa biến động.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b13_p2_c5-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nSản lượng thủy sản khai thác ở nước ta giai đoạn 2010 - 2024 (nghìn tấn):\n\n| Năm | 2010 | 2013 | 2016 | 2024 |\n| --- | --- | --- | --- | --- |\n| Khai thác biển | 2220,0 | 2607,0 | 3035,9 | 3642,9 |\n| Khai thác nội địa | 194,4 | 196,8 | 190,2 | 195,8 |\n\n**Ý b) Sản lượng thủy sản khai thác biển tăng nhiều và tăng nhanh hơn so với thủy sản khai thác nội địa.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Biển tăng 1422,9 nghìn tấn (~64,1%); nội địa tăng 1,4 nghìn tấn (~0,7%).",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b13_p2_c5-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nSản lượng thủy sản khai thác ở nước ta giai đoạn 2010 - 2024 (nghìn tấn):\n\n| Năm | 2010 | 2013 | 2016 | 2024 |\n| --- | --- | --- | --- | --- |\n| Khai thác biển | 2220,0 | 2607,0 | 3035,9 | 3642,9 |\n| Khai thác nội địa | 194,4 | 196,8 | 190,2 | 195,8 |\n\n**Ý c) Tỉ trọng sản lượng thủy sản khai thác biển có xu hướng tăng lên và cao hơn thủy sản khai thác nội địa.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Tăng từ 91,9% (2010) lên 94,9% (2024).",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b13_p2_c5-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nSản lượng thủy sản khai thác ở nước ta giai đoạn 2010 - 2024 (nghìn tấn):\n\n| Năm | 2010 | 2013 | 2016 | 2024 |\n| --- | --- | --- | --- | --- |\n| Khai thác biển | 2220,0 | 2607,0 | 3035,9 | 3642,9 |\n| Khai thác nội địa | 194,4 | 196,8 | 190,2 | 195,8 |\n\n**Ý d) Biểu đồ cột là dạng biểu đồ thích hợp nhất để thể hiện tốc độ tăng trưởng sản lượng thủy sản khai thác giai đoạn 2010 - 2024.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Thể hiện tốc độ tăng trưởng dùng biểu đồ đường.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b13_p3_c1",
+      "partName": "Phần III. Trả lời ngắn",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "FILL_IN",
+      "content": "Năm 2024, sản lượng khai thác là 3,84 triệu tấn và nuôi trồng là 5,82 triệu tấn. Tỉ trọng thủy sản nuôi trồng trong tổng sản lượng thủy sản là bao nhiêu % (làm tròn đến một chữ số thập phân)?",
+      "options": [],
+      "correctAnswer": [
+        "60,2",
+        "60.2",
+        "60,2%",
+        "60,2 %",
+        "60.2%",
+        "60.2 %"
+      ],
+      "explanation": "**Đáp án: 60,2 %.**\n\nCông thức:\n• Tổng sản lượng = Khai thác + Nuôi trồng\n• Tỉ trọng nuôi trồng (%) = (Nuôi trồng / Tổng) × 100%\nThay số: Tổng = 3,84 + 5,82 = 9,66 (triệu tấn). Tỉ trọng = (5,82 / 9,66) × 100% ≈ 60,25%\nLàm tròn 1 chữ số thập phân: 60,2%.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "trả lời ngắn"
+      ]
+    },
+    {
+      "id": "ck1-b13_p3_c2",
+      "partName": "Phần III. Trả lời ngắn",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "FILL_IN",
+      "content": "Sản lượng nuôi trồng năm 2015 (cá: 2552,2; tôm: 635,6; khác: 362,9 nghìn tấn) và năm 2024 (cá: 3845,3; tôm: 1301,8; khác: 670,5 nghìn tấn). Năm 2024 gấp bao nhiêu lần năm 2015 (làm tròn đến một chữ số thập phân)?",
+      "options": [],
+      "correctAnswer": [
+        "1,6",
+        "1.6",
+        "1,6lần",
+        "1,6 lần",
+        "1.6lần",
+        "1.6 lần"
+      ],
+      "explanation": "**Đáp án: 1,6 lần.**\n\nCông thức:\n• Tổng nuôi trồng = Cá + Tôm + Thủy sản khác\n• Số lần gấp = Tổng năm 2024 / Tổng năm 2015\nThay số:\n• Năm 2015: 2552,2 + 635,6 + 362,9 = 3550,7 (nghìn tấn)\n• Năm 2024: 3845,3 + 1301,8 + 670,5 = 5817,6 (nghìn tấn)\n• Số lần: 5817,6 / 3550,7 ≈ 1,64 ≈ 1,6 lần.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "trả lời ngắn"
+      ]
+    },
+    {
+      "id": "ck1-b13_p3_c3",
+      "partName": "Phần III. Trả lời ngắn",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "FILL_IN",
+      "content": "Tổng sản lượng khai thác và tỉ trọng khai thác biển: năm 2020 (3896,5 nghìn tấn; 94,96%), năm 2024 (3863,9 nghìn tấn; 94,99%). Sản lượng khai thác biển năm 2024 giảm bao nhiêu nghìn tấn so với năm 2020 (làm tròn đến một chữ số thập phân)?",
+      "options": [],
+      "correctAnswer": [
+        "29,8",
+        "29.8",
+        "29,8nghìn tấn",
+        "29,8 nghìn tấn",
+        "29.8nghìn tấn",
+        "29.8 nghìn tấn"
+      ],
+      "explanation": "**Đáp án: 29,8 nghìn tấn.**\n\nCông thức: Giá trị thành phần = Tổng × (Tỉ trọng % / 100)\nMức giảm = Khai thác biển 2020 − Khai thác biển 2024\nThay số:\n• Năm 2020: 3896,5 × 94,96% = 3700,12 (nghìn tấn)\n• Năm 2024: 3863,9 × 94,99% = 3670,32 (nghìn tấn)\n• Mức giảm: 3700,12 − 3670,32 = 29,8 nghìn tấn.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "trả lời ngắn"
+      ]
+    },
+    {
+      "id": "ck1-b13_p3_c4",
+      "partName": "Phần III. Trả lời ngắn",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "FILL_IN",
+      "content": "Khai thác biển (2010: 2220,0; 2024: 3642,9) và khai thác nội địa (2010: 194,4; 2024: 195,8 nghìn tấn). Tốc độ tăng trưởng khai thác biển năm 2024 so với 2010 cao hơn nội địa bao nhiêu % (làm tròn đến một chữ số thập phân)?",
+      "options": [],
+      "correctAnswer": [
+        "63,4",
+        "63.4",
+        "63,4%",
+        "63,4 %",
+        "63.4%",
+        "63.4 %"
+      ],
+      "explanation": "**Đáp án: 63,4 %.**\n\nCông thức:\n• Tốc độ tăng trưởng (%) = (Năm 2024 / Năm 2010) × 100%\n• Chênh lệch = Tốc độ tăng trưởng biển − Tốc độ tăng trưởng nội địa\nThay số:\n• Biển: (3642,9 / 2220,0) × 100% ≈ 164,09%\n• Nội địa: (195,8 / 194,4) × 100% ≈ 100,72%\n• Chênh lệch: 164,09% − 100,72% = 63,37% ≈ 63,4%.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "trả lời ngắn"
+      ]
+    },
+    {
+      "id": "ck1-b13_p3_c5",
+      "partName": "Phần III. Trả lời ngắn",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "FILL_IN",
+      "content": "Diện tích rừng tự nhiên và rừng trồng: 2010 (10,3 và 3,1 triệu ha); 2024 (10,1 và 4,8 triệu ha). Tổng diện tích rừng năm 2024 tăng bao nhiêu triệu ha so với 2010 (làm tròn đến một chữ số thập phân)?",
+      "options": [],
+      "correctAnswer": [
+        "1,5",
+        "1.5",
+        "1,5triệu ha",
+        "1,5 triệu ha",
+        "1.5triệu ha",
+        "1.5 triệu ha"
+      ],
+      "explanation": "**Đáp án: 1,5 triệu ha.**\n\nCông thức:\n• Tổng diện tích rừng = Rừng tự nhiên + Rừng trồng\n• Mức tăng = Tổng năm 2024 − Tổng năm 2010\nThay số:\n• Năm 2010: 10,3 + 3,1 = 13,4 (triệu ha)\n• Năm 2024: 10,1 + 4,8 = 14,9 (triệu ha)\n• Mức tăng: 14,9 − 13,4 = 1,5 triệu ha.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "trả lời ngắn"
+      ]
+    },
+    {
+      "id": "ck1-b13_p3_c6",
+      "partName": "Phần III. Trả lời ngắn",
+      "topic": "topic-dia-b13-lam-nghiep-thuy-san",
+      "type": "FILL_IN",
+      "content": "Sản lượng gỗ khai thác năm 2020 là 17178,93 nghìn m³ và năm 2024 là 23968,30 nghìn m³. Tốc độ tăng trưởng năm 2024 so với 2020 (2020 = 100%) là bao nhiêu % (làm tròn đến hàng đơn vị)?",
+      "options": [],
+      "correctAnswer": [
+        "140",
+        "140%",
+        "140 %"
+      ],
+      "explanation": "**Đáp án: 140 %.**\n\nCông thức: Tốc độ tăng trưởng (%) = (Năm 2024 / Năm 2020) × 100%\nThay số: (23968,30 / 17178,93) × 100% ≈ 139,52%\nLàm tròn hàng đơn vị: 140%.",
+      "difficulty": "HARD",
+      "score": 0.28,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 13",
+        "trả lời ngắn"
+      ]
+    }
+  ]
+}

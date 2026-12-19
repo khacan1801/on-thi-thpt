@@ -1,0 +1,1260 @@
+{
+  "id": "de-ktpl-12-ck1-bai-04",
+  "title": "Ôn tập cuối kì 1 GDKT&PL 12 – Bài 4: An sinh xã hội",
+  "slug": "de-ktpl-12-ck1-bai-04",
+  "description": "Bộ câu hỏi ôn tập cuối học kì 1 môn Giáo dục Kinh tế và Pháp luật 12 (Bài 4: An sinh xã hội), phân mức Nhận biết – Thông hiểu – Vận dụng – Vận dụng cao. Gồm 21 câu trắc nghiệm bốn lựa chọn và 16 nhận định đúng – sai (tách thành câu hai lựa chọn).",
+  "subject": "kinh-te-va-phap-luat",
+  "grade": 12,
+  "type": "TOPIC_TEST",
+  "durationMinutes": 45,
+  "totalScore": 10,
+  "examYear": 2026,
+  "examCode": "KTPL12-CK1-B04",
+  "isFree": true,
+  "isFeatured": false,
+  "publishedAt": "2026-12-19T08:00:00+07:00",
+  "updatedAt": "2026-12-19T08:00:00+07:00",
+  "questions": [
+    {
+      "id": "ck1-ktpl_b4_1",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "Hệ thống các chính sách can thiệp của Nhà nước và các lực lượng xã hội nhằm giảm mức độ nghèo đói, nâng cao năng lực tự bảo vệ của người dân trước rủi ro được gọi là",
+      "options": [
+        {
+          "key": "A",
+          "text": "tăng trưởng kinh tế."
+        },
+        {
+          "key": "B",
+          "text": "an sinh xã hội."
+        },
+        {
+          "key": "C",
+          "text": "cạnh tranh thị trường."
+        },
+        {
+          "key": "D",
+          "text": "quản lí thuế."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Đúng khái niệm hệ thống an sinh xã hội.",
+      "difficulty": "EASY",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_2",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "Chính sách nào dưới đây thuộc nhóm dịch vụ xã hội cơ bản trong hệ thống an sinh xã hội?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trợ cấp thất nghiệp khi mất việc."
+        },
+        {
+          "key": "B",
+          "text": "Bảo đảm y tế, giáo dục, nhà ở, nước sạch và thông tin."
+        },
+        {
+          "key": "C",
+          "text": "Hỗ trợ lương thực khẩn cấp sau bão lũ."
+        },
+        {
+          "key": "D",
+          "text": "Trợ cấp hàng tháng cho trẻ mồ côi."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Dịch vụ xã hội cơ bản gồm 5 lĩnh vực thiết yếu: y tế, giáo dục, nhà ở, nước sạch và thông tin.\n• Loại A: BHTN.\n• Loại C, D: Trợ giúp xã hội.",
+      "difficulty": "EASY",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_3",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "Đối tượng thụ hưởng trực tiếp của chính sách trợ giúp xã hội là",
+      "options": [
+        {
+          "key": "A",
+          "text": "chỉ các doanh nghiệp xuất khẩu quy mô lớn."
+        },
+        {
+          "key": "B",
+          "text": "những người yếu thế, gặp rủi ro không tự lo được cuộc sống tối thiểu."
+        },
+        {
+          "key": "C",
+          "text": "toàn bộ người lao động có thu nhập cao."
+        },
+        {
+          "key": "D",
+          "text": "các tổ chức tín dụng thương mại."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Trợ giúp xã hội hướng đến nhóm yếu thế (người cao tuổi cô đơn, khuyết tật nặng, trẻ mồ côi, người gặp thiên tai đột xuất...).",
+      "difficulty": "EASY",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_4",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "Chính sách hỗ trợ việc làm, thu nhập và giảm nghèo hướng tới mục tiêu chủ yếu là",
+      "options": [
+        {
+          "key": "A",
+          "text": "phát tiền mặt cố định mãi mãi cho người nghèo."
+        },
+        {
+          "key": "B",
+          "text": "tạo cơ hội việc làm, tăng thu nhập để người dân tự thoát nghèo bền vững."
+        },
+        {
+          "key": "C",
+          "text": "hạn chế lao động đi học nghề."
+        },
+        {
+          "key": "D",
+          "text": "giảm quyền tiếp cận vốn vay của hộ cận nghèo."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Trao 'cần câu' (việc làm, đào tạo nghề, vốn ưu đãi) để giảm nghèo bền vững.",
+      "difficulty": "EASY",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_5",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "Hệ thống chính sách an sinh xã hội ở Việt Nam hiện nay bao gồm 4 chính sách cơ bản nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thuế, tín dụng, tỷ giá, thương mại."
+        },
+        {
+          "key": "B",
+          "text": "Việc làm – giảm nghèo; Bảo hiểm xã hội; Trợ giúp xã hội; Dịch vụ xã hội cơ bản."
+        },
+        {
+          "key": "C",
+          "text": "Sản xuất, phân phối, trao đổi, tiêu dùng."
+        },
+        {
+          "key": "D",
+          "text": "Giáo dục, du lịch, quốc phòng, ngoại giao."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Đúng 4 trụ cột an sinh xã hội theo SGK KTPL 12.",
+      "difficulty": "EASY",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_6",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "Địa phương X cấp lương thực và tiền hỗ trợ khẩn cấp cho các hộ dân bị thiệt hại nặng sau bão lũ. Đây là biểu hiện của chính sách nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chính sách hỗ trợ việc làm, thu nhập và giảm nghèo."
+        },
+        {
+          "key": "B",
+          "text": "Chính sách bảo đảm các dịch vụ xã hội cơ bản."
+        },
+        {
+          "key": "C",
+          "text": "Chính sách trợ giúp xã hội đột xuất."
+        },
+        {
+          "key": "D",
+          "text": "Chính sách về bảo hiểm xã hội."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Chọn C: Hỗ trợ khẩn cấp sau thiên tai là trợ giúp xã hội đột xuất.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_7",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "Huyện miền núi Y triển khai chương trình cho hộ nghèo vay vốn ưu đãi để phát triển chăn nuôi và mở lớp đào tạo nghề ngắn hạn. Chương trình này thuộc chính sách nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chính sách trợ giúp xã hội đột xuất."
+        },
+        {
+          "key": "B",
+          "text": "Chính sách việc làm, thu nhập và giảm nghèo."
+        },
+        {
+          "key": "C",
+          "text": "Chính sách bảo hiểm thương mại."
+        },
+        {
+          "key": "D",
+          "text": "Chính sách bảo hiểm y tế."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Hỗ trợ vay vốn, học nghề tạo việc làm và thu nhập thuộc chính sách việc làm, thu nhập và giảm nghèo.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_8",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "Hằng tháng, Nhà nước chi trả trợ cấp nuôi dưỡng thường xuyên cho người cao tuổi cô đơn không có nơi nương tựa và người khuyết tật nặng. Đây là biểu hiện của",
+      "options": [
+        {
+          "key": "A",
+          "text": "trợ giúp xã hội thường xuyên."
+        },
+        {
+          "key": "B",
+          "text": "bảo hiểm xã hội tự nguyện."
+        },
+        {
+          "key": "C",
+          "text": "bảo hiểm y tế."
+        },
+        {
+          "key": "D",
+          "text": "tín dụng thương mại."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Trợ cấp định kì cho nhóm yếu thế không tự lo được là trợ giúp xã hội thường xuyên.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_9",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "Nhà nước đầu tư xây dựng công trình nước sạch tập trung và trạm phát sóng viễn thông cho các xã đặc biệt khó khăn. Đây là biểu hiện của việc bảo đảm",
+      "options": [
+        {
+          "key": "A",
+          "text": "dịch vụ xã hội cơ bản."
+        },
+        {
+          "key": "B",
+          "text": "bảo hiểm thất nghiệp."
+        },
+        {
+          "key": "C",
+          "text": "bảo hiểm thương mại."
+        },
+        {
+          "key": "D",
+          "text": "lợi nhuận doanh nghiệp."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Nước sạch và thông tin nằm trong 5 dịch vụ xã hội cơ bản.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_10",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "Vai trò nào sau đây của hệ thống an sinh xã hội giúp thu hẹp chênh lệch phát triển giữa vùng thuận lợi và vùng khó khăn?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tập trung ưu tiên nguồn lực đầu tư cho các khu đô thị lớn."
+        },
+        {
+          "key": "B",
+          "text": "Bảo đảm mức sống tối thiểu và ưu tiên dịch vụ xã hội cơ bản cho vùng khó khăn."
+        },
+        {
+          "key": "C",
+          "text": "Giảm bớt các khoản trợ cấp đối với đối tượng yếu thế."
+        },
+        {
+          "key": "D",
+          "text": "Chỉ hỗ trợ cho người dân tham gia bảo hiểm thương mại."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Ưu tiên dịch vụ thiết yếu và bảo đảm mức sống tối thiểu giúp thu hẹp khoảng cách vùng miền.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_11",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "Điểm khác biệt quan trọng nhất giữa 'bảo hiểm xã hội' và 'trợ giúp xã hội' là",
+      "options": [
+        {
+          "key": "A",
+          "text": "BHXH không nhằm hỗ trợ người dân; trợ giúp xã hội có nhằm hỗ trợ."
+        },
+        {
+          "key": "B",
+          "text": "BHXH hoạt động theo nguyên tắc đóng – hưởng; trợ giúp xã hội không yêu cầu người thụ hưởng phải đóng phí trước."
+        },
+        {
+          "key": "C",
+          "text": "Trợ giúp xã hội chỉ dành cho người có lương cao."
+        },
+        {
+          "key": "D",
+          "text": "BHXH do cá nhân tự lập không cần pháp luật."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: BHXH có đóng góp quỹ; trợ giúp xã hội dùng ngân sách nhà nước và nguồn xã hội hóa hỗ trợ người yếu thế.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_12",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "Một công ty phần mềm tài trợ máy tính và kết nối internet miễn phí cho điểm trường vùng sâu. Việc làm này góp phần bổ trợ cho chính sách an sinh nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chính sách bảo đảm dịch vụ xã hội cơ bản (giáo dục và thông tin)."
+        },
+        {
+          "key": "B",
+          "text": "Chính sách bảo hiểm thất nghiệp."
+        },
+        {
+          "key": "C",
+          "text": "Chính sách hưu trí bắt buộc."
+        },
+        {
+          "key": "D",
+          "text": "Chính sách thuế xuất nhập khẩu."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Hỗ trợ giáo dục và tiếp cận thông tin vùng khó khăn.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_13",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "Trong một xã nghèo, hai gia đình cùng có thu nhập thấp: hộ A có 2 lao động trẻ khỏe nhưng thiếu nghề và vốn; hộ B chỉ có cụ già 82 tuổi neo đơn không còn khả năng lao động. Cách hỗ trợ hợp lí nhất theo chính sách an sinh xã hội là",
+      "options": [
+        {
+          "key": "A",
+          "text": "chỉ cấp gạo giống hệt nhau cho cả hai hộ trong 10 năm."
+        },
+        {
+          "key": "B",
+          "text": "hỗ trợ hộ A vay vốn, đào tạo nghề tạo việc làm; đưa hộ B vào diện trợ giúp xã hội thường xuyên."
+        },
+        {
+          "key": "C",
+          "text": "cắt mọi hỗ trợ cho hộ A và bắt hộ B tự vay vốn làm ăn."
+        },
+        {
+          "key": "D",
+          "text": "chỉ hỗ trợ hộ B bằng bảo hiểm thất nghiệp."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Phân loại đúng đối tượng: hộ có sức lao động cần tạo sinh kế bền vững; người già neo đơn cần trợ giúp thường xuyên.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_14",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "Trường hợp học sinh thuộc diện hộ nghèo được miễn, giảm học phí và hỗ trợ chi phí học tập ở trường công lập thể hiện",
+      "options": [
+        {
+          "key": "A",
+          "text": "chính sách trợ giúp xã hội đột xuất."
+        },
+        {
+          "key": "B",
+          "text": "chính sách bảo đảm dịch vụ xã hội cơ bản về giáo dục."
+        },
+        {
+          "key": "C",
+          "text": "chính sách bảo hiểm thương mại."
+        },
+        {
+          "key": "D",
+          "text": "chính sách tiền tệ."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Đảm bảo công bằng tiếp cận giáo dục cơ bản cho học sinh nghèo.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_15",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "Chị H thấy hàng xóm có con nhỏ mồ côi nhưng chưa nhận được trợ cấp vì gia đình không biết thủ tục. Là công dân có trách nhiệm với chính sách an sinh xã hội, chị H nên",
+      "options": [
+        {
+          "key": "A",
+          "text": "tự đứng ra thu phí dịch vụ mới chỉ chỗ làm hồ sơ."
+        },
+        {
+          "key": "B",
+          "text": "hướng dẫn gia đình liên hệ UBND xã/phường để được rà soát, hưởng trợ giúp xã hội đúng quy định."
+        },
+        {
+          "key": "C",
+          "text": "mặc kệ vì đó là việc riêng của Nhà nước."
+        },
+        {
+          "key": "D",
+          "text": "đăng tin sai sự thật trên mạng xã hội."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Hỗ trợ kết nối thông tin để đối tượng yếu thế tiếp cận đúng quyền lợi an sinh.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_16",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "Nhận định nào sau đây là SAI khi nói về trách nhiệm của công dân đối với chính sách an sinh xã hội?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chủ động tham gia các loại hình bảo hiểm phù hợp."
+        },
+        {
+          "key": "B",
+          "text": "Tham gia các hoạt động thiện nguyện, giúp đỡ người khó khăn trong khả năng."
+        },
+        {
+          "key": "C",
+          "text": "Khai báo gian dối hoàn cảnh gia đình để trục lợi trợ cấp."
+        },
+        {
+          "key": "D",
+          "text": "Giám sát, tố giác hành vi gian lận, rút ruột quỹ an sinh xã hội."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Chọn C: Khai báo gian dối trục lợi trợ cấp là hành vi vi phạm pháp luật và đạo đức.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_17",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "Tỉnh M triển khai dự án nhà ở xã hội giá thấp cho công nhân khu công nghiệp. Dự án này góp phần thực hiện trụ cột nào của an sinh xã hội?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bảo đảm dịch vụ xã hội cơ bản (nhà ở)."
+        },
+        {
+          "key": "B",
+          "text": "Bảo hiểm hưu trí."
+        },
+        {
+          "key": "C",
+          "text": "Trợ giúp xã hội đột xuất."
+        },
+        {
+          "key": "D",
+          "text": "Bảo hiểm nhân thọ."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Nhà ở là một trong 5 dịch vụ xã hội cơ bản thiết yếu.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_18",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "Nếu một địa phương chỉ chạy theo tăng trưởng GDP mà cắt giảm ngân sách cho y tế dự phòng, giáo dục vùng sâu và trợ giúp người yếu thế thì về dài hạn sẽ dẫn đến hệ quả nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng trưởng kinh tế bền vững và công bằng hơn."
+        },
+        {
+          "key": "B",
+          "text": "Bất bình đẳng xã hội gia tăng, chất lượng nguồn nhân lực suy giảm và tiềm ẩn bất ổn xã hội."
+        },
+        {
+          "key": "C",
+          "text": "Mọi người dân đều tự động trở nên giàu có."
+        },
+        {
+          "key": "D",
+          "text": "Chi phí phúc lợi của xã hội giảm về 0."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Tăng trưởng kinh tế phải đi đôi với tiến bộ, công bằng xã hội và an sinh bền vững.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_19",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "Chính sách nào vừa mang tính 'phòng ngừa' rủi ro trước khi xảy ra, thay vì chỉ 'khắc phục' hậu quả?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cấp gạo cứu trợ sau khi lũ đã cuốn trôi hoa màu."
+        },
+        {
+          "key": "B",
+          "text": "Khuyến khích người dân tham gia bảo hiểm và đào tạo nâng cao tay nghề thích ứng thị trường lao động."
+        },
+        {
+          "key": "C",
+          "text": "Xây dựng lại nhà đã sập sau bão."
+        },
+        {
+          "key": "D",
+          "text": "Chi trả trợ cấp đột xuất khi mất mùa."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Bảo hiểm và đào tạo nghề giúp nâng năng lực tự bảo vệ và phòng ngừa rủi ro từ sớm.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_20",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "Một địa phương đạt chuẩn 'giảm nghèo bền vững' nhưng năm sau lại có nhiều hộ tái nghèo khi gặp dịch bệnh hoặc rớt giá nông sản. Điều này cho thấy lỗ hổng nằm ở đâu?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thiếu liên kết giữa giảm nghèo với các công cụ phòng ngừa rủi ro (BHYT, bảo hiểm nông nghiệp, đa dạng hóa sinh kế)."
+        },
+        {
+          "key": "B",
+          "text": "Do người dân quá tham gia nhiều loại bảo hiểm."
+        },
+        {
+          "key": "C",
+          "text": "Do địa phương xây quá nhiều trường học."
+        },
+        {
+          "key": "D",
+          "text": "Do không nên cho hộ nghèo vay vốn ưu đãi."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Giảm nghèo bền vững cần cả 'lưới đỡ' bảo hiểm và sinh kế đa dạng để chống sốc.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_21",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "Khi phân tích mối quan hệ giữa 'an sinh xã hội' và 'tăng trưởng kinh tế', nhận định nào chuẩn xác nhất?",
+      "options": [
+        {
+          "key": "A",
+          "text": "An sinh xã hội chỉ làm tiêu tốn nguồn lực, kìm hãm tăng trưởng."
+        },
+        {
+          "key": "B",
+          "text": "Tăng trưởng kinh tế tạo nguồn lực thực hiện an sinh xã hội; ngược lại an sinh xã hội ổn định đời sống và nâng chất lượng lao động thúc đẩy tăng trưởng bền vững."
+        },
+        {
+          "key": "C",
+          "text": "An sinh xã hội hoàn toàn thay thế vai trò của sản xuất kinh doanh."
+        },
+        {
+          "key": "D",
+          "text": "Hai yếu tố này hoàn toàn tách rời nhau."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Hai yếu tố tác động qua lại, bổ trợ chặt chẽ cho nhau.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_tf1-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nTỉnh H triển khai đồng bộ các chương trình an sinh xã hội: xây dựng trạm y tế và trường học tại các xã vùng cao; cấp học bổng cho học sinh nghèo; cho hộ cận nghèo vay vốn ưu đãi phát triển trồng cây ăn quả; cấp gạo cứu trợ khẩn cấp cho dân vùng ngập lụt.\n\n**Ý a) Xây dựng trạm y tế và trường học ở xã vùng cao thuộc chính sách bảo đảm các dịch vụ xã hội cơ bản.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Y tế và giáo dục là dịch vụ xã hội cơ bản.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_tf1-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nTỉnh H triển khai đồng bộ các chương trình an sinh xã hội: xây dựng trạm y tế và trường học tại các xã vùng cao; cấp học bổng cho học sinh nghèo; cho hộ cận nghèo vay vốn ưu đãi phát triển trồng cây ăn quả; cấp gạo cứu trợ khẩn cấp cho dân vùng ngập lụt.\n\n**Ý b) Cho hộ cận nghèo vay vốn ưu đãi trồng cây ăn quả thuộc chính sách trợ giúp xã hội đột xuất.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Thuộc chính sách việc làm, thu nhập và giảm nghèo.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_tf1-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nTỉnh H triển khai đồng bộ các chương trình an sinh xã hội: xây dựng trạm y tế và trường học tại các xã vùng cao; cấp học bổng cho học sinh nghèo; cho hộ cận nghèo vay vốn ưu đãi phát triển trồng cây ăn quả; cấp gạo cứu trợ khẩn cấp cho dân vùng ngập lụt.\n\n**Ý c) Cấp phát gạo cứu trợ khẩn cấp sau ngập lụt giúp người dân khắc phục rủi ro trước mắt, bảo đảm mức sống tối thiểu.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng mục tiêu trợ giúp xã hội đột xuất.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_tf1-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nTỉnh H triển khai đồng bộ các chương trình an sinh xã hội: xây dựng trạm y tế và trường học tại các xã vùng cao; cấp học bổng cho học sinh nghèo; cho hộ cận nghèo vay vốn ưu đãi phát triển trồng cây ăn quả; cấp gạo cứu trợ khẩn cấp cho dân vùng ngập lụt.\n\n**Ý d) Thực hiện đồng bộ các chính sách an sinh xã hội giúp nâng cao đời sống nhân dân và thu hẹp chênh lệch vùng miền.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng vai trò an sinh xã hội.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_tf2-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nXã miền núi K có nhiều hộ đồng bào dân tộc thiểu số thiếu nước sạch mùa khô. Địa phương đã lắp đặt hệ thống dẫn nước sạch tập trung, mở lớp dạy nghề dệt thổ cẩm gắn với du lịch cộng đồng và hỗ trợ BHYT miễn phí cho hộ nghèo.\n\n**Ý a) Lắp đặt hệ thống nước sạch tập trung thuộc chính sách bảo đảm dịch vụ xã hội cơ bản.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Nước sạch là 1 trong 5 dịch vụ xã hội cơ bản.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_tf2-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nXã miền núi K có nhiều hộ đồng bào dân tộc thiểu số thiếu nước sạch mùa khô. Địa phương đã lắp đặt hệ thống dẫn nước sạch tập trung, mở lớp dạy nghề dệt thổ cẩm gắn với du lịch cộng đồng và hỗ trợ BHYT miễn phí cho hộ nghèo.\n\n**Ý b) Mở lớp dạy nghề dệt thổ cẩm gắn với du lịch cộng đồng hướng tới tạo việc làm và giảm nghèo bền vững.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng chính sách việc làm, thu nhập và giảm nghèo.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_tf2-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nXã miền núi K có nhiều hộ đồng bào dân tộc thiểu số thiếu nước sạch mùa khô. Địa phương đã lắp đặt hệ thống dẫn nước sạch tập trung, mở lớp dạy nghề dệt thổ cẩm gắn với du lịch cộng đồng và hỗ trợ BHYT miễn phí cho hộ nghèo.\n\n**Ý c) Cấp thẻ BHYT miễn phí cho hộ nghèo chỉ mang lại lợi ích cho doanh nghiệp bảo hiểm thương mại.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Nhằm đảm bảo quyền tiếp cận y tế cho người nghèo.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_tf2-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nXã miền núi K có nhiều hộ đồng bào dân tộc thiểu số thiếu nước sạch mùa khô. Địa phương đã lắp đặt hệ thống dẫn nước sạch tập trung, mở lớp dạy nghề dệt thổ cẩm gắn với du lịch cộng đồng và hỗ trợ BHYT miễn phí cho hộ nghèo.\n\n**Ý d) Kết hợp giữa đào tạo sinh kế và bảo đảm dịch vụ cơ bản giúp hạn chế nguy cơ tái nghèo.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Cách tiếp cận toàn diện, bền vững.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_tf3-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nTrong đợt bão lớn, gia đình ông B bị tốc mái nhà và mất mùa; hàng xóm ông là cụ S (85 tuổi sống một mình) vẫn đang nhận trợ cấp hàng tháng của xã. UBND xã lập danh sách hỗ trợ khẩn cấp tiền sửa nhà cho ông B và vận động đoàn thanh niên hỗ trợ gia cố nhà cho cụ S.\n\n**Ý a) Khoản tiền hỗ trợ sửa nhà khẩn cấp cho ông B sau bão là trợ giúp xã hội đột xuất.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Phát sinh do thiên tai bất ngờ.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_tf3-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nTrong đợt bão lớn, gia đình ông B bị tốc mái nhà và mất mùa; hàng xóm ông là cụ S (85 tuổi sống một mình) vẫn đang nhận trợ cấp hàng tháng của xã. UBND xã lập danh sách hỗ trợ khẩn cấp tiền sửa nhà cho ông B và vận động đoàn thanh niên hỗ trợ gia cố nhà cho cụ S.\n\n**Ý b) Khoản trợ cấp hàng tháng cụ S đang nhận là trợ giúp xã hội thường xuyên.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Áp dụng định kì cho người cao tuổi neo đơn.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_tf3-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nTrong đợt bão lớn, gia đình ông B bị tốc mái nhà và mất mùa; hàng xóm ông là cụ S (85 tuổi sống một mình) vẫn đang nhận trợ cấp hàng tháng của xã. UBND xã lập danh sách hỗ trợ khẩn cấp tiền sửa nhà cho ông B và vận động đoàn thanh niên hỗ trợ gia cố nhà cho cụ S.\n\n**Ý c) Việc đoàn thanh niên hỗ trợ gia cố nhà cho cụ S thể hiện vai trò của lực lượng xã hội ngoài Nhà nước trong công tác an sinh.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** An sinh xã hội có sự chung tay của cả Nhà nước và xã hội.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_tf3-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nTrong đợt bão lớn, gia đình ông B bị tốc mái nhà và mất mùa; hàng xóm ông là cụ S (85 tuổi sống một mình) vẫn đang nhận trợ cấp hàng tháng của xã. UBND xã lập danh sách hỗ trợ khẩn cấp tiền sửa nhà cho ông B và vận động đoàn thanh niên hỗ trợ gia cố nhà cho cụ S.\n\n**Ý d) Vì ông B đã có nhà riêng nên theo nguyên tắc an sinh, ông tuyệt đối không được nhận hỗ trợ đột xuất khi gặp bão lớn.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Trợ giúp đột xuất căn cứ vào mức độ thiệt hại rủi ro thiên tai.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_tf4-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nTại một địa phương, tỉ lệ hộ nghèo giảm nhanh trong năm đầu nhờ hỗ trợ tiền mặt trực tiếp, nhưng sang năm sau có 40% hộ nghèo lại rơi vào cảnh túng thiếu khi giá nông sản giảm mạnh và không có nghề phụ.\n\n**Ý a) Chỉ hỗ trợ tiền mặt ngắn hạn mà thiếu giải pháp sinh kế dài hạn khó tạo ra giảm nghèo bền vững.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng bài học thực tiễn an sinh xã hội.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_tf4-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nTại một địa phương, tỉ lệ hộ nghèo giảm nhanh trong năm đầu nhờ hỗ trợ tiền mặt trực tiếp, nhưng sang năm sau có 40% hộ nghèo lại rơi vào cảnh túng thiếu khi giá nông sản giảm mạnh và không có nghề phụ.\n\n**Ý b) Địa phương nên bổ sung đào tạo nghề, hỗ trợ tiếp cận thị trường và đa dạng hóa sinh kế cho người dân.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Giúp hộ dân tự chủ thu nhập trước biến động giá.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_tf4-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nTại một địa phương, tỉ lệ hộ nghèo giảm nhanh trong năm đầu nhờ hỗ trợ tiền mặt trực tiếp, nhưng sang năm sau có 40% hộ nghèo lại rơi vào cảnh túng thiếu khi giá nông sản giảm mạnh và không có nghề phụ.\n\n**Ý c) Hiện tượng tái nghèo chứng tỏ Nhà nước nên ngừng hoàn toàn mọi chính sách an sinh xã hội.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Cần hoàn thiện cách làm bền vững hơn, không phải hủy bỏ.",
+      "difficulty": "VERY_HARD",
+      "score": 0.27,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-ktpl_b4_tf4-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-ktpl-bai-4",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nTại một địa phương, tỉ lệ hộ nghèo giảm nhanh trong năm đầu nhờ hỗ trợ tiền mặt trực tiếp, nhưng sang năm sau có 40% hộ nghèo lại rơi vào cảnh túng thiếu khi giá nông sản giảm mạnh và không có nghề phụ.\n\n**Ý d) Phát triển bảo hiểm xã hội tự nguyện và BHYT rộng khắp giúp tăng khả năng chống chịu trước rủi ro.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng chức năng phòng ngừa rủi ro của bảo hiểm.",
+      "difficulty": "VERY_HARD",
+      "score": 0.28,
+      "tags": [
+        "ktpl 12",
+        "cuối kì 1",
+        "bài 4",
+        "đúng – sai"
+      ]
+    }
+  ]
+}

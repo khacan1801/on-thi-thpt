@@ -1,0 +1,1153 @@
+{
+  "id": "de-dia-12-ck1-bai-09",
+  "title": "Ôn tập cuối kì 1 Địa lí 12 – Bài 9: Đô thị hoá",
+  "slug": "de-dia-12-ck1-bai-09",
+  "description": "Bộ câu hỏi ôn tập cuối học kì 1 môn Địa lí 12 (Bài 9: Đô thị hoá). Gồm câu hỏi trắc nghiệm bốn lựa chọn, các nhận định đúng – sai (đã tách thành câu hai lựa chọn) và bài tập trả lời ngắn kèm bảng số liệu và hướng dẫn tính chi tiết.",
+  "subject": "dia-li",
+  "grade": 12,
+  "type": "TOPIC_TEST",
+  "durationMinutes": 45,
+  "totalScore": 10,
+  "examYear": 2026,
+  "examCode": "DIA12-CK1-B09",
+  "isFree": true,
+  "isFeatured": false,
+  "publishedAt": "2026-12-19T08:00:00+07:00",
+  "updatedAt": "2026-12-19T08:00:00+07:00",
+  "questions": [
+    {
+      "id": "ck1-b9_p1_c1",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "SINGLE_CHOICE",
+      "content": "Quá trình đô thị hóa diễn ra mạnh mẽ nhất ở nước ta trong thời kỳ nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pháp thuộc."
+        },
+        {
+          "key": "B",
+          "text": "1954 - 1975."
+        },
+        {
+          "key": "C",
+          "text": "1975 - 1986."
+        },
+        {
+          "key": "D",
+          "text": "1986 đến nay."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "**Đáp án: D.** • Chọn D: Từ công cuộc Đổi mới (1986) đến nay, công nghiệp hóa - hiện đại hóa đẩy nhanh quá trình đô thị hóa mạnh mẽ nhất.\n• Loại A, B, C: Các giai đoạn trước Đổi mới đô thị hóa diễn ra chậm, tỉ lệ dân thành thị thấp.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b9_p1_c2",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "SINGLE_CHOICE",
+      "content": "Phát biểu nào sau đây đúng với đặc điểm đô thị hóa ở nước ta?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Diễn ra đồng đều ở các vùng."
+        },
+        {
+          "key": "B",
+          "text": "Tỉ lệ dân thành thị tăng lên."
+        },
+        {
+          "key": "C",
+          "text": "Hạn chế lối sống thành thị."
+        },
+        {
+          "key": "D",
+          "text": "Không có các thành phố."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Đặc điểm nổi bật của đô thị hóa nước ta là tỉ lệ dân thành thị có xu hướng tăng lên.\n• Loại A: Sai vì phân bố không đều giữa các vùng.\n• Loại C, D: Sai vì lối sống thành thị ngày càng phổ biến và nước ta có nhiều thành phố lớn.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b9_p1_c3",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "SINGLE_CHOICE",
+      "content": "Đô thị đầu tiên của Việt Nam xuất hiện vào thời gian nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thế kỉ V trước Công nguyên."
+        },
+        {
+          "key": "B",
+          "text": "Thế kỉ III trước Công nguyên."
+        },
+        {
+          "key": "C",
+          "text": "Đầu công nguyên."
+        },
+        {
+          "key": "D",
+          "text": "Thế kỉ III sau Công nguyên."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Chọn B: Đô thị đầu tiên của Việt Nam là Thành Cổ Loa, xuất hiện vào thế kỉ III trước Công nguyên.\n• Loại A, C, D: Sai mốc thời gian lịch sử.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b9_p1_c4",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "SINGLE_CHOICE",
+      "content": "Nhận xét nào sau đây đúng với đặc điểm đô thị hóa nước ta?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đô thị hóa diễn ra nhanh."
+        },
+        {
+          "key": "B",
+          "text": "Đô thị hóa diễn ra sớm."
+        },
+        {
+          "key": "C",
+          "text": "Trình độ đô thị hóa cao."
+        },
+        {
+          "key": "D",
+          "text": "Dân thành thị chiếm tỉ lệ cao."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Hiện nay, quá trình đô thị hóa ở nước ta diễn ra nhanh.\n• Loại B, C, D: Sai vì so với thế giới, trình độ đô thị hóa còn thấp, tỉ lệ dân thành thị chưa cao (38,5% năm 2024).",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b9_p1_c5",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "SINGLE_CHOICE",
+      "content": "Tác động của quá trình đô thị hóa ở nước ta đến phát triển kinh tế - xã hội là",
+      "options": [
+        {
+          "key": "A",
+          "text": "hạn chế sự thu hút vốn đầu tư trong và ngoài nước."
+        },
+        {
+          "key": "B",
+          "text": "chất lượng cuộc sống của dân cư ngày càng giảm."
+        },
+        {
+          "key": "C",
+          "text": "làm cơ cấu kinh tế chuyển dịch với tốc độ chậm."
+        },
+        {
+          "key": "D",
+          "text": "tạo thêm nhiều việc làm mới cho người lao động."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "**Đáp án: D.** • Chọn D: Đô thị hóa phát triển công nghiệp - dịch vụ nên tạo thêm nhiều việc làm mới cho người lao động.\n• Loại A, B, C: Đều trái với tác động tích cực của đô thị hóa (thu hút vốn đầu tư, nâng chất lượng sống, đẩy nhanh chuyển dịch cơ cấu).",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b9_p1_c6",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "SINGLE_CHOICE",
+      "content": "Tác động tích cực của đô thị hóa đến chuyển dịch cơ cấu kinh tế ở nước ta được thể hiện là",
+      "options": [
+        {
+          "key": "A",
+          "text": "thúc đẩy công nghiệp và dịch vụ phát triển."
+        },
+        {
+          "key": "B",
+          "text": "làm thay đổi sự phân bố dân cư và lao động."
+        },
+        {
+          "key": "C",
+          "text": "tạo nên sự phát triển đồng đều về mức sống."
+        },
+        {
+          "key": "D",
+          "text": "tạo nhiều việc làm và thu nhập cho nhân dân."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Thúc đẩy công nghiệp và dịch vụ phát triển là tác động trực tiếp đến chuyển dịch cơ cấu kinh tế.\n• Loại B: Đây là tác động đến phân bố dân cư.\n• Loại C: Đô thị hóa không làm mức sống đồng đều tuyệt đối giữa các vùng.\n• Loại D: Nghiêng về tác động xã hội (việc làm, thu nhập).",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b9_p1_c7",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "SINGLE_CHOICE",
+      "content": "Sự chênh lệch về mức độ đô thị hóa giữa vùng Đông Nam Bộ và vùng Trung du miền núi phía Bắc chủ yếu do",
+      "options": [
+        {
+          "key": "A",
+          "text": "trình độ phát triển kinh tế và xã hội."
+        },
+        {
+          "key": "B",
+          "text": "đặc điểm tài nguyên và các điều kiện tự nhiên."
+        },
+        {
+          "key": "C",
+          "text": "vị trí địa lí và hệ thống giao thông."
+        },
+        {
+          "key": "D",
+          "text": "truyền thống định cư và lịch sử khai thác vùng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Trình độ phát triển kinh tế - xã hội là nhân tố quyết định sự chênh lệch mức độ đô thị hóa giữa Đông Nam Bộ (cao) và TDMNPB (thấp).\n• Loại B, C, D: Chỉ là các yếu tố tạo điều kiện thuận lợi hoặc khó khăn, không giữ vai trò quyết định nhất.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b9_p1_c8",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "SINGLE_CHOICE",
+      "content": "Giải pháp chủ yếu để nâng cao chất lượng đô thị hóa gắn với phát triển bền vững ở nước ta hiện nay là",
+      "options": [
+        {
+          "key": "A",
+          "text": "quy hoạch đô thị đồng bộ gắn với công nghiệp hóa, hiện đại hóa."
+        },
+        {
+          "key": "B",
+          "text": "mở rộng tối đa quy mô dân số tại các siêu đô thị ở vùng ven biển."
+        },
+        {
+          "key": "C",
+          "text": "khuyến khích việc di dân tự phát từ nông thôn vào các thành phố."
+        },
+        {
+          "key": "D",
+          "text": "tập trung phát triển các loại hình kinh tế tự cấp ở vùng ngoại ô."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Quy hoạch đồng bộ gắn với CNH-HĐH giúp đô thị phát triển bền vững, tránh quá tải hạ tầng và ô nhiễm.\n• Loại B, C: Mở rộng quá mức hoặc di dân tự phát làm trầm trọng thêm tình trạng quá tải, tệ nạn.\n• Loại D: Kinh tế tự cấp đi ngược lại xu hướng phát triển đô thị hiện đại.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b9_p1_c9",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "SINGLE_CHOICE",
+      "content": "Theo bảng số liệu, nhận xét nào sau đây đúng về tốc độ tăng trưởng dân số thành thị và nông thôn của nước ta năm 2024 so với năm 2010?\n\n| Năm (nghìn người) | 2010 | 2013 | 2016 | 2024 |\n| --- | --- | --- | --- | --- |\n| Tổng số | 87067,3 | 90191,4 | 93250,7 | 101343,8 |\n| Dân số thành thị | 26460,5 | 28865,1 | 31397,0 | 39007,3 |\n| Dân số nông thôn | 60606,8 | 61326,3 | 61853,7 | 62336,5 |",
+      "options": [
+        {
+          "key": "A",
+          "text": "Dân thành thị tăng chậm hơn dân nông thôn."
+        },
+        {
+          "key": "B",
+          "text": "Dân nông thôn giảm, dân thành thị tăng."
+        },
+        {
+          "key": "C",
+          "text": "Dân thành thị tăng nhanh hơn dân nông thôn."
+        },
+        {
+          "key": "D",
+          "text": "Dân thành thị và nông thôn đều giảm."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Chọn C: Dân thành thị tăng ~47,4% (26460,5 → 39007,3), nhanh hơn dân nông thôn tăng ~2,9% (60606,8 → 62336,5).\n• Loại A: Ngược với số liệu tính toán.\n• Loại B, D: Sai vì cả dân thành thị lẫn dân nông thôn đều tăng.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b9_p1_c10",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "SINGLE_CHOICE",
+      "content": "Theo bảng số liệu, nhận xét nào đúng về tỉ lệ dân thành thị của nước ta giai đoạn 2018 - 2024?\n\n| Năm (nghìn người) | 2018 | 2019 | 2020 | 2024 |\n| --- | --- | --- | --- | --- |\n| Tổng số dân | 95385,2 | 96484,0 | 97582,7 | 101343,8 |\n| Số dân thành thị | 32636,9 | 33816,6 | 35867,2 | 39007,3 |",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng liên tục."
+        },
+        {
+          "key": "B",
+          "text": "Giảm liên tục."
+        },
+        {
+          "key": "C",
+          "text": "Tăng không liên tục."
+        },
+        {
+          "key": "D",
+          "text": "Giảm không liên tục."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Tỉ lệ dân thành thị tăng liên tục qua các năm: 2018 (34,2%) → 2019 (35,0%) → 2020 (36,8%) → 2024 (38,5%).\n• Loại B, C, D: Không khớp với xu hướng tăng đều liên tục trên.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b9_p1_c11",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "SINGLE_CHOICE",
+      "content": "Để thể hiện tốc độ tăng trưởng số dân thành thị của nước ta giai đoạn 2018 - 2024 (2018: 32636,9; 2019: 33816,6; 2020: 35867,2; 2024: 39007,3 nghìn người), biểu đồ nào thích hợp nhất?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tròn."
+        },
+        {
+          "key": "B",
+          "text": "Miền."
+        },
+        {
+          "key": "C",
+          "text": "Kết hợp."
+        },
+        {
+          "key": "D",
+          "text": "Đường."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "**Đáp án: D.** • Chọn D: Thể hiện tốc độ tăng trưởng qua nhiều mốc năm (2018–2024) thích hợp nhất là biểu đồ đường.\n• Loại A, B: Tròn và miền dùng cho cơ cấu (%).\n• Loại C: Kết hợp dùng khi có 2 đối tượng khác đơn vị tính.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b9_p2_c1-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nĐô thị hóa là động lực phát triển kinh tế của cả nước và các địa phương. Năm 2024, mặc dù chỉ chiếm 38,4% số lao động đang làm việc nhưng đô thị đóng góp tới 70% GDP...\n\n**Ý a) Khu vực đô thị đóng góp phần lớn vào tổng sản phẩm trong nước (GDP) của Việt Nam hiện nay.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đóng góp tới 70% GDP.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b9_p2_c1-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nĐô thị hóa là động lực phát triển kinh tế của cả nước và các địa phương. Năm 2024, mặc dù chỉ chiếm 38,4% số lao động đang làm việc nhưng đô thị đóng góp tới 70% GDP...\n\n**Ý b) Đô thị hóa góp phần quan trọng vào việc làm thay đổi cơ cấu lao động theo ngành kinh tế.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Kéo theo chuyển dịch từ nông nghiệp sang CN và dịch vụ.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b9_p2_c1-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nĐô thị hóa là động lực phát triển kinh tế của cả nước và các địa phương. Năm 2024, mặc dù chỉ chiếm 38,4% số lao động đang làm việc nhưng đô thị đóng góp tới 70% GDP...\n\n**Ý c) Năng suất lao động tại khu vực đô thị thường cao hơn khu vực nông thôn do áp dụng tiến bộ kĩ thuật.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng thực tiễn phát triển.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b9_p2_c1-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nĐô thị hóa là động lực phát triển kinh tế của cả nước và các địa phương. Năm 2024, mặc dù chỉ chiếm 38,4% số lao động đang làm việc nhưng đô thị đóng góp tới 70% GDP...\n\n**Ý d) Đô thị hóa nông thôn giúp lan tỏa lối sống thành thị, làm thay đổi bộ mặt văn hóa - xã hội ở các vùng quê.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Phù hợp đặc điểm đô thị hóa.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b9_p2_c2-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nĐô thị hóa nếu diễn ra tự phát, không có quy hoạch hoặc không theo quy hoạch gây quá tải cơ sở hạ tầng, gây sức ép việc làm, y tế, giáo dục; nảy sinh vấn đề an ninh xã hội và ô nhiễm môi trường...\n\n**Ý a) Ô nhiễm môi trường là một trong những thách thức lớn đối với quá trình đô thị hóa tự phát.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Nêu trực tiếp trong thông tin.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b9_p2_c2-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nĐô thị hóa nếu diễn ra tự phát, không có quy hoạch hoặc không theo quy hoạch gây quá tải cơ sở hạ tầng, gây sức ép việc làm, y tế, giáo dục; nảy sinh vấn đề an ninh xã hội và ô nhiễm môi trường...\n\n**Ý b) Tình trạng quá tải hạ tầng đô thị xảy ra khi tốc độ mở rộng không gian đô thị chậm hơn tốc độ gia tăng dân số.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Dân tập trung quá đông vượt sức chứa hạ tầng.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b9_p2_c2-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nĐô thị hóa nếu diễn ra tự phát, không có quy hoạch hoặc không theo quy hoạch gây quá tải cơ sở hạ tầng, gây sức ép việc làm, y tế, giáo dục; nảy sinh vấn đề an ninh xã hội và ô nhiễm môi trường...\n\n**Ý c) Đô thị hóa tự phát làm gia tăng tỉ lệ thiếu việc làm và các tệ nạn xã hội tại khu vực thành thị.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Gây sức ép việc làm và an ninh xã hội.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b9_p2_c2-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nĐô thị hóa nếu diễn ra tự phát, không có quy hoạch hoặc không theo quy hoạch gây quá tải cơ sở hạ tầng, gây sức ép việc làm, y tế, giáo dục; nảy sinh vấn đề an ninh xã hội và ô nhiễm môi trường...\n\n**Ý d) Quy hoạch đô thị đồng bộ và hiện đại là giải pháp cốt lõi để hạn chế những ảnh hưởng tiêu cực của đô thị hóa.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng định hướng phát triển bền vững.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b9_p2_c3-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nThế kỉ III trước công nguyên, nước ta hình thành đô thị đầu tiên là Thành Cổ Loa với chức năng hành chính... Từ khi bắt đầu công cuộc Đổi mới (1986), đô thị hóa diễn ra nhanh hơn.\n\n**Ý a) Quá trình đô thị hóa ở nước ta diễn ra từ lâu đời, tuy nhiên trước thời kì Đổi mới đô thị hóa chậm, trình độ thấp.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng với nội dung đoạn thông tin.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b9_p2_c3-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nThế kỉ III trước công nguyên, nước ta hình thành đô thị đầu tiên là Thành Cổ Loa với chức năng hành chính... Từ khi bắt đầu công cuộc Đổi mới (1986), đô thị hóa diễn ra nhanh hơn.\n\n**Ý b) Biểu hiện của quá trình đô thị hóa là tỉ lệ dân thành thị tăng, qui mô đô thị mở rộng, phổ biến lối sống thành thị.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng ba biểu hiện cơ bản.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b9_p2_c3-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nThế kỉ III trước công nguyên, nước ta hình thành đô thị đầu tiên là Thành Cổ Loa với chức năng hành chính... Từ khi bắt đầu công cuộc Đổi mới (1986), đô thị hóa diễn ra nhanh hơn.\n\n**Ý c) Quá trình đô thị hóa hiện nay diễn ra nhanh hơn chủ yếu do việc tăng lên nhanh chóng của dân cư các đô thị.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Chủ yếu do công nghiệp hóa, hiện đại hóa và phát triển kinh tế.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b9_p2_c3-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nThế kỉ III trước công nguyên, nước ta hình thành đô thị đầu tiên là Thành Cổ Loa với chức năng hành chính... Từ khi bắt đầu công cuộc Đổi mới (1986), đô thị hóa diễn ra nhanh hơn.\n\n**Ý d) Chức năng của các đô thị nước ta hiện nay chủ yếu là hành chính, nơi đặt các cơ quan hành chính của tỉnh, thành phố.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Chức năng đô thị hiện nay rất đa dạng (kinh tế, văn hóa, khoa học - công nghệ, hành chính...).",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b9_p2_c4-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nTrải qua thời gian dài... Từ khi bắt đầu công cuộc Đổi mới (năm 1986), đô thị hóa diễn ra nhanh hơn. Năm 2024, tỉ lệ dân thành thị của nước ta đạt 38,5% và việc quy hoạch đô thị được cải thiện.\n\n**Ý a) Tính đến năm 2024, tỉ lệ dân thành thị ở nước ta đã vượt ngưỡng 50% tổng số dân.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Năm 2024 đạt 38,5% (< 50%).",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b9_p2_c4-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nTrải qua thời gian dài... Từ khi bắt đầu công cuộc Đổi mới (năm 1986), đô thị hóa diễn ra nhanh hơn. Năm 2024, tỉ lệ dân thành thị của nước ta đạt 38,5% và việc quy hoạch đô thị được cải thiện.\n\n**Ý b) Công cuộc Đổi mới là cột mốc quan trọng thúc đẩy tốc độ đô thị hóa tại Việt Nam.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Từ 1986 đô thị hóa diễn ra nhanh hơn.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b9_p2_c4-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nTrải qua thời gian dài... Từ khi bắt đầu công cuộc Đổi mới (năm 1986), đô thị hóa diễn ra nhanh hơn. Năm 2024, tỉ lệ dân thành thị của nước ta đạt 38,5% và việc quy hoạch đô thị được cải thiện.\n\n**Ý c) Đô thị hóa ở nước ta hiện nay diễn ra gắn liền với quá trình công nghiệp hóa và hiện đại hóa.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng xu hướng.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b9_p2_c4-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nTrải qua thời gian dài... Từ khi bắt đầu công cuộc Đổi mới (năm 1986), đô thị hóa diễn ra nhanh hơn. Năm 2024, tỉ lệ dân thành thị của nước ta đạt 38,5% và việc quy hoạch đô thị được cải thiện.\n\n**Ý d) Tỉ lệ dân thành thị nước ta còn thấp so với mức trung bình thế giới cho thấy dư địa phát triển kinh tế đô thị còn rất lớn.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Phù hợp thực tế.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b9_p2_c5-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNăm 2024, tỉ lệ dân thành thị của TP.HCM là 78,1%, Hà Nội 49,1%, Quảng Ninh 69,0%. Vùng Đông Nam Bộ cao nhất cả nước (62,8%), vùng Trung du và miền núi phía Bắc chỉ đạt 23,9%.\n\n**Ý a) Đông Nam Bộ là vùng có tỉ lệ dân thành thị cao nhất trong các vùng kinh tế - xã hội ở nước ta.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đạt 62,8%, cao nhất cả nước.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b9_p2_c5-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNăm 2024, tỉ lệ dân thành thị của TP.HCM là 78,1%, Hà Nội 49,1%, Quảng Ninh 69,0%. Vùng Đông Nam Bộ cao nhất cả nước (62,8%), vùng Trung du và miền núi phía Bắc chỉ đạt 23,9%.\n\n**Ý b) Sự chênh lệch về tỉ lệ dân thành thị giữa các vùng phản ánh sự khác biệt về trình độ phát triển kinh tế.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng bản chất.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b9_p2_c5-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNăm 2024, tỉ lệ dân thành thị của TP.HCM là 78,1%, Hà Nội 49,1%, Quảng Ninh 69,0%. Vùng Đông Nam Bộ cao nhất cả nước (62,8%), vùng Trung du và miền núi phía Bắc chỉ đạt 23,9%.\n\n**Ý c) Tỉ lệ dân thành thị cao tại các thành phố lớn tạo điều kiện thuận lợi để thu hút đầu tư nước ngoài.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Tạo thị trường và lao động lớn.",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b9_p2_c5-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nNăm 2024, tỉ lệ dân thành thị của TP.HCM là 78,1%, Hà Nội 49,1%, Quảng Ninh 69,0%. Vùng Đông Nam Bộ cao nhất cả nước (62,8%), vùng Trung du và miền núi phía Bắc chỉ đạt 23,9%.\n\n**Ý d) Việc đẩy mạnh đô thị hóa tại vùng Trung du và miền núi phía Bắc là nhân tố quyết định để thu hẹp khoảng cách giàu nghèo.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Không phải nhân tố quyết định duy nhất; cần phát triển đồng bộ kinh tế - xã hội, hạ tầng, giáo dục...",
+      "difficulty": "MEDIUM",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b9_p3_c1",
+      "partName": "Phần III. Trả lời ngắn",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "FILL_IN",
+      "content": "Năm 2024, số dân nước ta là 101,3 triệu người, số dân thành thị là 39,0 triệu người. Tỉ lệ dân thành thị nước ta là bao nhiêu % (làm tròn đến một chữ số thập phân)?",
+      "options": [],
+      "correctAnswer": [
+        "38,5",
+        "38.5",
+        "38,5%",
+        "38,5 %",
+        "38.5%",
+        "38.5 %"
+      ],
+      "explanation": "**Đáp án: 38,5 %.**\n\nCông thức: Tỉ lệ dân thành thị (%) = (Số dân thành thị / Tổng số dân) × 100%\nThay số: (39,0 / 101,3) × 100% ≈ 38,499%\nLàm tròn 1 chữ số thập phân: 38,5%.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "trả lời ngắn"
+      ]
+    },
+    {
+      "id": "ck1-b9_p3_c2",
+      "partName": "Phần III. Trả lời ngắn",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "FILL_IN",
+      "content": "Năm 2024, số dân nước ta là 101,3 triệu người, tỉ lệ dân thành thị là 38,5%. Số dân nông thôn nước ta năm 2024 là bao nhiêu triệu người (làm tròn đến một chữ số thập phân)?",
+      "options": [],
+      "correctAnswer": [
+        "62,3",
+        "62.3",
+        "62,3triệu người",
+        "62,3 triệu người",
+        "62.3triệu người",
+        "62.3 triệu người"
+      ],
+      "explanation": "**Đáp án: 62,3 triệu người.**\n\nCông thức:\n• Tỉ lệ dân nông thôn (%) = 100% − Tỉ lệ dân thành thị (%)\n• Số dân nông thôn = Tổng số dân × (Tỉ lệ dân nông thôn / 100)\nThay số: 101,3 × (100% − 38,5%) = 101,3 × 0,615 = 62,2995\nLàm tròn 1 chữ số thập phân: 62,3 triệu người.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "trả lời ngắn"
+      ]
+    },
+    {
+      "id": "ck1-b9_p3_c3",
+      "partName": "Phần III. Trả lời ngắn",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "FILL_IN",
+      "content": "Năm 2024, số dân nước ta là 101,3 triệu người, tỉ lệ dân nông thôn là 61,5%. Số dân nông thôn nhiều hơn số dân thành thị bao nhiêu triệu người (làm tròn đến một chữ số thập phân)?",
+      "options": [],
+      "correctAnswer": [
+        "23,3",
+        "23.3",
+        "23,3triệu người",
+        "23,3 triệu người",
+        "23.3triệu người",
+        "23.3 triệu người"
+      ],
+      "explanation": "**Đáp án: 23,3 triệu người.**\n\nCông thức:\n• Tỉ lệ dân thành thị = 100% − Tỉ lệ dân nông thôn\n• Chênh lệch = Tổng số dân × (Tỉ lệ nông thôn − Tỉ lệ thành thị) / 100\nThay số: Tỉ lệ thành thị = 100% − 61,5% = 38,5%. Chênh lệch = 101,3 × (61,5% − 38,5%) = 101,3 × 0,23 = 23,299\nLàm tròn 1 chữ số thập phân: 23,3 triệu người.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "trả lời ngắn"
+      ]
+    },
+    {
+      "id": "ck1-b9_p3_c4",
+      "partName": "Phần III. Trả lời ngắn",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "FILL_IN",
+      "content": "Dân số thành thị 2010: 26460,5 và 2024: 39007,3; dân số nông thôn 2010: 60606,8 và 2024: 62336,5 (nghìn người). Tốc độ tăng trưởng dân thành thị năm 2024 so với 2010 cao hơn dân nông thôn bao nhiêu % (làm tròn đến một chữ số thập phân)?",
+      "options": [],
+      "correctAnswer": [
+        "44,6",
+        "44.6",
+        "44,6%",
+        "44,6 %",
+        "44.6%",
+        "44.6 %"
+      ],
+      "explanation": "**Đáp án: 44,6 %.**\n\nCông thức:\n• Tốc độ tăng trưởng (%) = (Năm 2024 / Năm 2010) × 100%\n• Chênh lệch = Tốc độ tăng trưởng thành thị − Tốc độ tăng trưởng nông thôn\nThay số:\n• Thành thị: (39007,3 / 26460,5) × 100% ≈ 147,42%\n• Nông thôn: (62336,5 / 60606,8) × 100% ≈ 102,85%\n• Chênh lệch: 147,42% − 102,85% = 44,57% ≈ 44,6%.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "trả lời ngắn"
+      ]
+    },
+    {
+      "id": "ck1-b9_p3_c5",
+      "partName": "Phần III. Trả lời ngắn",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "FILL_IN",
+      "content": "Năm 2024, tổng số dân là 101343,8 nghìn người, số dân thành thị là 39007,3 nghìn người. Tỉ trọng dân thành thị ít hơn tỉ trọng dân nông thôn bao nhiêu % (làm tròn đến hàng đơn vị)?",
+      "options": [],
+      "correctAnswer": [
+        "23",
+        "23%",
+        "23 %"
+      ],
+      "explanation": "**Đáp án: 23 %.**\n\nCông thức:\n• Tỉ trọng thành thị (%) = (Dân thành thị / Tổng số dân) × 100%\n• Tỉ trọng nông thôn (%) = 100% − Tỉ trọng thành thị (%)\n• Chênh lệch = Tỉ trọng nông thôn − Tỉ trọng thành thị\nThay số: Thành thị = (39007,3 / 101343,8) × 100% ≈ 38,49%; Nông thôn = 100% − 38,49% = 61,51%.\nChênh lệch: 61,51% − 38,49% = 23,02% ≈ 23%.",
+      "difficulty": "HARD",
+      "score": 0.27,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "trả lời ngắn"
+      ]
+    },
+    {
+      "id": "ck1-b9_p3_c6",
+      "partName": "Phần III. Trả lời ngắn",
+      "topic": "topic-dia-b09-do-thi-hoa",
+      "type": "FILL_IN",
+      "content": "Số dân thành thị năm 2018 là 32636,9 nghìn người và năm 2024 là 39007,3 nghìn người. Năm 2024 tăng thêm bao nhiêu % so với năm 2018 (làm tròn đến một chữ số thập phân)?",
+      "options": [],
+      "correctAnswer": [
+        "19,5",
+        "19.5",
+        "19,5%",
+        "19,5 %",
+        "19.5%",
+        "19.5 %"
+      ],
+      "explanation": "**Đáp án: 19,5 %.**\n\nCông thức: Phần trăm tăng thêm (%) = [(Năm 2024 − Năm 2018) / Năm 2018] × 100%\nThay số: [(39007,3 − 32636,9) / 32636,9] × 100% = (6370,4 / 32636,9) × 100% ≈ 19,52%\nLàm tròn 1 chữ số thập phân: 19,5%.",
+      "difficulty": "HARD",
+      "score": 0.28,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 9",
+        "trả lời ngắn"
+      ]
+    }
+  ]
+}

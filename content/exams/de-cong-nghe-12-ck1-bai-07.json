@@ -1,0 +1,1371 @@
+{
+  "id": "de-cong-nghe-12-ck1-bai-07",
+  "title": "Ôn tập cuối kì 1 Công nghệ 12 – Bài 7: Mạng điện hạ áp dùng trong sinh hoạt",
+  "slug": "de-cong-nghe-12-ck1-bai-07",
+  "description": "Bộ câu hỏi ôn tập cuối học kì 1 môn Công nghệ 12 – Điện – Điện tử (Bài 7: Mạng điện hạ áp dùng trong sinh hoạt). Gồm 40 câu hỏi luyện tập (các nhận định đúng – sai đã tách thành từng câu hai lựa chọn) kèm đáp án và giải thích.",
+  "subject": "cong-nghe",
+  "grade": 12,
+  "type": "TOPIC_TEST",
+  "durationMinutes": 45,
+  "totalScore": 10,
+  "examYear": 2026,
+  "examCode": "CN12-CK1-B07",
+  "isFree": true,
+  "isFeatured": false,
+  "publishedAt": "2026-12-19T08:00:00+07:00",
+  "updatedAt": "2026-12-19T08:00:00+07:00",
+  "questions": [
+    {
+      "id": "ck1-cn_p1_25",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "Mạng điện hạ áp dùng trong sinh hoạt thuộc bộ phận nào của hệ thống điện?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhà máy phát điện độc lập."
+        },
+        {
+          "key": "B",
+          "text": "Lưới điện truyền tải siêu cao áp."
+        },
+        {
+          "key": "C",
+          "text": "Lưới điện phân phối."
+        },
+        {
+          "key": "D",
+          "text": "Nguồn điện quốc gia."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng: C. Mạng phân phối đưa điện từ trạm đến người dùng.",
+      "difficulty": "EASY",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_26",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "Điểm cuối cấp điện của mạng hạ áp sinh hoạt là đâu?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trung tâm điều độ quốc gia."
+        },
+        {
+          "key": "B",
+          "text": "Đầu trục máy phát điện."
+        },
+        {
+          "key": "C",
+          "text": "Đầu vào turbine."
+        },
+        {
+          "key": "D",
+          "text": "Công tơ điện của hộ dùng điện."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng: D. Mạng ngoài nhà cung cấp đến công tơ hộ sử dụng.",
+      "difficulty": "EASY",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_27",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "Đặc điểm điển hình của phụ tải sinh hoạt là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tập trung thành một máy lớn duy nhất."
+        },
+        {
+          "key": "B",
+          "text": "Chỉ hoạt động bằng điện một chiều."
+        },
+        {
+          "key": "C",
+          "text": "Quy mô nhỏ và phân tán."
+        },
+        {
+          "key": "D",
+          "text": "Công suất mọi hộ bằng nhau."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng: C. Nhiều hộ phân bố trên khu vực dân cư.",
+      "difficulty": "EASY",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_28",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "Tần số danh định của mạng điện sinh hoạt đang xét là bao nhiêu?",
+      "options": [
+        {
+          "key": "A",
+          "text": "60 Hz."
+        },
+        {
+          "key": "B",
+          "text": "50 Hz."
+        },
+        {
+          "key": "C",
+          "text": "500 Hz."
+        },
+        {
+          "key": "D",
+          "text": "5 Hz."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng: B. Tần số lưới điện Việt Nam là 50 Hz.",
+      "difficulty": "EASY",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_29",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "Đầu ra trạm phân phối cấp khu dân cư trong SGK thường là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Một pha hai dây, 22 kV."
+        },
+        {
+          "key": "B",
+          "text": "Một chiều hai dây, 220 V."
+        },
+        {
+          "key": "C",
+          "text": "Ba pha ba dây, 500 kV."
+        },
+        {
+          "key": "D",
+          "text": "Ba pha bốn dây, 380/220 V."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng: D. Trạm hạ trung áp xuống hệ ba pha có dây trung tính.",
+      "difficulty": "EASY",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_30",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "Đường trục từ tủ tổng tới tủ khu vực thường có cấu trúc nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ba pha bốn dây."
+        },
+        {
+          "key": "B",
+          "text": "Một chiều ba dây."
+        },
+        {
+          "key": "C",
+          "text": "Một pha một dây."
+        },
+        {
+          "key": "D",
+          "text": "Ba pha một dây."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng: A. Gồm ba dây pha và một dây trung tính.",
+      "difficulty": "EASY",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_31",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "Đường nhánh cấp cho phần lớn hộ gia đình là loại nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Một pha hai dây."
+        },
+        {
+          "key": "B",
+          "text": "Trung áp ba dây."
+        },
+        {
+          "key": "C",
+          "text": "Ba pha không trung tính cho mọi hộ."
+        },
+        {
+          "key": "D",
+          "text": "Một pha một dây."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng: A. Thường dùng một dây pha và một dây trung tính.",
+      "difficulty": "EASY",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_32",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "Tủ phân phối khu vực nhận điện từ đâu?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tủ phân phối tổng."
+        },
+        {
+          "key": "B",
+          "text": "Công tắc nhà dân bất kì."
+        },
+        {
+          "key": "C",
+          "text": "Dây nối đất ở trạm."
+        },
+        {
+          "key": "D",
+          "text": "Đầu ra một bóng đèn hộ dân."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng: A. Tủ khu vực nằm sau tủ tổng trong sơ đồ cấp điện.",
+      "difficulty": "EASY",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_33",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "Vì sao cần trạm biến áp trước khi cấp điện từ đường dây 22 kV cho khu dân cư?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Để đổi mọi tải thành tải ba pha."
+        },
+        {
+          "key": "B",
+          "text": "Để tăng tần số lên 220 Hz."
+        },
+        {
+          "key": "C",
+          "text": "Để hạ điện áp xuống mức phù hợp."
+        },
+        {
+          "key": "D",
+          "text": "Để làm số hộ sử dụng giảm xuống."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng: C. Điện trung áp không thể cấp trực tiếp cho thiết bị 220 V.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_34",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "Trên nguồn 380/220 V, hộ dùng điện một pha 220 V cần nhận điện giữa đâu?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hai dây trung tính cùng điểm."
+        },
+        {
+          "key": "B",
+          "text": "Một dây pha và dây trung tính."
+        },
+        {
+          "key": "C",
+          "text": "Hai dây pha."
+        },
+        {
+          "key": "D",
+          "text": "Dây pha và dây bảo vệ thay cho trung tính."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng: B. Điện áp pha–trung tính bằng 220 V.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_35",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "Nhiệm vụ của tủ phân phối tổng trong mạng sinh hoạt là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tạo điện năng cho khu dân cư."
+        },
+        {
+          "key": "B",
+          "text": "Phân phối điện đến các tủ khu vực và bảo vệ các nhánh."
+        },
+        {
+          "key": "C",
+          "text": "Chỉ đo nhiệt độ máy biến áp."
+        },
+        {
+          "key": "D",
+          "text": "Trực tiếp biến đổi 22 kV thành 220 V."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng: B. Tủ tổng đóng cắt, bảo vệ và phân phối; không phát điện.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_36",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "Tủ điện sinh hoạt cộng đồng có thể cấp cho tải nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hệ thống chiếu sáng công cộng và bơm nước chung."
+        },
+        {
+          "key": "B",
+          "text": "Chỉ các cuộn dây máy phát nguồn."
+        },
+        {
+          "key": "C",
+          "text": "Chỉ lò phản ứng hạt nhân."
+        },
+        {
+          "key": "D",
+          "text": "Chỉ đường dây truyền tải 500 kV."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng: A. Đây là các nhu cầu dùng điện chung của khu dân cư.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_37",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "Vì sao các đường rẽ nhánh cần phân bố phụ tải giữa các pha?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Để mọi hộ dùng điện áp dây 380 V."
+        },
+        {
+          "key": "B",
+          "text": "Để chuyển nguồn ba pha thành một chiều."
+        },
+        {
+          "key": "C",
+          "text": "Để không cần dây dẫn trung tính."
+        },
+        {
+          "key": "D",
+          "text": "Để hạn chế lệch tải giữa các pha."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng: D. Phân bố hợp lí giúp các pha được tải gần cân bằng.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_38",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "Tủ khu vực khác tủ điện nhánh trong nhà chủ yếu ở điểm nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tủ trong nhà không được có thiết bị bảo vệ."
+        },
+        {
+          "key": "B",
+          "text": "Tủ khu vực phân phối cho nhiều hộ; tủ trong nhà cấp các mạch của hộ."
+        },
+        {
+          "key": "C",
+          "text": "Tủ khu vực là nguồn phát, tủ trong nhà là máy biến áp."
+        },
+        {
+          "key": "D",
+          "text": "Tủ khu vực luôn dùng một chiều."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng: B. Phân biệt phạm vi cấp điện bên ngoài và bên trong hộ.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_39",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "Công suất tiêu thụ giữa các hộ khác nhau. Chia đều số hộ lên ba pha có chắc cân bằng tải không?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có, vì mỗi công tơ buộc dòng điện bằng nhau."
+        },
+        {
+          "key": "B",
+          "text": "Có, vì số dây cấp điện mỗi hộ như nhau."
+        },
+        {
+          "key": "C",
+          "text": "Không, còn phải xét công suất và thời điểm sử dụng."
+        },
+        {
+          "key": "D",
+          "text": "Có, vì điện áp giữa pha và trung tính bằng nhau."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng: C. Số hộ bằng nhau không đồng nghĩa công suất hoặc dòng bằng nhau.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_40",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "Aptomat trong tủ phân phối hạ áp thực hiện chức năng nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đóng cắt và bảo vệ quá tải, ngắn mạch."
+        },
+        {
+          "key": "B",
+          "text": "Tạo tần số điện lưới."
+        },
+        {
+          "key": "C",
+          "text": "Hạ điện áp trung áp xuống hạ áp."
+        },
+        {
+          "key": "D",
+          "text": "Chuyển hóa gió thành điện."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng: A. Bảo vệ và đóng cắt khác chức năng của trạm biến áp.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_41",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "Trong mạng khu dân cư, dây cáp có vai trò gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tự phát điện khi mất lưới."
+        },
+        {
+          "key": "B",
+          "text": "Ghi chỉ số điện năng từng hộ."
+        },
+        {
+          "key": "C",
+          "text": "Tự điều chỉnh điện áp thay biến áp."
+        },
+        {
+          "key": "D",
+          "text": "Kết nối các cấp tủ và đưa điện tới người dùng."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng: D. Cáp thực hiện chức năng dẫn điện.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_42",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "Hộ gia đình dùng thiết bị ba pha phù hợp có thể nhận kiểu cấp điện nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hai dây trung tính, không cần dây pha."
+        },
+        {
+          "key": "B",
+          "text": "Trực tiếp 22 kV cho đồ dùng 220 V."
+        },
+        {
+          "key": "C",
+          "text": "Chỉ một pha hai dây trong mọi trường hợp."
+        },
+        {
+          "key": "D",
+          "text": "Ba pha bốn dây khi được thiết kế phù hợp."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng: D. SGK nêu một số hộ được cấp ba pha bốn dây.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_43",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "Một khu có 12 hộ, giả sử mỗi hộ tiêu thụ cùng công suất và cùng thời điểm. Phân bố cân bằng là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A cấp 6 hộ, B cấp 3, C cấp 3."
+        },
+        {
+          "key": "B",
+          "text": "Mỗi pha cấp 4 hộ."
+        },
+        {
+          "key": "C",
+          "text": "Cấp cả 12 hộ vào A."
+        },
+        {
+          "key": "D",
+          "text": "A cấp 8 hộ, B cấp 2, C cấp 2."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng: B. Giả thiết các hộ bằng nhau nên chia đều 4 hộ/pha.",
+      "difficulty": "HARD",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_44",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "Công suất ba nhóm hộ đang là A 8 kW, B 6 kW, C 4 kW. Chuyển một hộ 2 kW từ pha nào sang pha nào để ba pha bằng nhau?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Từ B sang C."
+        },
+        {
+          "key": "B",
+          "text": "Từ A sang B."
+        },
+        {
+          "key": "C",
+          "text": "Từ A sang C."
+        },
+        {
+          "key": "D",
+          "text": "Từ C sang A."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng: C. Sau khi chuyển: A = B = C = 6 kW.",
+      "difficulty": "HARD",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_45",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "Hình 7A có nhánh K1, K2 độc lập. Mở riêng K1 trong khi tủ tổng và K2 vẫn đóng sẽ cho kết quả nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chỉ nhóm hộ sau K2 mất nguồn."
+        },
+        {
+          "key": "B",
+          "text": "Cả hai nhóm hộ đều mất nguồn."
+        },
+        {
+          "key": "C",
+          "text": "Chỉ nhóm hộ sau K1 mất nguồn."
+        },
+        {
+          "key": "D",
+          "text": "Điện áp tất cả hộ tăng lên 380 V."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng: C. Mở K1 chỉ cắt đường cấp của nhóm K1.",
+      "difficulty": "HARD",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_46",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "Một hộ mắc thiết bị định mức 220 V giữa hai dây pha của nguồn 380/220 V. Điện áp cấp cho thiết bị là bao nhiêu?",
+      "options": [
+        {
+          "key": "A",
+          "text": "110 V."
+        },
+        {
+          "key": "B",
+          "text": "220 V."
+        },
+        {
+          "key": "C",
+          "text": "0 V."
+        },
+        {
+          "key": "D",
+          "text": "380 V."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "Đáp án đúng: D. Hai dây pha có điện áp dây 380 V, cao hơn định mức thiết bị.",
+      "difficulty": "HARD",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_47",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "Theo giả thiết bài tập, điện áp 220 V được phép sai lệch ±5%. Khoảng điện áp tương ứng là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "209 đến 231 V."
+        },
+        {
+          "key": "B",
+          "text": "215 đến 225 V."
+        },
+        {
+          "key": "C",
+          "text": "220 đến 231 V."
+        },
+        {
+          "key": "D",
+          "text": "198 đến 242 V."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng: A. 5% × 220 = 11 V; khoảng cho phép là 209–231 V.",
+      "difficulty": "HARD",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p1_48",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "Khu dân cư bổ sung tải mới làm pha C cao hơn nhiều so với A và B. Đề xuất nào phù hợp trước khi mở rộng nguồn?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tháo dây trung tính để các pha tự cân bằng."
+        },
+        {
+          "key": "B",
+          "text": "Đánh giá lại phụ tải để phân pha hợp lí và kiểm tra khả năng cấp điện."
+        },
+        {
+          "key": "C",
+          "text": "Thay công tơ bằng công tắc."
+        },
+        {
+          "key": "D",
+          "text": "Ghép trực tiếp các dây pha với nhau."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng: B. Cần phân bố lại tải và kiểm tra dung lượng, không đấu chập các pha.",
+      "difficulty": "HARD",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_7-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nĐầu vào trạm 22 kV; đầu ra ba pha bốn dây 380/220 V; các nhánh có thiết bị đóng cắt riêng.\n\n**Ý a) Trạm phải hạ điện áp trước khi cấp mạng sinh hoạt.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đầu vào 22 kV, đầu ra hạ áp.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_7-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nĐầu vào trạm 22 kV; đầu ra ba pha bốn dây 380/220 V; các nhánh có thiết bị đóng cắt riêng.\n\n**Ý b) Đường trục từ tủ tổng đến các tủ khu vực chỉ cần một dây pha duy nhất.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Dùng ba pha bốn dây.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_7-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nĐầu vào trạm 22 kV; đầu ra ba pha bốn dây 380/220 V; các nhánh có thiết bị đóng cắt riêng.\n\n**Ý c) Đèn công cộng có thể tiếp tục sáng khi chỉ cắt nhánh K1.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Nhánh công cộng độc lập với K1.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_7-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nĐầu vào trạm 22 kV; đầu ra ba pha bốn dây 380/220 V; các nhánh có thiết bị đóng cắt riêng.\n\n**Ý d) Hộ một pha muốn nhận 220 V phải nối vào hai dây pha.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Phải nối pha–trung tính.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_8-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nBa pha có công suất đồng thời A 9 kW, B 6 kW, C 3 kW; một hộ ở pha A có công suất 3 kW có thể chuyển pha.\n\n**Ý a) Tải khu dân cư thường phân tán ở nhiều hộ.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Nhận định đúng theo lý thuyết/công thức SGK.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_8-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nBa pha có công suất đồng thời A 9 kW, B 6 kW, C 3 kW; một hộ ở pha A có công suất 3 kW có thể chuyển pha.\n\n**Ý b) Công suất tổng của ba nhóm là 18 kW.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** 9 + 6 + 3 = 18 kW.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_8-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nBa pha có công suất đồng thời A 9 kW, B 6 kW, C 3 kW; một hộ ở pha A có công suất 3 kW có thể chuyển pha.\n\n**Ý c) Chuyển hộ 3 kW từ A sang B làm ba pha cân bằng.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Khi đó A = 6, B = 9, C = 3 kW.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_8-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nBa pha có công suất đồng thời A 9 kW, B 6 kW, C 3 kW; một hộ ở pha A có công suất 3 kW có thể chuyển pha.\n\n**Ý d) Chuyển hộ đó từ A sang C làm công suất ba pha cùng bằng 6 kW.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** A giảm 3, C tăng 3, B giữ nguyên.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_9-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nHộ được cấp một pha hai dây từ nguồn 380/220 V, 50 Hz; quy ước sai lệch ±5% quanh 220 V.\n\n**Ý a) 380 V là điện áp danh định giữa L và N của hộ này.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** L–N nhận điện áp pha 220 V.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_9-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nHộ được cấp một pha hai dây từ nguồn 380/220 V, 50 Hz; quy ước sai lệch ±5% quanh 220 V.\n\n**Ý b) Chu kì của điện áp danh định bằng 0,02 s.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** T = 1 / 50 = 0,02 s.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_9-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nHộ được cấp một pha hai dây từ nguồn 380/220 V, 50 Hz; quy ước sai lệch ±5% quanh 220 V.\n\n**Ý c) Giá trị đo 230 V nằm trong khoảng đã quy ước.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Khoảng hợp lệ là 209–231 V.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_9-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nHộ được cấp một pha hai dây từ nguồn 380/220 V, 50 Hz; quy ước sai lệch ±5% quanh 220 V.\n\n**Ý d) Giá trị 208 V vẫn đạt vì chỉ thấp hơn 220 V một ít.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Sai lệch 12 V vượt giới hạn 11 V.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_10-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nKhu X có 15 hộ, mỗi hộ 1 kW đồng thời. Sau đó một hộ ở pha B lắp thêm tải 3 kW hoạt động đồng thời.\n\n**Ý a) Ban đầu chia 5 hộ mỗi pha cho công suất mỗi pha 15 kW.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Mỗi pha có 5 × 1 = 5 kW; 15 kW là toàn khu.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_10-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nKhu X có 15 hộ, mỗi hộ 1 kW đồng thời. Sau đó một hộ ở pha B lắp thêm tải 3 kW hoạt động đồng thời.\n\n**Ý b) Sau khi có tải mới, ba pha vẫn cân bằng vì số hộ không đổi.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Pha B tăng công suất dù số hộ giữ nguyên.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_10-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nKhu X có 15 hộ, mỗi hộ 1 kW đồng thời. Sau đó một hộ ở pha B lắp thêm tải 3 kW hoạt động đồng thời.\n\n**Ý c) Công suất toàn khu sau bổ sung vẫn là 15 kW.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Công suất mới là 18 kW.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-cn_p2_10-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-cn-12-bai-07",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nKhu X có 15 hộ, mỗi hộ 1 kW đồng thời. Sau đó một hộ ở pha B lắp thêm tải 3 kW hoạt động đồng thời.\n\n**Ý d) Muốn đánh giá cân bằng sau thay đổi cần xét công suất thực tế từng pha.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Nhận định đúng theo lý thuyết/công thức SGK.",
+      "difficulty": "MEDIUM",
+      "score": 0.25,
+      "tags": [
+        "công nghệ 12",
+        "cuối kì 1",
+        "bài 7",
+        "đúng – sai"
+      ]
+    }
+  ]
+}

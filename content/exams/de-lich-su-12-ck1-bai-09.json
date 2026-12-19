@@ -1,0 +1,685 @@
+{
+  "id": "de-lich-su-12-ck1-bai-09",
+  "title": "Ôn tập cuối kì 1 Lịch sử 12 – Bài 9: Bảo vệ Tổ quốc từ sau tháng 4 – 1975",
+  "slug": "de-lich-su-12-ck1-bai-09",
+  "description": "Ngân hàng ôn tập cuối học kì 1 môn Lịch sử 12 (Bài 9) năm học 2026 – 2027. Gồm 18 câu hỏi luyện tập kèm giải thích (các đoạn tư liệu đúng – sai đã được tách thành từng câu hai lựa chọn).",
+  "subject": "lich-su",
+  "grade": 12,
+  "type": "TOPIC_TEST",
+  "durationMinutes": 25,
+  "totalScore": 10,
+  "examYear": 2026,
+  "examCode": "SU12-CK1-B09",
+  "isFree": true,
+  "isFeatured": false,
+  "publishedAt": "2026-12-19T08:00:00+07:00",
+  "updatedAt": "2026-12-19T08:00:00+07:00",
+  "questions": [
+    {
+      "id": "ck1-su_p1_96",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-9",
+      "type": "SINGLE_CHOICE",
+      "content": "Cuối năm 1978, Pôn Pốt đã huy động nhiều sư đoàn bộ binh",
+      "options": [
+        {
+          "key": "A",
+          "text": "tiến đánh Tây Ninh, mở đường tiến sâu vào lãnh thổ Việt Nam."
+        },
+        {
+          "key": "B",
+          "text": "tiến đánh Tây Nguyên, mở đường tiến sâu vào lãnh thổ Việt Nam."
+        },
+        {
+          "key": "C",
+          "text": "đánh chiếm đảo Phú Quốc, đảo Hòn Mê thuộc lãnh thổ Việt Nam."
+        },
+        {
+          "key": "D",
+          "text": "đánh chiếm đảo Thổ Chu và khu vực Đông Nam Bộ Việt Nam."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: A. tiến đánh Tây Ninh, mở đường tiến sâu vào lãnh thổ Việt Nam.",
+      "difficulty": "MEDIUM",
+      "score": 0.55,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_97",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-9",
+      "type": "SINGLE_CHOICE",
+      "content": "Nội dung nào sau đây không phản ánh đúng về cuộc chiến tranh bảo vệ biên giới phía Bắc (1979 - 1989)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nhiều trận chiến đã diễn ra quyết liệt ở Cao Bằng, Lạng Sơn, Lào Cai,..."
+        },
+        {
+          "key": "B",
+          "text": "Toàn bộ lực lượng quân đội chính quy được huy động lên biên giới."
+        },
+        {
+          "key": "C",
+          "text": "Dư luận trong nước phản đối mạnh mẽ hành động xâm lược của Trung Quốc."
+        },
+        {
+          "key": "D",
+          "text": "Quân dân sáu tỉnh biên giới phía Bắc đã đứng lên chiến đấu."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: B. Toàn bộ lực lượng quân đội chính quy được huy động lên biên giới.",
+      "difficulty": "MEDIUM",
+      "score": 0.55,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_98",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-9",
+      "type": "SINGLE_CHOICE",
+      "content": "Trong quá trình bảo vệ chủ quyền quốc gia ở Biển Đông, Việt Nam đã luôn kiên định con đường",
+      "options": [
+        {
+          "key": "A",
+          "text": "bảo vệ vững chắc chủ quyền và lợi ích khu vực."
+        },
+        {
+          "key": "B",
+          "text": "đấu tranh bằng mọi biện pháp, không đàm phán."
+        },
+        {
+          "key": "C",
+          "text": "đấu tranh bằng các biện pháp phù hợp với luật pháp quốc tế."
+        },
+        {
+          "key": "D",
+          "text": "bảo vệ hòa bình, phù hợp với luật pháp khu vực và quốc tế."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: C. đấu tranh bằng các biện pháp phù hợp với luật pháp quốc tế.",
+      "difficulty": "MEDIUM",
+      "score": 0.55,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_99",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-9",
+      "type": "SINGLE_CHOICE",
+      "content": "Nội dung nào sau đây là ý nghĩa lịch sử của cuộc đấu tranh bảo vệ Tổ quốc từ sau tháng 4-1975 đến nay?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tạo điều kiện thuận lợi mở đầu công cuộc xây dựng chủ nghĩa xã hội ở Đông Nam Á."
+        },
+        {
+          "key": "B",
+          "text": "Bảo vệ vững chắc độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ quốc gia."
+        },
+        {
+          "key": "C",
+          "text": "Góp phần bảo vệ hòa bình của tổ chức ASEAN và Cộng đồng ASEAN."
+        },
+        {
+          "key": "D",
+          "text": "Thể hiện tinh thần đoàn kết chiến đấu của các nước Đông Dương."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: B. Bảo vệ vững chắc độc lập, chủ quyền, thống nhất và toàn vẹn lãnh thổ quốc gia.",
+      "difficulty": "MEDIUM",
+      "score": 0.55,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_100",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-9",
+      "type": "SINGLE_CHOICE",
+      "content": "Địa bàn nào sau đây là mục tiêu tấn công quy mô lớn của lực lượng Pôn Pốt năm 1978?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gia Lai."
+        },
+        {
+          "key": "B",
+          "text": "Kon Tum."
+        },
+        {
+          "key": "C",
+          "text": "Tây Ninh."
+        },
+        {
+          "key": "D",
+          "text": "Bình Phước."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: C. Tây Ninh.",
+      "difficulty": "MEDIUM",
+      "score": 0.55,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_101",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-9",
+      "type": "SINGLE_CHOICE",
+      "content": "Trong việc tiến công truy kích quân đội Khơ-me Đỏ đến Thủ đô Phnôm Pênh (Cam-pu-chia), quân dân Việt Nam đã thực hiện",
+      "options": [
+        {
+          "key": "A",
+          "text": "chủ trương đánh chắc, tiến chắc."
+        },
+        {
+          "key": "B",
+          "text": "quyền tự vệ chính đáng."
+        },
+        {
+          "key": "C",
+          "text": "chủ trương đánh điểm, diệt viện."
+        },
+        {
+          "key": "D",
+          "text": "quyền phòng thủ trên biển."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: B. quyền tự vệ chính đáng.",
+      "difficulty": "MEDIUM",
+      "score": 0.55,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_102",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-9",
+      "type": "SINGLE_CHOICE",
+      "content": "Sau năm 1975, nước Cộng hòa xã hội chủ nghĩa Việt Nam quản lí toàn bộ lãnh thổ đất nước, trong đó bao gồm",
+      "options": [
+        {
+          "key": "A",
+          "text": "tất cả các đảo trên vùng Biển Đông."
+        },
+        {
+          "key": "B",
+          "text": "tất cả các đảo và quần đảo thuộc vịnh Thái Lan."
+        },
+        {
+          "key": "C",
+          "text": "quần đảo Hoàng Sa và Trường Sa."
+        },
+        {
+          "key": "D",
+          "text": "các đặc khu kinh tế trên bán đảo Đông Dương."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: C. quần đảo Hoàng Sa và Trường Sa.",
+      "difficulty": "MEDIUM",
+      "score": 0.55,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_103",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-9",
+      "type": "SINGLE_CHOICE",
+      "content": "Cuộc đấu tranh bảo vệ Tổ quốc của nhân dân Việt Nam (từ sau tháng 4-1975 đến cuối những năm 80 của thế kỉ XX) có ý nghĩa nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Góp phần bảo vệ hòa bình, ổn định ở khu vực và thế giới."
+        },
+        {
+          "key": "B",
+          "text": "Góp phần vào việc thiết lập một trật tự thế giới mới."
+        },
+        {
+          "key": "C",
+          "text": "Góp phần vào quá trình giải trừ chủ nghĩa thực dân ở châu Á."
+        },
+        {
+          "key": "D",
+          "text": "Chấm dứt được âm mưu chống phá của các thế lực thù địch."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: A. Góp phần bảo vệ hòa bình, ổn định ở khu vực và thế giới.",
+      "difficulty": "MEDIUM",
+      "score": 0.55,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_104",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-9",
+      "type": "SINGLE_CHOICE",
+      "content": "Hành động nào của Trung Quốc đối với Việt Nam trong nửa sau những năm 70 của thế kỷ XX là biểu hiện cho quan hệ căng thẳng giữa hai nước?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cấm vận về kinh tế, cô lập về chính trị."
+        },
+        {
+          "key": "B",
+          "text": "Cắt giảm viện trợ, rút chuyên gia về nước."
+        },
+        {
+          "key": "C",
+          "text": "Ngăn cản Việt Nam gia nhập Liên hợp quốc."
+        },
+        {
+          "key": "D",
+          "text": "Công nhận và ủng hộ Chính quyền Sài Gòn."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: B. Cắt giảm viện trợ, rút chuyên gia về nước.",
+      "difficulty": "MEDIUM",
+      "score": 0.56,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_105",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-9",
+      "type": "SINGLE_CHOICE",
+      "content": "Trong cuộc kháng chiến bảo vệ Tổ quốc từ năm 1945 đến nay, nghệ thuật quân sự nổi bật của Việt Nam là gì?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tiến hành chiến tranh nhân dân."
+        },
+        {
+          "key": "B",
+          "text": "Kết hợp đánh nhanh với đánh lâu dài."
+        },
+        {
+          "key": "C",
+          "text": "Tiến hành chiến tranh du kích là chủ yếu."
+        },
+        {
+          "key": "D",
+          "text": "Đấu tranh vũ trang với khởi nghĩa từng phần."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: A. Tiến hành chiến tranh nhân dân.",
+      "difficulty": "MEDIUM",
+      "score": 0.56,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_106",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-9",
+      "type": "SINGLE_CHOICE",
+      "content": "Trước cuộc tấn công của lực lượng Pôn Pốt, Đảng và Nhà nước Việt Nam thực hiện chủ trương chủ yếu nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đàm phán, thương lượng để giải quyết hoà bình."
+        },
+        {
+          "key": "B",
+          "text": "Đóng cửa biên giới, không liên lạc với Campuchia."
+        },
+        {
+          "key": "C",
+          "text": "Kiên quyết đấu tranh chống lại hành động xâm lược."
+        },
+        {
+          "key": "D",
+          "text": "Tố cáo tội ác của lực lượng Pôn Pốt lên Toà án quốc tế."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: C. Kiên quyết đấu tranh chống lại hành động xâm lược.",
+      "difficulty": "MEDIUM",
+      "score": 0.56,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_107",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-9",
+      "type": "SINGLE_CHOICE",
+      "content": "Nguyên nhân khách quan dẫn đến sự sụp đổ của Tập đoàn Pôn Pốt ở Campuchia?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thiếu sự giúp đỡ đắc lực và kịp thời của Trung Quốc."
+        },
+        {
+          "key": "B",
+          "text": "Sự đoàn kết chiến đấu của quân dân Việt Nam - Campuchia."
+        },
+        {
+          "key": "C",
+          "text": "Sự lên án của Liên hợp quốc và lực lượng hoà bình quốc tế."
+        },
+        {
+          "key": "D",
+          "text": "Những biện pháp mạnh của lực lượng giữ gìn hoà bình thế giới."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: B. Sự đoàn kết chiến đấu của quân dân Việt Nam - Campuchia.",
+      "difficulty": "MEDIUM",
+      "score": 0.56,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_108",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-9",
+      "type": "SINGLE_CHOICE",
+      "content": "Cuộc đấu tranh bảo vệ biên giới Tây Nam của Việt Nam từ năm (1975-1979) đã",
+      "options": [
+        {
+          "key": "A",
+          "text": "cứu dân tộc Campuchia thoát khỏi họa diệt vong của chính quyền quân chủ."
+        },
+        {
+          "key": "B",
+          "text": "đáp ứng lời kêu gọi của Liên hợp quốc và lực lượng cách mạng Campuchia."
+        },
+        {
+          "key": "C",
+          "text": "vạch trần bản chất phản động, hiếu chiến của chính quyền Pôn Pốt - Iêng Xari."
+        },
+        {
+          "key": "D",
+          "text": "cảnh báo cho nhân loại cảnh giác trước nguy cơ của Chiến tranh thế giới thứ ba."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: C. vạch trần bản chất phản động, hiếu chiến của chính quyền Pôn Pốt - Iêng Xari.",
+      "difficulty": "MEDIUM",
+      "score": 0.56,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_109",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-9",
+      "type": "SINGLE_CHOICE",
+      "content": "Việt Nam đã triển khai hoạt động nào trên lĩnh vực kinh tế - xã hội nhằm thực thi chủ quyền đối với quần đảo Hoàng Sa và quần đảo Trường Sa?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trưng bày bản trích và châu bản triều Nguyễn."
+        },
+        {
+          "key": "B",
+          "text": "Đưa người dân ra đảo sinh sống và lập nghiệp."
+        },
+        {
+          "key": "C",
+          "text": "Tăng cường tuần tra, bảo đảm an toàn biển, đảo."
+        },
+        {
+          "key": "D",
+          "text": "Thành lập các trung tâm cứu hộ vùng nội thuỷ."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: B. Đưa người dân ra đảo sinh sống và lập nghiệp.",
+      "difficulty": "MEDIUM",
+      "score": 0.56,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_110",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-9",
+      "type": "SINGLE_CHOICE",
+      "content": "Nội dung nào sau đây phản ánh đúng bối cảnh trong nước thuận lợi để tiến hành các cuộc đấu tranh bảo vệ Tổ quốc ở Việt Nam từ sau tháng 4/1975?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đất nước đã hoàn thành công nghiệp hóa hiện đại hóa."
+        },
+        {
+          "key": "B",
+          "text": "Đất nước đã đặt quan hệ ngoại giao với tất cả các nước."
+        },
+        {
+          "key": "C",
+          "text": "Đất nước chuyển sang giai đoạn độc lập và thống nhất."
+        },
+        {
+          "key": "D",
+          "text": "Xu thế hòa hoãn Đông - Tây tiếp tục diễn ra mạnh mẽ."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: C. Đất nước chuyển sang giai đoạn độc lập và thống nhất.",
+      "difficulty": "MEDIUM",
+      "score": 0.56,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_111",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-9",
+      "type": "SINGLE_CHOICE",
+      "content": "Một trong những hoạt động đối ngoại của Việt Nam đối với Trung Quốc trong giai đoạn 1975-1985 là",
+      "options": [
+        {
+          "key": "A",
+          "text": "đàm phán giải quyết vấn đề xung đột biên giới."
+        },
+        {
+          "key": "B",
+          "text": "hội nghị thượng đỉnh bàn về vấn đề của ASEAN."
+        },
+        {
+          "key": "C",
+          "text": "đàm phán về việc khai thác chung nguồn khí đốt."
+        },
+        {
+          "key": "D",
+          "text": "thương lượng để Trung Quốc tăng cường viện trợ."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: A. đàm phán giải quyết vấn đề xung đột biên giới.",
+      "difficulty": "MEDIUM",
+      "score": 0.56,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_112",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-9",
+      "type": "SINGLE_CHOICE",
+      "content": "Chiến tranh bảo vệ Tổ quốc của ta từ sau tháng 4 năm 1975 đến nay là cuộc chiến tranh chính nghĩa. Tính chất chính nghĩa của cuộc chiến tranh được thể hiện chủ yếu thông qua",
+      "options": [
+        {
+          "key": "A",
+          "text": "hình thức chiến tranh."
+        },
+        {
+          "key": "B",
+          "text": "lực lượng tham gia."
+        },
+        {
+          "key": "C",
+          "text": "mục đích chiến tranh."
+        },
+        {
+          "key": "D",
+          "text": "thành phần lãnh đạo."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: C. mục đích chiến tranh.",
+      "difficulty": "MEDIUM",
+      "score": 0.56,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-su_p1_113",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-su-bai-9",
+      "type": "SINGLE_CHOICE",
+      "content": "Trong công cuộc kháng chiến bảo vệ Tổ quốc từ năm 1945 đến nay, kết hợp sức mạnh dân tộc với sức mạnh thời đại là",
+      "options": [
+        {
+          "key": "A",
+          "text": "nhân tố quyết định."
+        },
+        {
+          "key": "B",
+          "text": "nhân tố tác động."
+        },
+        {
+          "key": "C",
+          "text": "nhân tố quan trọng."
+        },
+        {
+          "key": "D",
+          "text": "yếu tố góp phần."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "Đáp án đúng theo đề cương gốc: C. nhân tố quan trọng.",
+      "difficulty": "MEDIUM",
+      "score": 0.56,
+      "tags": [
+        "lịch sử 12",
+        "cuối kì 1",
+        "bài 9",
+        "trắc nghiệm"
+      ]
+    }
+  ]
+}

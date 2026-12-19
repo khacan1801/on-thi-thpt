@@ -1477,6 +1477,50 @@
           "order": 5
         }
       ]
+    },
+    {
+      "id": "cong-nghe",
+      "name": "Công nghệ",
+      "slug": "cong-nghe",
+      "description": "Ôn tập Công nghệ 12 – Công nghệ Điện – Điện tử cuối học kì 1: mạch điện xoay chiều ba pha, mạng điện hạ áp sinh hoạt, hệ thống điện gia đình, thiết bị điện và an toàn điện.",
+      "order": 11,
+      "topics": [
+        {
+          "id": "topic-cn-12-bai-03",
+          "name": "Bài 3. Mạch điện xoay chiều ba pha",
+          "slug": "bai-03-mach-dien-xoay-chieu-ba-pha",
+          "description": "Khái niệm, cách nối hình sao, hình tam giác và công thức tính dòng điện, điện áp trong mạch điện xoay chiều ba pha.",
+          "order": 1
+        },
+        {
+          "id": "topic-cn-12-bai-07",
+          "name": "Bài 7. Mạng điện hạ áp dùng trong sinh hoạt",
+          "slug": "bai-07-mang-dien-ha-ap-sinh-hoat",
+          "description": "Cấu trúc, vai trò, thông số kĩ thuật của mạng điện hạ áp dùng trong sinh hoạt.",
+          "order": 2
+        },
+        {
+          "id": "topic-cn-12-bai-08",
+          "name": "Bài 8. Hệ thống điện trong gia đình",
+          "slug": "bai-08-he-thong-dien-trong-gia-dinh",
+          "description": "Cấu trúc, sơ đồ nguyên lí, sơ đồ lắp đặt và nhiệm vụ các thiết bị trong hệ thống điện gia đình.",
+          "order": 3
+        },
+        {
+          "id": "topic-cn-12-bai-09",
+          "name": "Bài 9. Thiết bị điện trong hệ thống điện gia đình",
+          "slug": "bai-09-thiet-bi-dien-gia-dinh",
+          "description": "Công tơ điện, aptomat, ổ cắm, công tắc, dây dẫn và cách chọn thông số kĩ thuật phù hợp.",
+          "order": 4
+        },
+        {
+          "id": "topic-cn-12-bai-11",
+          "name": "Bài 11. An toàn điện",
+          "slug": "bai-11-an-toan-dien",
+          "description": "Mục tiêu, nguy cơ tai nạn điện, biện pháp bảo vệ và quy tắc an toàn khi sử dụng, sửa chữa điện.",
+          "order": 5
+        }
+      ]
     }
   ]
 }

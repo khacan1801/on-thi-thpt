@@ -1,0 +1,1869 @@
+{
+  "id": "de-anh-12-ck1-test-3",
+  "title": "Ôn tập cuối kì 1 Tiếng Anh 12 – Test 3",
+  "slug": "de-anh-12-ck1-test-3",
+  "description": "Đề ôn tập cuối học kì 1 môn Tiếng Anh 12 (Test 3), gồm 50 câu hỏi trắc nghiệm bao quát phát âm, ngữ pháp, từ vựng, sắp xếp đoạn văn và đọc hiểu kèm giải thích. Lưu ý: một số câu đọc hiểu ở cuối đề chỉ có tóm tắt ngữ liệu trong tệp nguồn nên cần đối chiếu thêm bài đọc ở đề gốc nếu cần.",
+  "subject": "tieng-anh",
+  "grade": 12,
+  "type": "FULL_EXAM",
+  "durationMinutes": 50,
+  "totalScore": 10,
+  "examYear": 2026,
+  "examCode": "ANH12-CK1-T3",
+  "isFree": true,
+  "isFeatured": false,
+  "publishedAt": "2026-12-19T08:00:00+07:00",
+  "updatedAt": "2026-12-19T08:00:00+07:00",
+  "questions": [
+    {
+      "id": "ck1-en_t3_q1",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "Thanks to his _________ achievements in medicine, Louis Pasteur is admired all over the world.",
+      "options": [
+        {
+          "key": "A",
+          "text": "remark"
+        },
+        {
+          "key": "B",
+          "text": "remarkably"
+        },
+        {
+          "key": "C",
+          "text": "remarkable"
+        },
+        {
+          "key": "D",
+          "text": "remarking"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Đáp án đúng: C. remarkable\n• Giải thích: Tính từ bổ nghĩa cho achievements.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q2",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "Everyone in the village _________ the old teacher because of his kindness and dedication.",
+      "options": [
+        {
+          "key": "A",
+          "text": "looked up to"
+        },
+        {
+          "key": "B",
+          "text": "looked down on"
+        },
+        {
+          "key": "C",
+          "text": "looked for"
+        },
+        {
+          "key": "D",
+          "text": "looked into"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Đáp án đúng: A. looked up to\n• Giải thích: Kính trọng.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q3",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "Living abroad allows students to _________ a deeper understanding of other cultures.",
+      "options": [
+        {
+          "key": "A",
+          "text": "take"
+        },
+        {
+          "key": "B",
+          "text": "gain"
+        },
+        {
+          "key": "C",
+          "text": "make"
+        },
+        {
+          "key": "D",
+          "text": "do"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. gain\n• Giải thích: Gain an understanding of: có được sự hiểu biết sâu sắc hơn.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q4",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "Because the final exam was only two days away, Lan had to _________ to finish her revision.",
+      "options": [
+        {
+          "key": "A",
+          "text": "break the ice"
+        },
+        {
+          "key": "B",
+          "text": "spill the beans"
+        },
+        {
+          "key": "C",
+          "text": "hit the roof"
+        },
+        {
+          "key": "D",
+          "text": "burn the midnight oil"
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "**Đáp án: D.** • Đáp án đúng: D. burn the midnight oil\n• Giải thích: Thành ngữ thức khuya học bài/làm việc.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q5",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "The doctor's life story is truly _________; it has encouraged thousands of young people to follow their dreams.",
+      "options": [
+        {
+          "key": "A",
+          "text": "inspiring"
+        },
+        {
+          "key": "B",
+          "text": "boring"
+        },
+        {
+          "key": "C",
+          "text": "frightening"
+        },
+        {
+          "key": "D",
+          "text": "confusing"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Đáp án đúng: A. inspiring\n• Giải thích: Truyền cảm hứng.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q6",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "Vietnam is a _________ country with 54 ethnic groups, each with its own customs and traditions.",
+      "options": [
+        {
+          "key": "A",
+          "text": "multiple"
+        },
+        {
+          "key": "B",
+          "text": "monotonous"
+        },
+        {
+          "key": "C",
+          "text": "multicultural"
+        },
+        {
+          "key": "D",
+          "text": "multiply"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Đáp án đúng: C. multicultural\n• Giải thích: Đa văn hóa.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q7",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "We should use _________ energy, such as solar and wind power, to protect the environment.",
+      "options": [
+        {
+          "key": "A",
+          "text": "harmful"
+        },
+        {
+          "key": "B",
+          "text": "renewable"
+        },
+        {
+          "key": "C",
+          "text": "expensive"
+        },
+        {
+          "key": "D",
+          "text": "limited"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. renewable\n• Giải thích: Năng lượng tái tạo.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q8",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "Rapid urbanisation has led to serious _________ in big cities, so people often spend hours stuck on the road.",
+      "options": [
+        {
+          "key": "A",
+          "text": "soil erosion"
+        },
+        {
+          "key": "B",
+          "text": "crop failure"
+        },
+        {
+          "key": "C",
+          "text": "water shortage"
+        },
+        {
+          "key": "D",
+          "text": "traffic congestion"
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "**Đáp án: D.** • Đáp án đúng: D. traffic congestion\n• Giải thích: Ùn tắc giao thông.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q9",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "Many companies now let staff work from home, which gives employees more _________ in organising their working time.",
+      "options": [
+        {
+          "key": "A",
+          "text": "flexibility"
+        },
+        {
+          "key": "B",
+          "text": "rigidity"
+        },
+        {
+          "key": "C",
+          "text": "pressure"
+        },
+        {
+          "key": "D",
+          "text": "punishment"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Đáp án đúng: A. flexibility\n• Giải thích: Sự linh hoạt khi làm việc từ xa.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q10",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "Using bicycles for short trips is one of the easiest ways to reduce your carbon _________.",
+      "options": [
+        {
+          "key": "A",
+          "text": "fingerprint"
+        },
+        {
+          "key": "B",
+          "text": "footsteps"
+        },
+        {
+          "key": "C",
+          "text": "footprint"
+        },
+        {
+          "key": "D",
+          "text": "footnote"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Đáp án đúng: C. footprint\n• Giải thích: Carbon footprint: dấu chân carbon / lượng khí thải carbon.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q11",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "Alexander Fleming _________ penicillin in 1928.",
+      "options": [
+        {
+          "key": "A",
+          "text": "discovers"
+        },
+        {
+          "key": "B",
+          "text": "has discovered"
+        },
+        {
+          "key": "C",
+          "text": "discovered"
+        },
+        {
+          "key": "D",
+          "text": "was discovering"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Đáp án đúng: C. discovered\n• Giải thích: Quá khứ đơn (mốc in 1928).",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q12",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "At 8 p.m. last night, my sister _________ a biography of Helen Keller while I _________ my homework.",
+      "options": [
+        {
+          "key": "A",
+          "text": "read – did"
+        },
+        {
+          "key": "B",
+          "text": "was reading – was doing"
+        },
+        {
+          "key": "C",
+          "text": "was reading – did"
+        },
+        {
+          "key": "D",
+          "text": "read – was doing"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. was reading – was doing\n• Giải thích: Hai hành động song song tại thời điểm quá khứ (At 8 p.m. last night).",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q13",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "She is _________ honest girl who comes from _________ small village in the Mekong Delta.",
+      "options": [
+        {
+          "key": "A",
+          "text": "an – a"
+        },
+        {
+          "key": "B",
+          "text": "a – a"
+        },
+        {
+          "key": "C",
+          "text": "an – the"
+        },
+        {
+          "key": "D",
+          "text": "a – the"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Đáp án đúng: A. an – a\n• Giải thích: Honest âm đầu nguyên âm (/ɒ/) dùng an; small village dùng a.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q14",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "Individuals can contribute _________ protecting the environment by reducing waste.",
+      "options": [
+        {
+          "key": "A",
+          "text": "for"
+        },
+        {
+          "key": "B",
+          "text": "with"
+        },
+        {
+          "key": "C",
+          "text": "to"
+        },
+        {
+          "key": "D",
+          "text": "at"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Đáp án đúng: C. to\n• Giải thích: Contribute to + V-ing: đóng góp vào.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q15",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "The city has banned plastic bags, _________ has helped reduce waste significantly.",
+      "options": [
+        {
+          "key": "A",
+          "text": "that"
+        },
+        {
+          "key": "B",
+          "text": "what"
+        },
+        {
+          "key": "C",
+          "text": "who"
+        },
+        {
+          "key": "D",
+          "text": "which"
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "**Đáp án: D.** • Đáp án đúng: D. which\n• Giải thích: Đại từ quan hệ sau dấu phẩy, thay cả mệnh đề trước.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q16",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "The population of our city _________ rapidly over the last decade.",
+      "options": [
+        {
+          "key": "A",
+          "text": "has increased"
+        },
+        {
+          "key": "B",
+          "text": "increased"
+        },
+        {
+          "key": "C",
+          "text": "was increasing"
+        },
+        {
+          "key": "D",
+          "text": "increases"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Đáp án đúng: A. has increased\n• Giải thích: Hiện tại hoàn thành (over the last decade).",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q17",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "The _________ the city grows, the more traffic problems it faces.",
+      "options": [
+        {
+          "key": "A",
+          "text": "bigger"
+        },
+        {
+          "key": "B",
+          "text": "biggest"
+        },
+        {
+          "key": "C",
+          "text": "more big"
+        },
+        {
+          "key": "D",
+          "text": "big"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Đáp án đúng: A. bigger\n• Giải thích: So sánh kép (The + so sánh hơn).",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q18",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "As cities become more crowded, the cost of living becomes higher. → The more crowded cities become, _________.",
+      "options": [
+        {
+          "key": "A",
+          "text": "the cost of living becomes higher"
+        },
+        {
+          "key": "B",
+          "text": "the higher the cost of living becomes"
+        },
+        {
+          "key": "C",
+          "text": "higher the cost of living becomes"
+        },
+        {
+          "key": "D",
+          "text": "the cost of living the higher becomes"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. the higher the cost of living becomes\n• Giải thích: Cấu trúc so sánh kép chuẩn.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q19",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "Which of the following is a COMPOUND sentence?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because the traffic was heavy, we arrived late."
+        },
+        {
+          "key": "B",
+          "text": "Workers who live nearby go to work by bike."
+        },
+        {
+          "key": "C",
+          "text": "Moving to the city, Lan found a better job."
+        },
+        {
+          "key": "D",
+          "text": "Many people left the countryside, and they found jobs in the cities."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "**Đáp án: D.** • Đáp án đúng: D. Many people left the countryside...\n• Giải thích: Câu ghép gồm 2 mệnh đề độc lập nối bằng , and.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q20",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "Our office has introduced flexible working hours, _________ employees can balance work and family life more easily.",
+      "options": [
+        {
+          "key": "A",
+          "text": "although"
+        },
+        {
+          "key": "B",
+          "text": "unless"
+        },
+        {
+          "key": "C",
+          "text": "so"
+        },
+        {
+          "key": "D",
+          "text": "whereas"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Đáp án đúng: C. so\n• Giải thích: Vì vậy (chỉ kết quả).",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q21",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "a. Dear Hannah, I'm writing to tell you about the Cultural Diversity Day that took place at our school last Saturday.\nb. First of all, students from different regions performed folk dances in colourful traditional costumes, which impressed everyone.\nc. After that, we tried a wide range of dishes from many countries, such as Korean kimchi, Indian curry and Vietnamese spring rolls.\nd. I hope you can join us next year because I'm sure you will enjoy the event as much as I did.\ne. Overall, it was a wonderful chance to learn about other cultures and to make friends from different backgrounds.",
+      "options": [
+        {
+          "key": "A",
+          "text": "a-b-c-e-d"
+        },
+        {
+          "key": "B",
+          "text": "a-c-b-d-e"
+        },
+        {
+          "key": "C",
+          "text": "a-e-b-c-d"
+        },
+        {
+          "key": "D",
+          "text": "a-b-e-c-d"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Đáp án đúng: A. a-b-c-e-d\n• Giải thích: Mở thư (a) → First of all (b) → After that (c) → Overall (e) → kết (d).",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q22",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "a. ATTENTION ALL STUDENTS! Our school is organising a \"Green Week\" from 15th to 19th March to raise awareness of environmental protection.\nb. During the week, each class will collect used bottles, cans and paper and take them to the local recycling centre.\nc. In addition, students are encouraged to bring reusable bags and water bottles instead of single-use plastic ones.\nd. At the end of the week, the class that collects the most recyclable materials will receive a special prize at the closing ceremony.\ne. For more information, please contact Ms Hoa, the Youth Union secretary, in Room 205.",
+      "options": [
+        {
+          "key": "A",
+          "text": "a-c-b-d-e"
+        },
+        {
+          "key": "B",
+          "text": "a-b-c-d-e"
+        },
+        {
+          "key": "C",
+          "text": "a-b-d-c-e"
+        },
+        {
+          "key": "D",
+          "text": "a-d-b-c-e"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. a-b-c-d-e\n• Giải thích: Tiêu đề (a) → trong tuần (b) → thêm vào đó (c) → trao giải (d) → liên hệ (e).",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q23",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "a. Follow these simple steps if you want to make a good impression at your next job interview.\nb. First, research the company carefully so that you can answer questions about its products, values and working culture.\nc. Next, practise answering common questions, such as \"Why do you want this job?\", in front of a mirror or with a friend.\nd. On the day of the interview, dress neatly and arrive at least fifteen minutes early to avoid feeling nervous.\ne. Finally, thank the interviewer for their time and send a short email of appreciation the following day.",
+      "options": [
+        {
+          "key": "A",
+          "text": "a-c-b-d-e"
+        },
+        {
+          "key": "B",
+          "text": "a-b-d-c-e"
+        },
+        {
+          "key": "C",
+          "text": "a-b-c-d-e"
+        },
+        {
+          "key": "D",
+          "text": "a-b-c-e-d"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Đáp án đúng: C. a-b-c-d-e\n• Giải thích: Giới thiệu (a) → First (b) → Next (c) → On the day (d) → Finally (e).",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q24",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "a. Dear Tom, Thank you for your email asking about life in my city, and I'm happy to share some of my experiences with you.\nb. As a result, the streets are often crowded, and it can take me an hour to get to school during rush hour.\nc. Despite these problems, I still love living here because there are many job opportunities and entertainment activities for young people.\nd. Over the past ten years, the population of Ho Chi Minh City has increased dramatically as more people have moved here from the countryside.\ne. Please write back soon and tell me about your hometown, which I'm sure is much quieter than mine.",
+      "options": [
+        {
+          "key": "A",
+          "text": "a-b-d-c-e"
+        },
+        {
+          "key": "B",
+          "text": "a-c-d-b-e"
+        },
+        {
+          "key": "C",
+          "text": "a-d-c-b-e"
+        },
+        {
+          "key": "D",
+          "text": "a-d-b-c-e"
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "**Đáp án: D.** • Đáp án đúng: D. a-d-b-c-e\n• Giải thích: Mở thư (a) → dân số tăng (d) → As a result (b) → Despite (c) → kết (e).",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q25",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> CAREER FAIR 2027\n> \n> Are you a final-year student who is (25) _________ for your first job? Then join the Youth Career Fair at the City Cultural Centre on Saturday, 20th February! More than fifty well-known companies will attend the fair to offer (26) _________ in many fields, such as education, information technology and tourism. You will have a chance to meet employers face to face and learn about the skills and qualifications (27) _________ they are looking for. Moreover, professional career advisers will give you useful tips on how to write an impressive CV and (28) _________ well in a job interview. The best candidates may even be offered a job on the spot, so remember to bring (29) _________ copies of your CV. (30) _________ admission is free, you must register online before 15th February. Don't miss this golden opportunity to start your career!\n\nChọn đáp án đúng cho câu 25 (Test 3):",
+      "options": [
+        {
+          "key": "A",
+          "text": "looking"
+        },
+        {
+          "key": "B",
+          "text": "dealing"
+        },
+        {
+          "key": "C",
+          "text": "caring"
+        },
+        {
+          "key": "D",
+          "text": "turning"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Đáp án đúng: A. looking\n• Giải thích: Look for: tìm kiếm.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q26",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> CAREER FAIR 2027\n> \n> Are you a final-year student who is (25) _________ for your first job? Then join the Youth Career Fair at the City Cultural Centre on Saturday, 20th February! More than fifty well-known companies will attend the fair to offer (26) _________ in many fields, such as education, information technology and tourism. You will have a chance to meet employers face to face and learn about the skills and qualifications (27) _________ they are looking for. Moreover, professional career advisers will give you useful tips on how to write an impressive CV and (28) _________ well in a job interview. The best candidates may even be offered a job on the spot, so remember to bring (29) _________ copies of your CV. (30) _________ admission is free, you must register online before 15th February. Don't miss this golden opportunity to start your career!\n\nChọn đáp án đúng cho câu 26 (Test 3):",
+      "options": [
+        {
+          "key": "A",
+          "text": "vacations"
+        },
+        {
+          "key": "B",
+          "text": "valleys"
+        },
+        {
+          "key": "C",
+          "text": "vacancies"
+        },
+        {
+          "key": "D",
+          "text": "vocations"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Đáp án đúng: C. vacancies\n• Giải thích: Vị trí tuyển dụng.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q27",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> CAREER FAIR 2027\n> \n> Are you a final-year student who is (25) _________ for your first job? Then join the Youth Career Fair at the City Cultural Centre on Saturday, 20th February! More than fifty well-known companies will attend the fair to offer (26) _________ in many fields, such as education, information technology and tourism. You will have a chance to meet employers face to face and learn about the skills and qualifications (27) _________ they are looking for. Moreover, professional career advisers will give you useful tips on how to write an impressive CV and (28) _________ well in a job interview. The best candidates may even be offered a job on the spot, so remember to bring (29) _________ copies of your CV. (30) _________ admission is free, you must register online before 15th February. Don't miss this golden opportunity to start your career!\n\nChọn đáp án đúng cho câu 27 (Test 3):",
+      "options": [
+        {
+          "key": "A",
+          "text": "who"
+        },
+        {
+          "key": "B",
+          "text": "which"
+        },
+        {
+          "key": "C",
+          "text": "whose"
+        },
+        {
+          "key": "D",
+          "text": "what"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. which\n• Giải thích: Thay cho danh từ chỉ vật (skills and qualifications).",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q28",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> CAREER FAIR 2027\n> \n> Are you a final-year student who is (25) _________ for your first job? Then join the Youth Career Fair at the City Cultural Centre on Saturday, 20th February! More than fifty well-known companies will attend the fair to offer (26) _________ in many fields, such as education, information technology and tourism. You will have a chance to meet employers face to face and learn about the skills and qualifications (27) _________ they are looking for. Moreover, professional career advisers will give you useful tips on how to write an impressive CV and (28) _________ well in a job interview. The best candidates may even be offered a job on the spot, so remember to bring (29) _________ copies of your CV. (30) _________ admission is free, you must register online before 15th February. Don't miss this golden opportunity to start your career!\n\nChọn đáp án đúng cho câu 28 (Test 3):",
+      "options": [
+        {
+          "key": "A",
+          "text": "take"
+        },
+        {
+          "key": "B",
+          "text": "play"
+        },
+        {
+          "key": "C",
+          "text": "do"
+        },
+        {
+          "key": "D",
+          "text": "perform"
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "**Đáp án: D.** • Đáp án đúng: D. perform\n• Giải thích: Perform well in a job interview: thể hiện tốt khi phỏng vấn.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q29",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> CAREER FAIR 2027\n> \n> Are you a final-year student who is (25) _________ for your first job? Then join the Youth Career Fair at the City Cultural Centre on Saturday, 20th February! More than fifty well-known companies will attend the fair to offer (26) _________ in many fields, such as education, information technology and tourism. You will have a chance to meet employers face to face and learn about the skills and qualifications (27) _________ they are looking for. Moreover, professional career advisers will give you useful tips on how to write an impressive CV and (28) _________ well in a job interview. The best candidates may even be offered a job on the spot, so remember to bring (29) _________ copies of your CV. (30) _________ admission is free, you must register online before 15th February. Don't miss this golden opportunity to start your career!\n\nChọn đáp án đúng cho câu 29 (Test 3):",
+      "options": [
+        {
+          "key": "A",
+          "text": "a little"
+        },
+        {
+          "key": "B",
+          "text": "a few"
+        },
+        {
+          "key": "C",
+          "text": "much"
+        },
+        {
+          "key": "D",
+          "text": "every"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. a few\n• Giải thích: Một vài + danh từ đếm được số nhiều (copies).",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q30",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> CAREER FAIR 2027\n> \n> Are you a final-year student who is (25) _________ for your first job? Then join the Youth Career Fair at the City Cultural Centre on Saturday, 20th February! More than fifty well-known companies will attend the fair to offer (26) _________ in many fields, such as education, information technology and tourism. You will have a chance to meet employers face to face and learn about the skills and qualifications (27) _________ they are looking for. Moreover, professional career advisers will give you useful tips on how to write an impressive CV and (28) _________ well in a job interview. The best candidates may even be offered a job on the spot, so remember to bring (29) _________ copies of your CV. (30) _________ admission is free, you must register online before 15th February. Don't miss this golden opportunity to start your career!\n\nChọn đáp án đúng cho câu 30 (Test 3):",
+      "options": [
+        {
+          "key": "A",
+          "text": "Despite"
+        },
+        {
+          "key": "B",
+          "text": "Because"
+        },
+        {
+          "key": "C",
+          "text": "Unless"
+        },
+        {
+          "key": "D",
+          "text": "Although"
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "**Đáp án: D.** • Đáp án đúng: D. Although\n• Giải thích: Mặc dù (vào cửa miễn phí nhưng vẫn phải đăng ký trước).",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q31",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem đoạn văn trang 15 đề gốc: sống xanh tại nhà bằng cách giảm rác thải, tiết kiệm năng lượng, chọn thực phẩm địa phương theo mùa và dùng thiết bị tiết kiệm điện.\n\nChọn đáp án đúng cho câu 31 (Test 3):",
+      "options": [
+        {
+          "key": "A",
+          "text": "help reduce the amount of plastic waste polluting our oceans"
+        },
+        {
+          "key": "B",
+          "text": "helps reduce the amount of plastic waste polluting our oceans"
+        },
+        {
+          "key": "C",
+          "text": "to help reduce the amount of plastic waste polluting our oceans"
+        },
+        {
+          "key": "D",
+          "text": "which helps us reduce plastic waste in the sea"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. helps reduce the amount...\n• Giải thích: Chủ ngữ danh động từ (Using...) chia động từ số ít helps.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q32",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem đoạn văn trang 15 đề gốc: sống xanh tại nhà bằng cách giảm rác thải, tiết kiệm năng lượng, chọn thực phẩm địa phương theo mùa và dùng thiết bị tiết kiệm điện.\n\nChọn đáp án đúng cho câu 32 (Test 3):",
+      "options": [
+        {
+          "key": "A",
+          "text": "can reduce electricity consumption and lower our monthly bills"
+        },
+        {
+          "key": "B",
+          "text": "is the main cause of power cuts in big cities"
+        },
+        {
+          "key": "C",
+          "text": "makes people waste a lot of energy"
+        },
+        {
+          "key": "D",
+          "text": "has no effect on the environment"
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Đáp án đúng: A. can reduce electricity consumption...\n• Giải thích: Khớp ngữ nghĩa tiết kiệm năng lượng khi tắt thiết bị điện.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q33",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem đoạn văn trang 15 đề gốc: sống xanh tại nhà bằng cách giảm rác thải, tiết kiệm năng lượng, chọn thực phẩm địa phương theo mùa và dùng thiết bị tiết kiệm điện.\n\nChọn đáp án đúng cho câu 33 (Test 3):",
+      "options": [
+        {
+          "key": "A",
+          "text": "is also harmful to local farmers"
+        },
+        {
+          "key": "B",
+          "text": "is also impossible for most people"
+        },
+        {
+          "key": "C",
+          "text": "is also good for the climate"
+        },
+        {
+          "key": "D",
+          "text": "is also more expensive than imported food"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Đáp án đúng: C. is also good for the climate\n• Giải thích: Mua sản phẩm địa phương theo mùa tốt cho khí hậu.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q34",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem đoạn văn trang 15 đề gốc: sống xanh tại nhà bằng cách giảm rác thải, tiết kiệm năng lượng, chọn thực phẩm địa phương theo mùa và dùng thiết bị tiết kiệm điện.\n\nChọn đáp án đúng cho câu 34 (Test 3):",
+      "options": [
+        {
+          "key": "A",
+          "text": "getting closer to nature"
+        },
+        {
+          "key": "B",
+          "text": "to get close to nature"
+        },
+        {
+          "key": "C",
+          "text": "get closer to nature"
+        },
+        {
+          "key": "D",
+          "text": "a chance to get closer to nature"
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "**Đáp án: D.** • Đáp án đúng: D. a chance to get closer to nature\n• Giải thích: Song song với cụm danh từ fresh food.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q35",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem đoạn văn trang 15 đề gốc: sống xanh tại nhà bằng cách giảm rác thải, tiết kiệm năng lượng, chọn thực phẩm địa phương theo mùa và dùng thiết bị tiết kiệm điện.\n\nChọn đáp án đúng cho câu 35 (Test 3):",
+      "options": [
+        {
+          "key": "A",
+          "text": "they were invented recently and are not popular yet"
+        },
+        {
+          "key": "B",
+          "text": "they use much less electricity and last longer than ordinary ones"
+        },
+        {
+          "key": "C",
+          "text": "they are produced by famous companies"
+        },
+        {
+          "key": "D",
+          "text": "they use much more electricity than ordinary ones"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. they use much less electricity...\n• Giải thích: Giải thích ý tiết kiệm tiền về lâu dài sau However.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q36",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem bài đọc trang 16–17 đề gốc: các bước tìm việc làm thêm mùa hè cho học sinh – xác định sở thích, tìm sớm, chuẩn bị CV gọn gàng, tự tin khi phỏng vấn.\n\nThe word \"they\" in paragraph 3 refers to _________.",
+      "options": [
+        {
+          "key": "A",
+          "text": "online job websites"
+        },
+        {
+          "key": "B",
+          "text": "friends, relatives, or teachers"
+        },
+        {
+          "key": "C",
+          "text": "local shops or restaurants"
+        },
+        {
+          "key": "D",
+          "text": "employers"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. friends, relatives, or teachers\n• Giải thích: They thay cho các đối tượng được hỏi ngay trước đó.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q37",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem bài đọc trang 16–17 đề gốc: các bước tìm việc làm thêm mùa hè cho học sinh – xác định sở thích, tìm sớm, chuẩn bị CV gọn gàng, tự tin khi phỏng vấn.\n\nWhich of the following best paraphrases the underlined sentence in paragraph 5?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Employers want to hire people who can work long hours without complaining."
+        },
+        {
+          "key": "B",
+          "text": "Employers expect candidates to be punctual, communicate well, and behave positively."
+        },
+        {
+          "key": "C",
+          "text": "Employers choose applicants who know everything about the job in advance."
+        },
+        {
+          "key": "D",
+          "text": "Employers prefer workers who are polite, friendly, and have many years of experience."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. Employers expect candidates...\n• Giải thích: Arrive on time = be punctual, speak clearly = communicate well.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q38",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem bài đọc trang 16–17 đề gốc: các bước tìm việc làm thêm mùa hè cho học sinh – xác định sở thích, tìm sớm, chuẩn bị CV gọn gàng, tự tin khi phỏng vấn.\n\nWhich of the following is TRUE according to the passage?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It is unnecessary to ask friends or teachers for help when looking for a job."
+        },
+        {
+          "key": "B",
+          "text": "You should wait until summer begins to start searching for a job."
+        },
+        {
+          "key": "C",
+          "text": "Personal recommendations are not useful when applying for summer jobs."
+        },
+        {
+          "key": "D",
+          "text": "Many employers plan their hiring long before the summer season starts."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "**Đáp án: D.** • Đáp án đúng: D. Many employers plan their hiring...\n• Giải thích: Đoạn 3: nhà tuyển dụng lên kế hoạch từ trước mùa hè.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q39",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem bài đọc trang 16–17 đề gốc: các bước tìm việc làm thêm mùa hè cho học sinh – xác định sở thích, tìm sớm, chuẩn bị CV gọn gàng, tự tin khi phỏng vấn.\n\nThe phrase \"a clear and well-organized CV\" in paragraph 4 could be best replaced by _________.",
+      "options": [
+        {
+          "key": "A",
+          "text": "a short CV without any structure"
+        },
+        {
+          "key": "B",
+          "text": "a simple and tidy CV"
+        },
+        {
+          "key": "C",
+          "text": "a long and detailed CV"
+        },
+        {
+          "key": "D",
+          "text": "a creative and colorful CV"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. a simple and tidy CV\n• Giải thích: Sát nghĩa nhất với a clear and well-organized CV.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q40",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem bài đọc trang 16–17 đề gốc: các bước tìm việc làm thêm mùa hè cho học sinh – xác định sở thích, tìm sớm, chuẩn bị CV gọn gàng, tự tin khi phỏng vấn.\n\nThe word \"genuinely\" in paragraph 5 is OPPOSITE in meaning to _________.",
+      "options": [
+        {
+          "key": "A",
+          "text": "sincerely"
+        },
+        {
+          "key": "B",
+          "text": "honestly"
+        },
+        {
+          "key": "C",
+          "text": "artificially"
+        },
+        {
+          "key": "D",
+          "text": "truly"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Đáp án đúng: C. artificially\n• Giải thích: Trái nghĩa với genuinely (thành thật, tự nhiên).",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q41",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem bài đọc trang 16–17 đề gốc: các bước tìm việc làm thêm mùa hè cho học sinh – xác định sở thích, tìm sớm, chuẩn bị CV gọn gàng, tự tin khi phỏng vấn.\n\nWhich of the following can be inferred from the passage?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Students who start looking for a summer job early have a better chance of finding one."
+        },
+        {
+          "key": "B",
+          "text": "Checking online job websites is the only effective way to find a summer job."
+        },
+        {
+          "key": "C",
+          "text": "It is impossible to get a summer job without personal recommendations."
+        },
+        {
+          "key": "D",
+          "text": "Employers only hire people who already have work experience."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Đáp án đúng: A. Students who start looking...\n• Giải thích: Suy luận từ đoạn 3 (nên tìm việc sớm).",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q42",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem bài đọc trang 16–17 đề gốc: các bước tìm việc làm thêm mùa hè cho học sinh – xác định sở thích, tìm sớm, chuẩn bị CV gọn gàng, tự tin khi phỏng vấn.\n\nWhich of the following best summarises paragraph 2?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Outdoor jobs are always better than indoor jobs for students."
+        },
+        {
+          "key": "B",
+          "text": "Choosing a job that matches your interests helps make the job search easier and more effective."
+        },
+        {
+          "key": "C",
+          "text": "Students should avoid any job that feels too active or too quiet."
+        },
+        {
+          "key": "D",
+          "text": "Most students already know exactly what kind of job they want."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. Choosing a job that matches...\n• Giải thích: Tóm tắt ý chính đoạn 2.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q43",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem bài đọc trang 17–18 đề gốc: giá trị của đa dạng văn hóa trong việc học hỏi lẫn nhau, bảo tồn lịch sử/truyền thống, thúc đẩy sáng tạo và tính bao trùm.\n\nWhich of the following best paraphrases the underlined sentence in paragraph 2? \"We get to learn from each other, understand different perspectives, and appreciate the varied combination of human experiences.\"",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cultural diversity allows individuals to connect by sharing traditions and perspectives."
+        },
+        {
+          "key": "B",
+          "text": "Meeting people from other cultures reduces misunderstandings."
+        },
+        {
+          "key": "C",
+          "text": "People from different cultures avoid sharing their traditions."
+        },
+        {
+          "key": "D",
+          "text": "Diversity hinders understanding between different cultural groups."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Đáp án đúng: A. Cultural diversity allows...\n• Giải thích: Sát nghĩa nhất với câu gạch chân.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q44",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem bài đọc trang 17–18 đề gốc: giá trị của đa dạng văn hóa trong việc học hỏi lẫn nhau, bảo tồn lịch sử/truyền thống, thúc đẩy sáng tạo và tính bao trùm.\n\nThe phrase \"mutual learning\" in paragraph 2 means _________.",
+      "options": [
+        {
+          "key": "A",
+          "text": "learning from oneself"
+        },
+        {
+          "key": "B",
+          "text": "learning from textbooks"
+        },
+        {
+          "key": "C",
+          "text": "learning from each other"
+        },
+        {
+          "key": "D",
+          "text": "learning from experience"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Đáp án đúng: C. learning from each other\n• Giải thích: Mutual learning = học hỏi lẫn nhau.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q45",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem bài đọc trang 17–18 đề gốc: giá trị của đa dạng văn hóa trong việc học hỏi lẫn nhau, bảo tồn lịch sử/truyền thống, thúc đẩy sáng tạo và tính bao trùm.\n\nAccording to the passage, why is cultural diversity important to create a friendly world?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It develops a sense of connection and celebration of uniqueness."
+        },
+        {
+          "key": "B",
+          "text": "It decreases the uniqueness of one culture over others."
+        },
+        {
+          "key": "C",
+          "text": "It encourages everyone to be the same."
+        },
+        {
+          "key": "D",
+          "text": "It limits interaction between different cultures."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Đáp án đúng: A. It develops a sense of connection...\n• Giải thích: Đoạn 1: friendly and connected world... uniqueness is celebrated.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q46",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem bài đọc trang 17–18 đề gốc: giá trị của đa dạng văn hóa trong việc học hỏi lẫn nhau, bảo tồn lịch sử/truyền thống, thúc đẩy sáng tạo và tính bao trùm.\n\nThe word \"its\" in paragraph 3 refers to _________.",
+      "options": [
+        {
+          "key": "A",
+          "text": "cultural diversity"
+        },
+        {
+          "key": "B",
+          "text": "culture"
+        },
+        {
+          "key": "C",
+          "text": "story"
+        },
+        {
+          "key": "D",
+          "text": "history"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. culture\n• Giải thích: Its quy chiếu về culture trong Every culture has its own special story.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q47",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem bài đọc trang 17–18 đề gốc: giá trị của đa dạng văn hóa trong việc học hỏi lẫn nhau, bảo tồn lịch sử/truyền thống, thúc đẩy sáng tạo và tính bao trùm.\n\nThe word \"inclusive\" in paragraph 4 is closest in meaning to _________.",
+      "options": [
+        {
+          "key": "A",
+          "text": "celebratory"
+        },
+        {
+          "key": "B",
+          "text": "connecting"
+        },
+        {
+          "key": "C",
+          "text": "exclusive"
+        },
+        {
+          "key": "D",
+          "text": "consistent"
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: B.** • Đáp án đúng: B. connecting\n• Giải thích: Inclusive = giúp mọi người cảm thấy được chào đón và gắn kết.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q48",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem bài đọc trang 17–18 đề gốc: giá trị của đa dạng văn hóa trong việc học hỏi lẫn nhau, bảo tồn lịch sử/truyền thống, thúc đẩy sáng tạo và tính bao trùm.\n\nWhich of the following is NOT mentioned in the passage as a benefit of cultural diversity?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It helps preserve historical knowledge and traditions."
+        },
+        {
+          "key": "B",
+          "text": "It fosters mutual understanding between people."
+        },
+        {
+          "key": "C",
+          "text": "It encourages innovation and creativity."
+        },
+        {
+          "key": "D",
+          "text": "It eliminates conflicts between different cultural groups."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "**Đáp án: D.** • Đáp án đúng: D. It eliminates conflicts...\n• Giải thích: Bài không nhắc việc xóa bỏ hoàn toàn xung đột.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q49",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem bài đọc trang 17–18 đề gốc: giá trị của đa dạng văn hóa trong việc học hỏi lẫn nhau, bảo tồn lịch sử/truyền thống, thúc đẩy sáng tạo và tính bao trùm.\n\nIn which paragraph does the writer highlight the historical aspect of cultural diversity?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Paragraph 1"
+        },
+        {
+          "key": "B",
+          "text": "Paragraph 2"
+        },
+        {
+          "key": "C",
+          "text": "Paragraph 3"
+        },
+        {
+          "key": "D",
+          "text": "Paragraph 4"
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Đáp án đúng: C. Paragraph 3\n• Giải thích: Nhắc yếu tố quá khứ, lịch sử (preservation of the past).",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-en_t3_q50",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-anh-luyen-de",
+      "type": "SINGLE_CHOICE",
+      "content": "> *Lưu ý:* Xem bài đọc trang 17–18 đề gốc: giá trị của đa dạng văn hóa trong việc học hỏi lẫn nhau, bảo tồn lịch sử/truyền thống, thúc đẩy sáng tạo và tính bao trùm.\n\nWhich of the following best summarizes the passage?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cultural diversity strengthens society because exchanging experiences builds understanding, safeguards inherited knowledge and sparks innovation, provided that communities actively make everyone feel welcome."
+        },
+        {
+          "key": "B",
+          "text": "Cultural diversity benefits society chiefly by fostering understanding and creativity, which means that preserving traditional customs is of secondary importance."
+        },
+        {
+          "key": "C",
+          "text": "Cultural diversity creates a connected world only when governments and schools require people to take part in cultural exchange programmes."
+        },
+        {
+          "key": "D",
+          "text": "Cultural diversity guarantees innovation and harmony in every community, so people no longer need to make an effort to include others."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Đáp án đúng: A. Cultural diversity strengthens society...\n• Giải thích: Bao quát đầy đủ các luận điểm chính ở đoạn 2, 3, 4.",
+      "difficulty": "MEDIUM",
+      "score": 0.2,
+      "tags": [
+        "tiếng anh 12",
+        "cuối kì 1",
+        "test 3",
+        "trắc nghiệm"
+      ]
+    }
+  ]
+}

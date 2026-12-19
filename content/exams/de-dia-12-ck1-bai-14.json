@@ -1,0 +1,1081 @@
+{
+  "id": "de-dia-12-ck1-bai-14",
+  "title": "Ôn tập cuối kì 1 Địa lí 12 – Bài 14: Tổ chức lãnh thổ nông nghiệp",
+  "slug": "de-dia-12-ck1-bai-14",
+  "description": "Bộ câu hỏi ôn tập cuối học kì 1 môn Địa lí 12 (Bài 14: Tổ chức lãnh thổ nông nghiệp). Gồm câu hỏi trắc nghiệm bốn lựa chọn, các nhận định đúng – sai (đã tách thành câu hai lựa chọn) và bài tập trả lời ngắn kèm bảng số liệu và hướng dẫn tính chi tiết.",
+  "subject": "dia-li",
+  "grade": 12,
+  "type": "TOPIC_TEST",
+  "durationMinutes": 45,
+  "totalScore": 10,
+  "examYear": 2026,
+  "examCode": "DIA12-CK1-B14",
+  "isFree": true,
+  "isFeatured": false,
+  "publishedAt": "2026-12-19T08:00:00+07:00",
+  "updatedAt": "2026-12-19T08:00:00+07:00",
+  "questions": [
+    {
+      "id": "ck1-b14_p1_c1",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "Các khu nông nghiệp công nghệ cao thường được phân bố ở những nơi có thuận lợi về",
+      "options": [
+        {
+          "key": "A",
+          "text": "hạ tầng và công nghệ."
+        },
+        {
+          "key": "B",
+          "text": "địa hình rất bằng phẳng."
+        },
+        {
+          "key": "C",
+          "text": "nguồn tài nguyên lớn."
+        },
+        {
+          "key": "D",
+          "text": "vị trí giáp biển Đông."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Khu nông nghiệp công nghệ cao đòi hỏi cơ sở hạ tầng đồng bộ và nền tảng khoa học - công nghệ phát triển.\n• Loại B, C, D: Không phải yếu tố quyết định hàng đầu (nhiều khu vẫn phát triển tốt nơi không giáp biển).",
+      "difficulty": "MEDIUM",
+      "score": 0.29,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b14_p1_c2",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "Trong cơ cấu tổ chức lãnh thổ nông nghiệp nước ta, khu nông nghiệp công nghệ cao giữ vai trò",
+      "options": [
+        {
+          "key": "A",
+          "text": "là hạt nhân phát triển."
+        },
+        {
+          "key": "B",
+          "text": "thay thế vùng chuyên canh."
+        },
+        {
+          "key": "C",
+          "text": "chỉ dành cho ngành dịch vụ."
+        },
+        {
+          "key": "D",
+          "text": "hạn chế dùng lao động."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Giữ vai trò hạt nhân phát triển, nghiên cứu và lan tỏa công nghệ mới cho toàn ngành nông nghiệp.\n• Loại B: Không thay thế hoàn toàn vùng chuyên canh.\n• Loại C, D: Sai vì vẫn phục vụ sản xuất nông nghiệp và cần lao động kĩ thuật cao.",
+      "difficulty": "MEDIUM",
+      "score": 0.29,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b14_p1_c3",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "Khu nông nghiệp công nghệ cao là khu vực",
+      "options": [
+        {
+          "key": "A",
+          "text": "nhân giống cây trồng, vật nuôi bằng phương pháp truyền thống."
+        },
+        {
+          "key": "B",
+          "text": "trồng trọt và chăn nuôi thông thường với quy mô lớn hoặc rất lớn."
+        },
+        {
+          "key": "C",
+          "text": "ứng dụng thành tựu nghiên cứu và phát triển công nghệ cao vào lĩnh vực nông nghiệp."
+        },
+        {
+          "key": "D",
+          "text": "thực hiện việc biến nông sản tập trung ứng dụng công nghệ hiện đại."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Chọn C: Đúng khái niệm — là khu vực ứng dụng thành tựu nghiên cứu và phát triển công nghệ cao vào lĩnh vực nông nghiệp.\n• Loại A, B: Chỉ mô tả sản xuất truyền thống hoặc thông thường.\n• Loại D: Nghiêng về công nghiệp chế biến hơn là nông nghiệp công nghệ cao.",
+      "difficulty": "MEDIUM",
+      "score": 0.29,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b14_p1_c4",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "Ý nghĩa chiến lược quan trọng nhất của việc hình thành và phát triển các khu nông nghiệp công nghệ cao ở nước ta là",
+      "options": [
+        {
+          "key": "A",
+          "text": "tạo động lực hiện đại hóa và tái cơ cấu ngành."
+        },
+        {
+          "key": "B",
+          "text": "mở rộng tối đa diện tích đất sản xuất ở vùng núi."
+        },
+        {
+          "key": "C",
+          "text": "cân bằng mức thu nhập của lao động các vùng."
+        },
+        {
+          "key": "D",
+          "text": "thay đổi hệ thống các giống cây trồng hiện có."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Ý nghĩa chiến lược quan trọng nhất là tạo động lực hiện đại hóa và tái cơ cấu ngành nông nghiệp.\n• Loại B: Không nhằm mở rộng tối đa đất ở vùng núi.\n• Loại C, D: Không phải mục tiêu chiến lược bao trùm nhất.",
+      "difficulty": "MEDIUM",
+      "score": 0.29,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b14_p1_c5",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "Sự thay đổi cơ cấu trang trại ở nước ta theo hướng tăng tỉ trọng trang trại chăn nuôi chủ yếu nhằm",
+      "options": [
+        {
+          "key": "A",
+          "text": "đáp ứng nhu cầu thị trường và nâng cao hiệu quả."
+        },
+        {
+          "key": "B",
+          "text": "xóa bỏ hoàn toàn các loại hình trang trại trồng trọt."
+        },
+        {
+          "key": "C",
+          "text": "hạn chế việc phụ thuộc các tiến bộ khoa học kĩ thuật."
+        },
+        {
+          "key": "D",
+          "text": "tập trung mọi nguồn lực vào việc sản xuất lương thực."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Tăng tỉ trọng trang trại chăn nuôi nhằm đáp ứng nhu cầu thị trường ngày càng cao và nâng hiệu quả kinh tế.\n• Loại B: Không xóa bỏ hoàn toàn trồng trọt.\n• Loại C: Ngược lại, chăn nuôi trang trại ứng dụng nhiều tiến bộ kĩ thuật.\n• Loại D: Chăn nuôi không phải sản xuất lương thực.",
+      "difficulty": "MEDIUM",
+      "score": 0.29,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b14_p1_c6",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "Ý nghĩa chủ yếu của kinh tế trang trại đối với nông nghiệp nước ta là",
+      "options": [
+        {
+          "key": "A",
+          "text": "từng bước đưa nông nghiệp lên sản xuất hàng hóa."
+        },
+        {
+          "key": "B",
+          "text": "sử dụng hợp lí tài nguyên vào phát triển sản xuất."
+        },
+        {
+          "key": "C",
+          "text": "thúc đẩy nhanh sự chuyển dịch cơ cấu nông nghiệp."
+        },
+        {
+          "key": "D",
+          "text": "góp phần vào việc đa dạng hóa cây trồng, vật nuôi."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Kinh tế trang trại giúp từng bước đưa nông nghiệp từ sản xuất nhỏ lẻ lên sản xuất hàng hóa tập trung.\n• Loại B, C, D: Là các kết quả hoặc lợi ích đi kèm, không phải ý nghĩa cốt lõi nhất.",
+      "difficulty": "MEDIUM",
+      "score": 0.29,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b14_p1_c7",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "Đặc điểm nào sau đây giúp hình thức trang trại ở nước ta hiện nay thúc đẩy sản xuất hàng hóa?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quy mô sản xuất lớn và ứng dụng công nghệ cao."
+        },
+        {
+          "key": "B",
+          "text": "Chỉ tập trung vào việc tự cung tự cấp tại chỗ."
+        },
+        {
+          "key": "C",
+          "text": "Sử dụng hoàn toàn nguồn lao động hiện có."
+        },
+        {
+          "key": "D",
+          "text": "Hạn chế liên kết với công nghiệp chế biến."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Quy mô sản xuất lớn kết hợp ứng dụng công nghệ cao giúp tạo khối lượng sản phẩm hàng hóa dồi dào, chất lượng ổn định.\n• Loại B, C, D: Tự cung tự cấp, hạn chế liên kết chế biến đều kìm hãm sản xuất hàng hóa.",
+      "difficulty": "MEDIUM",
+      "score": 0.29,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b14_p1_c8",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "Theo biểu đồ số lượng trang trại năm 2024 của ĐB sông Hồng và ĐB sông Cửu Long, nhận xét nào đúng?\n\n| Vùng (trang trại) | Trồng trọt | Chăn nuôi | Nuôi trồng thủy sản |\n| --- | --- | --- | --- |\n| Đồng bằng sông Hồng | 232 | 5471 | 675 |\n| Đồng bằng sông Cửu Long | 2597 | 722 | 1866 |",
+      "options": [
+        {
+          "key": "A",
+          "text": "Số lượng trang trại chăn nuôi của ĐB sông Hồng gấp hơn 7,5 lần ĐB sông Cửu Long."
+        },
+        {
+          "key": "B",
+          "text": "Tổng số trang trại của ĐB sông Cửu Long nhiều hơn ĐB sông Hồng."
+        },
+        {
+          "key": "C",
+          "text": "Số trang trại trồng trọt của ĐB sông Hồng nhiều hơn ĐB sông Cửu Long."
+        },
+        {
+          "key": "D",
+          "text": "Số trang trại nuôi trồng thủy sản của ĐB sông Cửu Long ít hơn ĐB sông Hồng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Chăn nuôi của ĐB sông Hồng gấp ĐB sông Cửu Long: 5471 / 722 ≈ 7,58 > 7,5 lần.\n• Loại B: Sai vì tổng ĐBSH (6378) > ĐBSCL (5185).\n• Loại C: Sai vì trồng trọt ĐBSH (232) < ĐBSCL (2597).\n• Loại D: Sai vì thủy sản ĐBSCL (1866) > ĐBSH (675).",
+      "difficulty": "MEDIUM",
+      "score": 0.29,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b14_p1_c9",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "Tổng số trang trại của nước ta: 2015 (29389), 2020 (23680), 2024 (26111). Nhận xét nào đúng?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tăng liên tục."
+        },
+        {
+          "key": "B",
+          "text": "Giảm liên tục."
+        },
+        {
+          "key": "C",
+          "text": "Năm 2024 thấp hơn năm 2015."
+        },
+        {
+          "key": "D",
+          "text": "Năm 2020 cao hơn năm 2015."
+        }
+      ],
+      "correctAnswer": [
+        "C"
+      ],
+      "explanation": "**Đáp án: C.** • Chọn C: Năm 2024 (26111 trang trại) thấp hơn năm 2015 (29389 trang trại).\n• Loại A, B: Sai vì số liệu giảm rồi tăng (29389 → 23680 → 26111).\n• Loại D: Sai vì năm 2020 (23680) < năm 2015 (29389).",
+      "difficulty": "MEDIUM",
+      "score": 0.29,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b14_p1_c10",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "Năm 2020 (Tổng: 23680; chăn nuôi: 13752) và năm 2024 (Tổng: 26111; chăn nuôi: 14256). Nhận xét nào đúng về trang trại chăn nuôi năm 2024 so với 2020?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Số lượng tăng, tỉ trọng giảm."
+        },
+        {
+          "key": "B",
+          "text": "Số lượng giảm, tỉ trọng tăng."
+        },
+        {
+          "key": "C",
+          "text": "Số lượng và tỉ trọng đều tăng."
+        },
+        {
+          "key": "D",
+          "text": "Số lượng và tỉ trọng đều giảm."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: A.** • Chọn A: Số lượng tăng (13752 → 14256); tỉ trọng giảm từ 13752/23680 ≈ 58,1% xuống 14256/26111 ≈ 54,6%.\n• Loại B, C, D: Không khớp đồng thời hai chiều tăng/giảm của số lượng và tỉ trọng.",
+      "difficulty": "MEDIUM",
+      "score": 0.29,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b14_p1_c11",
+      "partName": "Phần I. Trắc nghiệm bốn phương án",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "Để thể hiện cơ cấu số trang trại phân theo lĩnh vực hoạt động ở nước ta năm 2024 (Tổng 26111: trồng trọt 8035, chăn nuôi 14256, thủy sản 2979, khác 841), biểu đồ nào thích hợp nhất?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đường."
+        },
+        {
+          "key": "B",
+          "text": "Miền."
+        },
+        {
+          "key": "C",
+          "text": "Kết hợp."
+        },
+        {
+          "key": "D",
+          "text": "Tròn."
+        }
+      ],
+      "correctAnswer": [
+        "D"
+      ],
+      "explanation": "**Đáp án: D.** • Chọn D: Thể hiện cơ cấu của một năm duy nhất (năm 2024) thì biểu đồ tròn là thích hợp nhất.\n• Loại A, B, C: Đường, miền, kết hợp dùng khi có nhiều mốc thời gian.",
+      "difficulty": "MEDIUM",
+      "score": 0.29,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "trắc nghiệm"
+      ]
+    },
+    {
+      "id": "ck1-b14_p2_c1-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nKhu nông nghiệp ứng dụng công nghệ cao là khu chuyên canh, diện tích liền vùng, liền thửa trong địa giới hành chính một tỉnh, có điều kiện tự nhiên thích hợp, cơ sở hạ tầng tương đối hoàn chỉnh...\n\n**Ý a) Khu nông nghiệp ứng dụng công nghệ cao thường trải dài qua nhiều tỉnh, thành phố khác nhau để tận dụng nguồn lực.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Nằm trong địa giới hành chính một tỉnh.",
+      "difficulty": "MEDIUM",
+      "score": 0.29,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b14_p2_c1-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nKhu nông nghiệp ứng dụng công nghệ cao là khu chuyên canh, diện tích liền vùng, liền thửa trong địa giới hành chính một tỉnh, có điều kiện tự nhiên thích hợp, cơ sở hạ tầng tương đối hoàn chỉnh...\n\n**Ý b) Khu nông nghiệp ứng dụng công nghệ cao thường có điều kiện tự nhiên thích hợp cho sự phát triển một sản phẩm nông nghiệp nổi bật.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng nội dung thông tin.",
+      "difficulty": "MEDIUM",
+      "score": 0.29,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b14_p2_c1-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nKhu nông nghiệp ứng dụng công nghệ cao là khu chuyên canh, diện tích liền vùng, liền thửa trong địa giới hành chính một tỉnh, có điều kiện tự nhiên thích hợp, cơ sở hạ tầng tương đối hoàn chỉnh...\n\n**Ý c) Mục đích chính của khu nông nghiệp ứng dụng công nghệ cao là sản xuất hàng hóa.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Thuận lợi cho sản xuất hàng hóa.",
+      "difficulty": "MEDIUM",
+      "score": 0.29,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b14_p2_c1-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nKhu nông nghiệp ứng dụng công nghệ cao là khu chuyên canh, diện tích liền vùng, liền thửa trong địa giới hành chính một tỉnh, có điều kiện tự nhiên thích hợp, cơ sở hạ tầng tương đối hoàn chỉnh...\n\n**Ý d) Hiện nay nước ta mới chỉ thành lập các khu nông nghiệp ứng dụng công nghệ cao trong trồng trọt.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Còn có trong chăn nuôi, thủy sản, lâm nghiệp...",
+      "difficulty": "MEDIUM",
+      "score": 0.29,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b14_p2_c2-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nTheo quy hoạch đến năm 2030 có 22 khu nông nghiệp ứng dụng công nghệ cao. Tính đến năm 2023 có 6 khu hoạt động, 290 doanh nghiệp, 2000 hợp tác xã, đóng góp vào tăng trưởng GDP ngành nông nghiệp là 3,83%.\n\n**Ý a) Theo quy hoạch, mục tiêu 22 khu nông nghiệp ứng dụng công nghệ cao phải đạt được tính đến năm 2025.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Tính đến năm 2030.",
+      "difficulty": "MEDIUM",
+      "score": 0.29,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b14_p2_c2-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nTheo quy hoạch đến năm 2030 có 22 khu nông nghiệp ứng dụng công nghệ cao. Tính đến năm 2023 có 6 khu hoạt động, 290 doanh nghiệp, 2000 hợp tác xã, đóng góp vào tăng trưởng GDP ngành nông nghiệp là 3,83%.\n\n**Ý b) Các khu nông nghiệp công nghệ cao tập trung vào việc ứng dụng thành tựu nghiên cứu và phát triển công nghệ cao vào lĩnh vực nông nghiệp.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng chức năng.",
+      "difficulty": "MEDIUM",
+      "score": 0.29,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b14_p2_c2-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nTheo quy hoạch đến năm 2030 có 22 khu nông nghiệp ứng dụng công nghệ cao. Tính đến năm 2023 có 6 khu hoạt động, 290 doanh nghiệp, 2000 hợp tác xã, đóng góp vào tăng trưởng GDP ngành nông nghiệp là 3,83%.\n\n**Ý c) Số lượng hợp tác xã ứng dụng công nghệ cao nhiều hơn số lượng doanh nghiệp hơn 6,8 lần.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** 2000 / 290 ≈ 6,9 > 6,8 lần.",
+      "difficulty": "MEDIUM",
+      "score": 0.29,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b14_p2_c2-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nTheo quy hoạch đến năm 2030 có 22 khu nông nghiệp ứng dụng công nghệ cao. Tính đến năm 2023 có 6 khu hoạt động, 290 doanh nghiệp, 2000 hợp tác xã, đóng góp vào tăng trưởng GDP ngành nông nghiệp là 3,83%.\n\n**Ý d) Khu nông nghiệp ứng dụng công nghệ cao phát triển phổ biến ở nước ta và có đóng góp lớn vào giá trị của ngành nông nghiệp.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Mới có 6 khu hoạt động (2023), đóng góp 3,83% GDP ngành.",
+      "difficulty": "MEDIUM",
+      "score": 0.29,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b14_p2_c3-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nCác khu nông nghiệp ứng dụng công nghệ cao phân bố chủ yếu ở những nơi có điều kiện thuận lợi về hạ tầng, khoa học - công nghệ và thị trường tiêu thụ như Hà Nội, TP.HCM, Cần Thơ...\n\n**Ý a) Thành phố Hồ Chí Minh là một trong những nơi tập trung khu nông nghiệp ứng dụng công nghệ cao của nước ta.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Nêu trực tiếp trong thông tin.",
+      "difficulty": "MEDIUM",
+      "score": 0.29,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b14_p2_c3-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nCác khu nông nghiệp ứng dụng công nghệ cao phân bố chủ yếu ở những nơi có điều kiện thuận lợi về hạ tầng, khoa học - công nghệ và thị trường tiêu thụ như Hà Nội, TP.HCM, Cần Thơ...\n\n**Ý b) Các khu nông nghiệp công nghệ cao thường được xây dựng tại những vùng sâu, vùng xa để hỗ trợ người nghèo.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Tập trung nơi thuận lợi hạ tầng, KH-CN và thị trường.",
+      "difficulty": "MEDIUM",
+      "score": 0.3,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b14_p2_c3-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nCác khu nông nghiệp ứng dụng công nghệ cao phân bố chủ yếu ở những nơi có điều kiện thuận lợi về hạ tầng, khoa học - công nghệ và thị trường tiêu thụ như Hà Nội, TP.HCM, Cần Thơ...\n\n**Ý c) Việc phát triển các khu nông nghiệp công nghệ cao giúp tạo ra các chuỗi cung ứng nông sản chất lượng và bền vững.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng ý nghĩa.",
+      "difficulty": "MEDIUM",
+      "score": 0.3,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b14_p2_c3-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nCác khu nông nghiệp ứng dụng công nghệ cao phân bố chủ yếu ở những nơi có điều kiện thuận lợi về hạ tầng, khoa học - công nghệ và thị trường tiêu thụ như Hà Nội, TP.HCM, Cần Thơ...\n\n**Ý d) Xây dựng mô hình nông nghiệp thông minh tại các khu công nghệ cao là bước đi tất yếu để nước ta thích ứng với biến đổi khí hậu.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng xu hướng.",
+      "difficulty": "MEDIUM",
+      "score": 0.3,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b14_p2_c4-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nỞ nước ta, trang trại phát triển gắn với nền kinh tế hàng hóa, số lượng ngày càng tăng. Tỉ trọng trang trại chăn nuôi tăng mạnh, trong khi tỉ trọng trang trại trồng trọt giảm.\n\n**Ý a) Từ năm 2011 đến năm 2024, tổng số lượng các loại hình trang trại ở nước ta có xu hướng tăng lên.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Theo xu hướng chung trong thông tin.",
+      "difficulty": "MEDIUM",
+      "score": 0.3,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b14_p2_c4-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nỞ nước ta, trang trại phát triển gắn với nền kinh tế hàng hóa, số lượng ngày càng tăng. Tỉ trọng trang trại chăn nuôi tăng mạnh, trong khi tỉ trọng trang trại trồng trọt giảm.\n\n**Ý b) Tỉ trọng trang trại trồng trọt giảm cho thấy giá trị sản xuất tuyệt đối của ngành trồng trọt đang bị thu hẹp.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "A"
+      ],
+      "explanation": "**Đáp án: Sai.** Tỉ trọng giảm không có nghĩa giá trị tuyệt đối giảm.",
+      "difficulty": "MEDIUM",
+      "score": 0.3,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b14_p2_c4-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nỞ nước ta, trang trại phát triển gắn với nền kinh tế hàng hóa, số lượng ngày càng tăng. Tỉ trọng trang trại chăn nuôi tăng mạnh, trong khi tỉ trọng trang trại trồng trọt giảm.\n\n**Ý c) Sự thay đổi cơ cấu trang trại theo hướng tăng tỉ trọng chăn nuôi phù hợp với định hướng hiện đại hóa nông nghiệp.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng xu hướng.",
+      "difficulty": "MEDIUM",
+      "score": 0.3,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b14_p2_c4-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nỞ nước ta, trang trại phát triển gắn với nền kinh tế hàng hóa, số lượng ngày càng tăng. Tỉ trọng trang trại chăn nuôi tăng mạnh, trong khi tỉ trọng trang trại trồng trọt giảm.\n\n**Ý d) Đẩy mạnh liên kết giữa trang trại và các doanh nghiệp chế biến là giải pháp then chốt để ổn định đầu ra cho sản phẩm.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng giải pháp.",
+      "difficulty": "MEDIUM",
+      "score": 0.3,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b14_p2_c5-a",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nTrang trại gắn với nền kinh tế sản xuất hàng hóa. Đến năm 2024, cả nước có 26111 trang trại...\n\n**Ý a) Hiện nay, ở nước ta có nhiều loại trang trại khác nhau, chiếm tỉ lệ cao nhất là các trang trại chăn nuôi.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** 14256 / 26111 ≈ 54,6%.",
+      "difficulty": "MEDIUM",
+      "score": 0.3,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b14_p2_c5-b",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nTrang trại gắn với nền kinh tế sản xuất hàng hóa. Đến năm 2024, cả nước có 26111 trang trại...\n\n**Ý b) Phát triển các trang trại góp phần tận dụng tài nguyên, bảo vệ môi trường và có hiệu quả kinh tế cao.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng vai trò.",
+      "difficulty": "MEDIUM",
+      "score": 0.3,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b14_p2_c5-c",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nTrang trại gắn với nền kinh tế sản xuất hàng hóa. Đến năm 2024, cả nước có 26111 trang trại...\n\n**Ý c) Các trang trại mang lại ý nghĩa lớn cho các vùng nông thôn là giải quyết phần lớn việc làm cho lao động.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Tạo việc làm, tăng thu nhập nông thôn.",
+      "difficulty": "MEDIUM",
+      "score": 0.3,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b14_p2_c5-d",
+      "partName": "Phần II. Trắc nghiệm đúng – sai",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "SINGLE_CHOICE",
+      "content": "**Nhận định sau đây đúng hay sai?**\n\nTrang trại gắn với nền kinh tế sản xuất hàng hóa. Đến năm 2024, cả nước có 26111 trang trại...\n\n**Ý d) Đẩy mạnh phát triển mô hình trang trại góp phần tăng cường cơ sở hạ tầng và điều kiện sống ở nông thôn.**",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sai."
+        },
+        {
+          "key": "B",
+          "text": "Đúng."
+        }
+      ],
+      "correctAnswer": [
+        "B"
+      ],
+      "explanation": "**Đáp án: Đúng.** Đúng tác động xã hội.",
+      "difficulty": "MEDIUM",
+      "score": 0.3,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "đúng – sai"
+      ]
+    },
+    {
+      "id": "ck1-b14_p3_c1",
+      "partName": "Phần III. Trả lời ngắn",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "FILL_IN",
+      "content": "Tổng số trang trại năm 2015 là 29389 và năm 2024 là 26111. Năm 2024 giảm bao nhiêu % so với năm 2015 (làm tròn đến một chữ số thập phân)?",
+      "options": [],
+      "correctAnswer": [
+        "11,2",
+        "11.2",
+        "11,2%",
+        "11,2 %",
+        "11.2%",
+        "11.2 %"
+      ],
+      "explanation": "**Đáp án: 11,2 %.**\n\nCông thức: Phần trăm giảm (%) = [(Năm 2015 − Năm 2024) / Năm 2015] × 100%\nThay số: [(29389 − 26111) / 29389] × 100% = (3278 / 29389) × 100% ≈ 11,15%\nLàm tròn 1 chữ số thập phân: 11,2%.",
+      "difficulty": "HARD",
+      "score": 0.3,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "trả lời ngắn"
+      ]
+    },
+    {
+      "id": "ck1-b14_p3_c2",
+      "partName": "Phần III. Trả lời ngắn",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "FILL_IN",
+      "content": "Tổng số trang trại và số trang trại chăn nuôi: năm 2020 (23680; 13752), năm 2024 (26111; 14256). Tỉ trọng trang trại chăn nuôi năm 2024 giảm bao nhiêu % so với năm 2020 (làm tròn đến một chữ số thập phân)?",
+      "options": [],
+      "correctAnswer": [
+        "3,5",
+        "3.5",
+        "3,5%",
+        "3,5 %",
+        "3.5%",
+        "3.5 %"
+      ],
+      "explanation": "**Đáp án: 3,5 %.**\n\nCông thức:\n• Tỉ trọng chăn nuôi (%) = (Trang trại chăn nuôi / Tổng số trang trại) × 100%\n• Mức giảm (%) = Tỉ trọng năm 2020 − Tỉ trọng năm 2024\nThay số:\n• Năm 2020: (13752 / 23680) × 100% ≈ 58,07%\n• Năm 2024: (14256 / 26111) × 100% ≈ 54,60%\n• Mức giảm: 58,07% − 54,60% = 3,47% ≈ 3,5%.",
+      "difficulty": "HARD",
+      "score": 0.3,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "trả lời ngắn"
+      ]
+    },
+    {
+      "id": "ck1-b14_p3_c3",
+      "partName": "Phần III. Trả lời ngắn",
+      "topic": "topic-dia-b14-to-chuc-lanh-tho-nong-nghiep",
+      "type": "FILL_IN",
+      "content": "Năm 2024, tổng số trang trại là 26111, trang trại chăn nuôi là 14256. Tỉ trọng số lượng trang trại chăn nuôi là bao nhiêu % (làm tròn đến một chữ số thập phân)?",
+      "options": [],
+      "correctAnswer": [
+        "54,6",
+        "54.6",
+        "54,6%",
+        "54,6 %",
+        "54.6%",
+        "54.6 %"
+      ],
+      "explanation": "**Đáp án: 54,6 %.**\n\nCông thức: Tỉ trọng (%) = (Số trang trại chăn nuôi / Tổng số trang trại) × 100%\nThay số: (14256 / 26111) × 100% ≈ 54,597%\nLàm tròn 1 chữ số thập phân: 54,6%.",
+      "difficulty": "HARD",
+      "score": 0.3,
+      "tags": [
+        "địa lí 12",
+        "cuối kì 1",
+        "bài 14",
+        "trả lời ngắn"
+      ]
+    }
+  ]
+}
